@@ -4761,9 +4761,13 @@
         [
           405.0,
           433.1
+        ],
+        [
+          90.0,
+          118.0
         ]
       ],
-      "last_deleted_at": "2026-11-27T18:42:11.886272+00:00"
+      "last_deleted_at": "2026-11-28T19:43:27.087861+00:00"
     },
     "aprkG8boNk4": {
       "title": "GTA 6 - OPEN WORLD FREE ROAM POLICE CHASE PS5 PRO 4K GAMEPLAY! (NO COMMENTARY)",
@@ -5219,6 +5223,18 @@
           833.0
         ]
       ]
+    },
+    "VitS3_-HmBQ": {
+      "title": "GTA 6 - Chapter 1 - All Optional Missions (Missable) [PS5 4K]",
+      "channel_name": "GTA Series Videos",
+      "duration": 1916.0,
+      "checked_ranges": [
+        [
+          929.0,
+          957.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-28T19:42:42.407041+00:00"
     }
   },
   "exhausted_ids": [],
