@@ -4865,9 +4865,13 @@
         [
           1254.0,
           1282.1
+        ],
+        [
+          155.0,
+          183.0
         ]
       ],
-      "last_deleted_at": "2026-11-27T19:55:50.846036+00:00"
+      "last_deleted_at": "2026-11-28T21:35:44.921248+00:00"
     },
     "jyfHzP7PjmQ": {
       "title": "Grand Theft Auto 6 (GTA 6) – Open World Free Roam Gameplay | Hijacking , Police Fight etc  (PS5 4K)",
@@ -5363,6 +5367,42 @@
         ]
       ],
       "last_deleted_at": "2026-11-28T20:44:41.311881+00:00"
+    },
+    "RtghspIPQeU": {
+      "title": "GTA 6 - Best Ending (True Ending)",
+      "channel_name": "Shirrako",
+      "duration": 721.0,
+      "checked_ranges": [
+        [
+          486.0,
+          514.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-28T21:33:14.624274+00:00"
+    },
+    "fLU79sRh1Gk": {
+      "title": "GTA 6 IS FINALLY HERE! (Grand Theft Auto VI #1)",
+      "channel_name": "ZerkaaPlays",
+      "duration": 4384.0,
+      "checked_ranges": [
+        [
+          1851.0,
+          1879.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-28T21:33:42.352666+00:00"
+    },
+    "CXsSTUHr8ww": {
+      "title": "GTA 6 - Best Ending (True Ending) Grand Theft Auto VI",
+      "channel_name": "Ben-Gun",
+      "duration": 680.0,
+      "checked_ranges": [
+        [
+          220.0,
+          248.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-28T21:34:06.006015+00:00"
     }
   },
   "exhausted_ids": [],
