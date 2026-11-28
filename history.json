@@ -43,6 +43,20 @@
   ],
   "vault_queue": [
     {
+      "vault_path": "clip_vault/9KcLZZWFDm4_12s.mp4",
+      "video_id": "9KcLZZWFDm4",
+      "channel_name": "PLAYwithAMAN",
+      "source_title": "GTA 5 LIVE #gta5 #gtav #gaming",
+      "source_total_dur": 2875.0,
+      "source_start_sec": 1910.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.17,
+      "transcript_en": "",
+      "word_events": [],
+      "harvested_at": "2026-11-28T22:33:10.521404+00:00"
+    },
+    {
       "vault_path": "clip_vault/z5pdLrtQT3s_18s.mp4",
       "video_id": "z5pdLrtQT3s",
       "channel_name": "InternetCity",
@@ -1436,9 +1450,13 @@
         [
           356.0,
           384.1
+        ],
+        [
+          8788.0,
+          8816.1
         ]
       ],
-      "last_deleted_at": "2026-11-27T21:47:05.222348+00:00"
+      "last_deleted_at": "2026-11-28T22:35:34.915933+00:00"
     },
     "HGTNP_tOfIQ": {
       "title": "Grand Theft Auto 6 (GTA 6) Full Gameplay Walkthrough Part 1 | FULL GAME 4K No Commentary",
@@ -4993,9 +5011,13 @@
         [
           2881.0,
           2909.1
+        ],
+        [
+          1183.0,
+          1211.0
         ]
       ],
-      "last_deleted_at": "2026-11-27T21:45:09.978264+00:00"
+      "last_deleted_at": "2026-11-28T22:36:12.127179+00:00"
     },
     "zK4fxbvMOxI": {
       "title": "GTA 6 ENDING Gameplay Walkthrough Part 9 FULL GAME [4K PS5 PRO] - No Commentary",
@@ -5005,9 +5027,13 @@
         [
           3145.0,
           3173.1
+        ],
+        [
+          4906.0,
+          4934.0
         ]
       ],
-      "last_deleted_at": "2026-11-27T21:45:54.422070+00:00"
+      "last_deleted_at": "2026-11-28T22:32:50.441032+00:00"
     },
     "9KcLZZWFDm4": {
       "title": "GTA 5 LIVE #gta5 #gtav #gaming",
@@ -5017,9 +5043,12 @@
         [
           2755.0,
           2783.0
+        ],
+        [
+          1910.0,
+          1938.0
         ]
-      ],
-      "last_deleted_at": "2026-11-27T21:46:21.675701+00:00"
+      ]
     },
     "hzOHcW-mUkY": {
       "title": "Rockstar in Full Panic as GTA 6 Crisis Worsens...",
@@ -5029,9 +5058,13 @@
         [
           1638.0,
           1666.1
+        ],
+        [
+          1266.0,
+          1294.0
         ]
       ],
-      "last_deleted_at": "2026-11-27T21:48:00.787148+00:00"
+      "last_deleted_at": "2026-11-28T22:34:00.379666+00:00"
     },
     "mC3rgPljlxk": {
       "title": "Visiting Shopping Malls in GTA 6!",
@@ -5403,6 +5436,18 @@
         ]
       ],
       "last_deleted_at": "2026-11-28T21:34:06.006015+00:00"
+    },
+    "2XsCQhNqs0w": {
+      "title": "GTA 6 is OUT OF CONTROL..",
+      "channel_name": "Asmongold TV",
+      "duration": 21332.0,
+      "checked_ranges": [
+        [
+          226.0,
+          254.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-28T22:31:48.027264+00:00"
     }
   },
   "exhausted_ids": [],
