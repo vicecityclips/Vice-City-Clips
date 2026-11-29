@@ -41,7 +41,353 @@
       "timestamp": "2026-11-23T04:59:34.059527+00:00"
     }
   ],
-  "vault_queue": [],
+  "vault_queue": [
+    {
+      "vault_path": "clip_vault/xbxObXdx9fU_12s.mp4",
+      "video_id": "xbxObXdx9fU",
+      "channel_name": "XpertThief",
+      "source_title": "🔴 GTA 6 FREE ROAM GAMEPLAY! (Beach Rampage, Military Base & More!)",
+      "source_total_dur": 6088.0,
+      "source_start_sec": 3925.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.16,
+      "transcript_en": "We got six stars. I just realized we got six stars, guys. Look through this. Six stars, baby. First time. All right. We got to try to get a tank. We're probably going to die immediately. But at least we got six stars. We found where the tanks are. Get out. Jason, get out. Run. What are you doing? Don't we're so dead. We're so dead.",
+      "word_events": [
+        {
+          "word": "We",
+          "start": 3.22,
+          "end": 3.76
+        },
+        {
+          "word": "got",
+          "start": 3.76,
+          "end": 4.02
+        },
+        {
+          "word": "six",
+          "start": 4.02,
+          "end": 5.64
+        },
+        {
+          "word": "stars.",
+          "start": 5.64,
+          "end": 6.3
+        },
+        {
+          "word": "I",
+          "start": 6.78,
+          "end": 6.92
+        },
+        {
+          "word": "just",
+          "start": 6.92,
+          "end": 7.12
+        },
+        {
+          "word": "realized",
+          "start": 7.12,
+          "end": 7.44
+        },
+        {
+          "word": "we",
+          "start": 7.44,
+          "end": 7.58
+        },
+        {
+          "word": "got",
+          "start": 7.58,
+          "end": 7.8
+        },
+        {
+          "word": "six",
+          "start": 7.8,
+          "end": 8.1
+        },
+        {
+          "word": "stars,",
+          "start": 8.1,
+          "end": 8.34
+        },
+        {
+          "word": "guys.",
+          "start": 8.46,
+          "end": 8.82
+        },
+        {
+          "word": "Look",
+          "start": 9.1,
+          "end": 9.42
+        },
+        {
+          "word": "through",
+          "start": 9.42,
+          "end": 9.64
+        },
+        {
+          "word": "this.",
+          "start": 9.64,
+          "end": 10.24
+        },
+        {
+          "word": "Six",
+          "start": 11.18,
+          "end": 11.28
+        },
+        {
+          "word": "stars,",
+          "start": 11.28,
+          "end": 11.58
+        },
+        {
+          "word": "baby.",
+          "start": 11.78,
+          "end": 11.92
+        },
+        {
+          "word": "First",
+          "start": 13.06,
+          "end": 13.46
+        },
+        {
+          "word": "time.",
+          "start": 13.46,
+          "end": 13.86
+        },
+        {
+          "word": "All",
+          "start": 14.34,
+          "end": 14.46
+        },
+        {
+          "word": "right.",
+          "start": 14.46,
+          "end": 14.68
+        },
+        {
+          "word": "We",
+          "start": 15.04,
+          "end": 15.14
+        },
+        {
+          "word": "got",
+          "start": 15.14,
+          "end": 15.26
+        },
+        {
+          "word": "to",
+          "start": 15.26,
+          "end": 15.38
+        },
+        {
+          "word": "try",
+          "start": 15.38,
+          "end": 15.46
+        },
+        {
+          "word": "to",
+          "start": 15.46,
+          "end": 15.54
+        },
+        {
+          "word": "get",
+          "start": 15.54,
+          "end": 15.64
+        },
+        {
+          "word": "a",
+          "start": 15.64,
+          "end": 15.74
+        },
+        {
+          "word": "tank.",
+          "start": 15.74,
+          "end": 15.86
+        },
+        {
+          "word": "We're",
+          "start": 16.0,
+          "end": 16.02
+        },
+        {
+          "word": "probably",
+          "start": 16.02,
+          "end": 16.16
+        },
+        {
+          "word": "going",
+          "start": 16.16,
+          "end": 16.3
+        },
+        {
+          "word": "to",
+          "start": 16.3,
+          "end": 16.38
+        },
+        {
+          "word": "die",
+          "start": 16.38,
+          "end": 16.58
+        },
+        {
+          "word": "immediately.",
+          "start": 16.58,
+          "end": 16.92
+        },
+        {
+          "word": "But",
+          "start": 17.14,
+          "end": 17.24
+        },
+        {
+          "word": "at",
+          "start": 17.24,
+          "end": 17.34
+        },
+        {
+          "word": "least",
+          "start": 17.34,
+          "end": 17.38
+        },
+        {
+          "word": "we",
+          "start": 17.38,
+          "end": 17.52
+        },
+        {
+          "word": "got",
+          "start": 17.52,
+          "end": 17.62
+        },
+        {
+          "word": "six",
+          "start": 17.62,
+          "end": 17.86
+        },
+        {
+          "word": "stars.",
+          "start": 17.86,
+          "end": 18.06
+        },
+        {
+          "word": "We",
+          "start": 18.22,
+          "end": 18.24
+        },
+        {
+          "word": "found",
+          "start": 18.24,
+          "end": 18.4
+        },
+        {
+          "word": "where",
+          "start": 18.4,
+          "end": 18.58
+        },
+        {
+          "word": "the",
+          "start": 18.58,
+          "end": 18.68
+        },
+        {
+          "word": "tanks",
+          "start": 18.68,
+          "end": 18.82
+        },
+        {
+          "word": "are.",
+          "start": 18.82,
+          "end": 19.44
+        },
+        {
+          "word": "Get",
+          "start": 19.82,
+          "end": 19.94
+        },
+        {
+          "word": "out.",
+          "start": 19.94,
+          "end": 20.3
+        },
+        {
+          "word": "Jason,",
+          "start": 20.54,
+          "end": 20.54
+        },
+        {
+          "word": "get",
+          "start": 20.7,
+          "end": 20.84
+        },
+        {
+          "word": "out.",
+          "start": 20.84,
+          "end": 21.12
+        },
+        {
+          "word": "Run.",
+          "start": 21.34,
+          "end": 21.48
+        },
+        {
+          "word": "What",
+          "start": 22.84,
+          "end": 23.06
+        },
+        {
+          "word": "are",
+          "start": 23.06,
+          "end": 23.1
+        },
+        {
+          "word": "you",
+          "start": 23.1,
+          "end": 23.28
+        },
+        {
+          "word": "doing?",
+          "start": 23.28,
+          "end": 23.6
+        },
+        {
+          "word": "Don't",
+          "start": 26.26,
+          "end": 26.44
+        },
+        {
+          "word": "we're",
+          "start": 26.44,
+          "end": 26.58
+        },
+        {
+          "word": "so",
+          "start": 26.58,
+          "end": 26.8
+        },
+        {
+          "word": "dead.",
+          "start": 26.8,
+          "end": 27.12
+        },
+        {
+          "word": "We're",
+          "start": 27.38,
+          "end": 27.56
+        },
+        {
+          "word": "so",
+          "start": 27.56,
+          "end": 27.8
+        },
+        {
+          "word": "dead.",
+          "start": 27.8,
+          "end": 27.96
+        }
+      ],
+      "harvested_at": "2026-11-29T15:37:10.757509+00:00"
+    }
+  ],
   "scheduled_slots": [
     "2026-11-23T02:00:00Z",
     "2026-11-23T14:00:00Z",
@@ -173,9 +519,13 @@
         [
           161.0,
           189.0
+        ],
+        [
+          350.0,
+          378.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T13:59:51.105506+00:00"
+      "last_deleted_at": "2026-11-29T15:38:27.015128+00:00"
     },
     "ARwju5Gyk64": {
       "title": "Grand Theft Auto VI Gameplay Walkthrough Part 1 - No Commentary (GTA 6 PS5 Gameplay)",
@@ -361,9 +711,13 @@
         [
           1520.0,
           1548.0
+        ],
+        [
+          1327.0,
+          1355.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:39:24.523127+00:00"
+      "last_deleted_at": "2026-11-29T15:34:09.342587+00:00"
     },
     "Is0geNyXdRc": {
       "title": "we need to talk about animals in GTA 6",
@@ -389,9 +743,13 @@
         [
           1134.0,
           1162.0
+        ],
+        [
+          681.0,
+          709.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:46:15.590264+00:00"
+      "last_deleted_at": "2026-11-29T15:41:05.742717+00:00"
     },
     "zkra3oaa950": {
       "title": "GTA 6 Walkthrough Gameplay Part 4 - DOWN TO EARTH (GRAND THEFT AUTO 6)",
@@ -801,9 +1159,13 @@
         [
           3005.0,
           3033.0
+        ],
+        [
+          159.0,
+          187.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T13:58:59.487240+00:00"
+      "last_deleted_at": "2026-11-29T15:36:44.944422+00:00"
     },
     "k1l1J2KQpWc": {
       "title": "GTA 6 Gameplay Walkthrough Part 4 FULL GAME [4K PS5 PRO] - No Commentary",
@@ -869,9 +1231,13 @@
         [
           1378.0,
           1406.0
+        ],
+        [
+          90.0,
+          118.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:40:38.166464+00:00"
+      "last_deleted_at": "2026-11-29T15:36:23.080685+00:00"
     },
     "Cz8u5zljQ1s": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 1!",
@@ -1341,9 +1707,13 @@
         [
           673.0,
           701.0
+        ],
+        [
+          19645.0,
+          19673.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T13:00:56.924226+00:00"
+      "last_deleted_at": "2026-11-29T15:42:25.440332+00:00"
     },
     "4H1EnZRwoQ0": {
       "title": "GTA 6 - Full Chapter 5 Walkthrough (No Commentary) 4K",
@@ -1365,9 +1735,13 @@
         [
           6915.0,
           6943.0
+        ],
+        [
+          1916.0,
+          1944.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:39:52.368959+00:00"
+      "last_deleted_at": "2026-11-29T15:33:09.109523+00:00"
     },
     "UdDyiIBMNMo": {
       "title": "GTA 6 Gameplay Walkthrough Part 6 FULL GAME [4K PS5 PRO] - No Commentary",
@@ -1449,9 +1823,13 @@
         [
           5231.0,
           5259.0
+        ],
+        [
+          6005.0,
+          6033.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:41:08.495355+00:00"
+      "last_deleted_at": "2026-11-29T15:42:07.348359+00:00"
     },
     "P1JHukLmHFQ": {
       "title": "GTA 6 with Licensed Music | 100% Platinum Walkthrough Part 1 | PS5 Pro 4K HDR | No Commentary",
@@ -3178,9 +3556,13 @@
         [
           415.0,
           443.0
+        ],
+        [
+          480.0,
+          508.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:38:51.423016+00:00"
+      "last_deleted_at": "2026-11-29T15:37:55.282782+00:00"
     },
     "OIeLbmyraRQ": {
       "title": "🔴 BEATING GTA 6 RIGHT NOW 100% (FINAL MISSION)",
@@ -3266,9 +3648,13 @@
         [
           1715.0,
           1743.0
+        ],
+        [
+          16346.0,
+          16374.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:44:18.992675+00:00"
+      "last_deleted_at": "2026-11-29T15:34:37.527777+00:00"
     },
     "1RHEBdqqzEQ": {
       "title": "1 HOUR of GTA 6 Free Roam CHAOS GAMEPLAY!",
@@ -3322,9 +3708,13 @@
         [
           25.0,
           53.0
+        ],
+        [
+          155.0,
+          183.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:37:06.253151+00:00"
+      "last_deleted_at": "2026-11-29T15:32:33.554929+00:00"
     },
     "bKQOP87Ac04": {
       "title": "GTA 6 - The Big Score Heist Mission (4K ULTRA HD)",
@@ -3338,9 +3728,13 @@
         [
           155.0,
           183.0
+        ],
+        [
+          1065.0,
+          1093.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:41:39.914316+00:00"
+      "last_deleted_at": "2026-11-29T15:32:01.532806+00:00"
     },
     "YmUcpqsj1MY": {
       "title": "playing GTA6",
@@ -3430,9 +3824,13 @@
         [
           342.0,
           370.0
+        ],
+        [
+          23.0,
+          51.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T13:57:56.398691+00:00"
+      "last_deleted_at": "2026-11-29T15:41:38.034691+00:00"
     },
     "JLKCydRhcCI": {
       "title": "GTA 6 - Gay Serial Killer Full Mission 4K",
@@ -3498,9 +3896,13 @@
         [
           746.0,
           774.0
+        ],
+        [
+          220.0,
+          248.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:47:19.924683+00:00"
+      "last_deleted_at": "2026-11-29T15:39:41.068498+00:00"
     },
     "d9hMmy0t0pg": {
       "title": "GTA 6 Official Extended Look Trailer (2026) Grand Theft Auto 6",
@@ -3775,9 +4177,13 @@
         [
           88.0,
           116.0
+        ],
+        [
+          2485.0,
+          2513.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T13:58:35.484009+00:00"
+      "last_deleted_at": "2026-11-29T15:38:54.844408+00:00"
     },
     "6Wsym0kTQgM": {
       "title": "GTA 6 - Mission #65 - Power Play | 4K Ultra HD",
@@ -3963,9 +4369,13 @@
         [
           10106.0,
           10134.0
+        ],
+        [
+          1071.0,
+          1099.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:38:19.275098+00:00"
+      "last_deleted_at": "2026-11-29T15:40:07.198067+00:00"
     },
     "z5pdLrtQT3s": {
       "title": "GTA 6 is the FUNNIEST VIDEO GAME EVER!!",
@@ -4487,9 +4897,12 @@
         [
           5099.0,
           5127.0
+        ],
+        [
+          3925.0,
+          3953.0
         ]
-      ],
-      "last_deleted_at": "2026-11-28T14:36:09.748140+00:00"
+      ]
     },
     "UU_nqU2bLH8": {
       "title": "Grand Theft Auto 6 - Part 2 - Ex-Girlfriend Mandy",
@@ -4523,9 +4936,13 @@
         [
           1981.0,
           2009.0
+        ],
+        [
+          1071.0,
+          1099.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:45:18.996121+00:00"
+      "last_deleted_at": "2026-11-29T15:33:36.452057+00:00"
     },
     "fUwxQ7Rf9SI": {
       "title": "Grand Theft Auto VI - 1 HOUR OF GTA 6 GAMEPLAY (4K)",
@@ -5246,6 +5663,30 @@
         ]
       ],
       "last_deleted_at": "2026-11-29T14:43:12.483767+00:00"
+    },
+    "gL_Ld45F0SQ": {
+      "title": "GTA 6 Walkthrough Gameplay Part 12 - AFTERNOON DELIGHT (GRAND THEFT AUTO 6)",
+      "channel_name": "theRadBrad",
+      "duration": 5008.0,
+      "checked_ranges": [
+        [
+          3273.0,
+          3301.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-29T15:35:04.872195+00:00"
+    },
+    "OkbcDIqppKE": {
+      "title": "GTA 6: What Actually Happens At IRREDEEMABLE? Permanent Criminal Profile Explained",
+      "channel_name": "Unknown Player",
+      "duration": 390.0,
+      "checked_ranges": [
+        [
+          25.0,
+          53.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-29T15:40:38.336864+00:00"
     }
   },
   "exhausted_ids": [],
@@ -5309,7 +5750,7 @@
       "weight_humor_twist": 0.3,
       "creative_directive": "Start immediately mid-action within 1.5s, then execute a 1.2x climax zoom at the absurd payoff point with visual emphasis and preserved action audio."
     },
-    "pending_target_slot": "2026-11-29T15:20:00Z",
+    "pending_target_slot": "2026-11-29T16:57:00Z",
     "last_hook_scout_date": "2026-11-29",
     "last_style_evolved_at": "2026-11-28T15:46:45.808523+00:00",
     "last_tuned_week": "",
