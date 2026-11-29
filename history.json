@@ -2014,9 +2014,13 @@
         [
           5292.0,
           5320.1
+        ],
+        [
+          935.0,
+          963.0
         ]
       ],
-      "last_deleted_at": "2026-11-27T23:41:50.642841+00:00"
+      "last_deleted_at": "2026-11-29T00:32:37.075769+00:00"
     },
     "6E2cBXFCDyQ": {
       "title": "GTA 6 - Stealing a Jet From the Military Base",
@@ -5564,6 +5568,30 @@
         ]
       ],
       "last_deleted_at": "2026-11-28T23:36:32.844536+00:00"
+    },
+    "-0S8VyN0ZI8": {
+      "title": "1 Hour Of GTA 6 Free Roam CHAOS (No Spoilers)",
+      "channel_name": "Jay Talbot",
+      "duration": 3432.0,
+      "checked_ranges": [
+        [
+          1390.0,
+          1418.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-29T00:33:16.064196+00:00"
+    },
+    "fIVnQ7UqlWY": {
+      "title": "1 Hour of GTA 6 Free Roam! Robbing Mansion & Rare Cars (No Spoilers)",
+      "channel_name": "Typical Gamer",
+      "duration": 4671.0,
+      "checked_ranges": [
+        [
+          1979.0,
+          2007.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-29T00:33:51.923078+00:00"
     }
   },
   "exhausted_ids": [],
