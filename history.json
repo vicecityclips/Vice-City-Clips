@@ -41,353 +41,7 @@
       "timestamp": "2026-11-23T04:59:34.059527+00:00"
     }
   ],
-  "vault_queue": [
-    {
-      "vault_path": "clip_vault/xbxObXdx9fU_12s.mp4",
-      "video_id": "xbxObXdx9fU",
-      "channel_name": "XpertThief",
-      "source_title": "🔴 GTA 6 FREE ROAM GAMEPLAY! (Beach Rampage, Military Base & More!)",
-      "source_total_dur": 6088.0,
-      "source_start_sec": 3925.0,
-      "duration_sec": 28.0,
-      "local_peak_sec": 11.0,
-      "viral_score": 7.16,
-      "transcript_en": "We got six stars. I just realized we got six stars, guys. Look through this. Six stars, baby. First time. All right. We got to try to get a tank. We're probably going to die immediately. But at least we got six stars. We found where the tanks are. Get out. Jason, get out. Run. What are you doing? Don't we're so dead. We're so dead.",
-      "word_events": [
-        {
-          "word": "We",
-          "start": 3.22,
-          "end": 3.76
-        },
-        {
-          "word": "got",
-          "start": 3.76,
-          "end": 4.02
-        },
-        {
-          "word": "six",
-          "start": 4.02,
-          "end": 5.64
-        },
-        {
-          "word": "stars.",
-          "start": 5.64,
-          "end": 6.3
-        },
-        {
-          "word": "I",
-          "start": 6.78,
-          "end": 6.92
-        },
-        {
-          "word": "just",
-          "start": 6.92,
-          "end": 7.12
-        },
-        {
-          "word": "realized",
-          "start": 7.12,
-          "end": 7.44
-        },
-        {
-          "word": "we",
-          "start": 7.44,
-          "end": 7.58
-        },
-        {
-          "word": "got",
-          "start": 7.58,
-          "end": 7.8
-        },
-        {
-          "word": "six",
-          "start": 7.8,
-          "end": 8.1
-        },
-        {
-          "word": "stars,",
-          "start": 8.1,
-          "end": 8.34
-        },
-        {
-          "word": "guys.",
-          "start": 8.46,
-          "end": 8.82
-        },
-        {
-          "word": "Look",
-          "start": 9.1,
-          "end": 9.42
-        },
-        {
-          "word": "through",
-          "start": 9.42,
-          "end": 9.64
-        },
-        {
-          "word": "this.",
-          "start": 9.64,
-          "end": 10.24
-        },
-        {
-          "word": "Six",
-          "start": 11.18,
-          "end": 11.28
-        },
-        {
-          "word": "stars,",
-          "start": 11.28,
-          "end": 11.58
-        },
-        {
-          "word": "baby.",
-          "start": 11.78,
-          "end": 11.92
-        },
-        {
-          "word": "First",
-          "start": 13.06,
-          "end": 13.46
-        },
-        {
-          "word": "time.",
-          "start": 13.46,
-          "end": 13.86
-        },
-        {
-          "word": "All",
-          "start": 14.34,
-          "end": 14.46
-        },
-        {
-          "word": "right.",
-          "start": 14.46,
-          "end": 14.68
-        },
-        {
-          "word": "We",
-          "start": 15.04,
-          "end": 15.14
-        },
-        {
-          "word": "got",
-          "start": 15.14,
-          "end": 15.26
-        },
-        {
-          "word": "to",
-          "start": 15.26,
-          "end": 15.38
-        },
-        {
-          "word": "try",
-          "start": 15.38,
-          "end": 15.46
-        },
-        {
-          "word": "to",
-          "start": 15.46,
-          "end": 15.54
-        },
-        {
-          "word": "get",
-          "start": 15.54,
-          "end": 15.64
-        },
-        {
-          "word": "a",
-          "start": 15.64,
-          "end": 15.74
-        },
-        {
-          "word": "tank.",
-          "start": 15.74,
-          "end": 15.86
-        },
-        {
-          "word": "We're",
-          "start": 16.0,
-          "end": 16.02
-        },
-        {
-          "word": "probably",
-          "start": 16.02,
-          "end": 16.16
-        },
-        {
-          "word": "going",
-          "start": 16.16,
-          "end": 16.3
-        },
-        {
-          "word": "to",
-          "start": 16.3,
-          "end": 16.38
-        },
-        {
-          "word": "die",
-          "start": 16.38,
-          "end": 16.58
-        },
-        {
-          "word": "immediately.",
-          "start": 16.58,
-          "end": 16.92
-        },
-        {
-          "word": "But",
-          "start": 17.14,
-          "end": 17.24
-        },
-        {
-          "word": "at",
-          "start": 17.24,
-          "end": 17.34
-        },
-        {
-          "word": "least",
-          "start": 17.34,
-          "end": 17.38
-        },
-        {
-          "word": "we",
-          "start": 17.38,
-          "end": 17.52
-        },
-        {
-          "word": "got",
-          "start": 17.52,
-          "end": 17.62
-        },
-        {
-          "word": "six",
-          "start": 17.62,
-          "end": 17.86
-        },
-        {
-          "word": "stars.",
-          "start": 17.86,
-          "end": 18.06
-        },
-        {
-          "word": "We",
-          "start": 18.22,
-          "end": 18.24
-        },
-        {
-          "word": "found",
-          "start": 18.24,
-          "end": 18.4
-        },
-        {
-          "word": "where",
-          "start": 18.4,
-          "end": 18.58
-        },
-        {
-          "word": "the",
-          "start": 18.58,
-          "end": 18.68
-        },
-        {
-          "word": "tanks",
-          "start": 18.68,
-          "end": 18.82
-        },
-        {
-          "word": "are.",
-          "start": 18.82,
-          "end": 19.44
-        },
-        {
-          "word": "Get",
-          "start": 19.82,
-          "end": 19.94
-        },
-        {
-          "word": "out.",
-          "start": 19.94,
-          "end": 20.3
-        },
-        {
-          "word": "Jason,",
-          "start": 20.54,
-          "end": 20.54
-        },
-        {
-          "word": "get",
-          "start": 20.7,
-          "end": 20.84
-        },
-        {
-          "word": "out.",
-          "start": 20.84,
-          "end": 21.12
-        },
-        {
-          "word": "Run.",
-          "start": 21.34,
-          "end": 21.48
-        },
-        {
-          "word": "What",
-          "start": 22.84,
-          "end": 23.06
-        },
-        {
-          "word": "are",
-          "start": 23.06,
-          "end": 23.1
-        },
-        {
-          "word": "you",
-          "start": 23.1,
-          "end": 23.28
-        },
-        {
-          "word": "doing?",
-          "start": 23.28,
-          "end": 23.6
-        },
-        {
-          "word": "Don't",
-          "start": 26.26,
-          "end": 26.44
-        },
-        {
-          "word": "we're",
-          "start": 26.44,
-          "end": 26.58
-        },
-        {
-          "word": "so",
-          "start": 26.58,
-          "end": 26.8
-        },
-        {
-          "word": "dead.",
-          "start": 26.8,
-          "end": 27.12
-        },
-        {
-          "word": "We're",
-          "start": 27.38,
-          "end": 27.56
-        },
-        {
-          "word": "so",
-          "start": 27.56,
-          "end": 27.8
-        },
-        {
-          "word": "dead.",
-          "start": 27.8,
-          "end": 27.96
-        }
-      ],
-      "harvested_at": "2026-11-29T15:37:10.757509+00:00"
-    }
-  ],
+  "vault_queue": [],
   "scheduled_slots": [
     "2026-11-23T02:00:00Z",
     "2026-11-23T14:00:00Z",
@@ -397,7 +51,8 @@
     "2026-11-25T08:05:00Z",
     "2026-11-25T12:25:00Z",
     "2026-11-28T17:05:00Z",
-    "2026-11-29T09:15:00Z"
+    "2026-11-29T09:15:00Z",
+    "2026-11-29T19:00:00Z"
   ],
   "uploads": [
     {
@@ -492,6 +147,18 @@
       "publish_hour_ist": 14,
       "scheduled_for": "2026-11-29T09:15:00Z",
       "uploaded_at": "2026-11-29T08:10:52.652617+00:00"
+    },
+    {
+      "title": "GTA 6 Mansion Secrets & 6-Star Military Mayhem! 🤯",
+      "url": "https://youtube.com/shorts/HENcBsXOGxU",
+      "type": "short",
+      "clip_count": 2,
+      "duration_sec": 55.19,
+      "hook_style": "shock",
+      "style_version": "v1.2",
+      "publish_hour_ist": 0,
+      "scheduled_for": "2026-11-29T19:00:00Z",
+      "uploaded_at": "2026-11-29T17:49:05.655719+00:00"
     }
   ],
   "revisit_pool": {
@@ -591,9 +258,13 @@
         [
           935.0,
           963.0
+        ],
+        [
+          415.0,
+          443.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:37:35.007042+00:00"
+      "last_deleted_at": "2026-11-29T17:34:11.379716+00:00"
     },
     "RVpApoEkOao": {
       "title": "Grand Theft Auto 6 - Part 1 - The Beginning",
@@ -927,9 +598,13 @@
         [
           2241.0,
           2269.0
+        ],
+        [
+          3021.0,
+          3049.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T15:35:17.169812+00:00"
+      "last_deleted_at": "2026-11-29T17:32:32.024981+00:00"
     },
     "PONwxNK7Hss": {
       "title": "GTA 6 Gameplay Walkthrough Full Chapter 2: Paradise Lost (No Commentary)",
@@ -1127,9 +802,13 @@
         [
           675.0,
           703.0
+        ],
+        [
+          12771.0,
+          12799.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T15:40:33.210890+00:00"
+      "last_deleted_at": "2026-11-29T17:39:46.942457+00:00"
     },
     "RcPFb7yaJwQ": {
       "title": "GTA 6 | PS5 Pro Gameplay (4K)",
@@ -1275,9 +954,13 @@
         [
           3141.0,
           3169.0
+        ],
+        [
+          1130.0,
+          1158.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:38:54.988846+00:00"
+      "last_deleted_at": "2026-11-29T17:38:42.794735+00:00"
     },
     "YDNs_sPEcJc": {
       "title": "GTA 6 Gameplay Walkthrough Part 1 FULL GAME [4K PS5 PRO] - No Commentary",
@@ -1951,9 +1634,13 @@
         [
           1000.0,
           1028.0
+        ],
+        [
+          11209.0,
+          11237.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T15:33:31.488884+00:00"
+      "last_deleted_at": "2026-11-29T17:36:19.133161+00:00"
     },
     "IVdJA8ejWb8": {
       "title": "This made gaming fun again.",
@@ -2295,9 +1982,13 @@
         [
           1975.0,
           2003.0
+        ],
+        [
+          13480.0,
+          13508.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:42:41.387998+00:00"
+      "last_deleted_at": "2026-11-29T17:35:18.068413+00:00"
     },
     "mUbDtOaagqw": {
       "title": "Caseoh VODS - GTA 6 Part1",
@@ -2371,9 +2062,13 @@
         [
           1650.0,
           1678.0
+        ],
+        [
+          1780.0,
+          1808.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:36:40.702714+00:00"
+      "last_deleted_at": "2026-11-29T17:42:31.667035+00:00"
     },
     "CukTYtF72KY": {
       "title": "GTA 6 Walkthrough Gameplay Part 2 - JASON DUVAL (GRAND THEFT AUTO 6)",
@@ -2483,9 +2178,13 @@
         [
           153.0,
           181.0
+        ],
+        [
+          1254.0,
+          1282.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:38:28.765115+00:00"
+      "last_deleted_at": "2026-11-29T17:33:38.967765+00:00"
     },
     "2kfOgIFv7vc": {
       "title": "GTA 6 Gameplay Walkthrough Part 8 FULL GAME [4K PS5 PRO] - No Commentary",
@@ -2603,9 +2302,13 @@
         [
           1514.0,
           1542.0
+        ],
+        [
+          1975.0,
+          2003.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:37:07.726493+00:00"
+      "last_deleted_at": "2026-11-29T17:42:01.861524+00:00"
     },
     "eUV1L9Y4kkw": {
       "title": "🔴 GTA 6 DAY 8 LIVE 🔴 78% COMPLETE  🔴 COMPLETING GRAND THEFT AUTO VI 🔴",
@@ -2831,9 +2534,13 @@
         [
           3720.0,
           3748.0
+        ],
+        [
+          9383.0,
+          9411.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:42:10.847833+00:00"
+      "last_deleted_at": "2026-11-29T17:38:13.188059+00:00"
     },
     "PS56fBzx46A": {
       "title": "GTA 6 Free Roam Gameplay & Exploring the Map! (No Spoilers)",
@@ -3660,9 +3367,13 @@
         [
           2940.0,
           2968.0
+        ],
+        [
+          11325.0,
+          11353.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T15:36:12.162297+00:00"
+      "last_deleted_at": "2026-11-29T17:33:03.048753+00:00"
     },
     "gd971Izqz4c": {
       "title": "🔥💥GTA 6 LIVE !!  MISSION COMPLETE 4K GAMEPLAY TAMIL!!",
@@ -3972,9 +3683,13 @@
         [
           1455.0,
           1483.0
+        ],
+        [
+          220.0,
+          248.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:39:47.954784+00:00"
+      "last_deleted_at": "2026-11-29T17:41:21.423026+00:00"
     },
     "T22J5oICxb8": {
       "title": "I'm Getting Very Wacky in GTA 6",
@@ -4130,9 +3845,13 @@
         [
           285.0,
           313.0
+        ],
+        [
+          421.0,
+          449.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:45:00.776097+00:00"
+      "last_deleted_at": "2026-11-29T17:44:44.160779+00:00"
     },
     "0RC2gChCwqQ": {
       "title": "GTA 6 - Part 17 - Lucia's Shopping Spree",
@@ -4201,9 +3920,13 @@
         [
           2887.0,
           2915.0
+        ],
+        [
+          1266.0,
+          1294.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:35:39.478411+00:00"
+      "last_deleted_at": "2026-11-29T17:43:08.130937+00:00"
     },
     "SIaZYOzoXsk": {
       "title": "VOD 🔴 Grand Theft Auto VI (Part 1)",
@@ -4217,9 +3940,13 @@
         [
           22505.0,
           22533.0
+        ],
+        [
+          22651.0,
+          22679.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T15:33:06.554353+00:00"
+      "last_deleted_at": "2026-11-29T17:40:52.604573+00:00"
     },
     "iPPPIkvP2sA": {
       "title": "The First 1 Hour of GTA 6 Gameplay",
@@ -4253,9 +3980,13 @@
         [
           935.0,
           963.0
+        ],
+        [
+          537.0,
+          565.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:40:51.041890+00:00"
+      "last_deleted_at": "2026-11-29T17:35:51.898453+00:00"
     },
     "uJ6xr8WAuqA": {
       "title": "🔴 GTA 6 DAY 5 LIVE 🔴 61% COMPLETE  🔴 COMPLETING GRAND THEFT AUTO VI 🔴",
@@ -4421,9 +4152,13 @@
         [
           220.0,
           248.0
+        ],
+        [
+          273.0,
+          301.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T14:46:50.042176+00:00"
+      "last_deleted_at": "2026-11-29T17:39:16.370653+00:00"
     },
     "Q3pioetHQsY": {
       "title": "I Flew Overseas To Play GTA 6!",
@@ -4969,8 +4704,13 @@
         [
           3925.0,
           3953.0
+        ],
+        [
+          3925.0,
+          3953.0
         ]
-      ]
+      ],
+      "last_deleted_at": "2026-11-29T17:49:05.655395+00:00"
     },
     "UU_nqU2bLH8": {
       "title": "Grand Theft Auto 6 - Part 2 - Ex-Girlfriend Mandy",
@@ -5028,9 +4768,13 @@
         [
           1325.0,
           1353.0
+        ],
+        [
+          1585.0,
+          1613.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:34:46.619428+00:00"
+      "last_deleted_at": "2026-11-29T17:45:48.528064+00:00"
     },
     "uZGnqBLC60Y": {
       "title": "IT'S FINALLY HERE | Grand Theft Auto 6 - Part 1",
@@ -5052,9 +4796,17 @@
         [
           350.0,
           378.0
+        ],
+        [
+          474.0,
+          502.0
+        ],
+        [
+          474.0,
+          502.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T16:45:29.097591+00:00"
+      "last_deleted_at": "2026-11-29T17:49:05.655685+00:00"
     },
     "oS61KytyKv0": {
       "title": "WELCOME TO THE ADVENTURE OF A LIFETIME - GTA 6 - Part 1 [4K]",
@@ -5763,6 +5515,30 @@
         ]
       ],
       "last_deleted_at": "2026-11-29T15:40:38.336864+00:00"
+    },
+    "JdDfPY0S3C0": {
+      "title": "Surviving 6 Stars for 24 Hours in GTA 6",
+      "channel_name": "Agent 00 Gaming",
+      "duration": 2499.0,
+      "checked_ranges": [
+        [
+          740.0,
+          768.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-29T17:43:42.903347+00:00"
+    },
+    "pOAQdmUwERA": {
+      "title": "I Spent 24 Hours Robbing Banks in GTA 6",
+      "channel_name": "mau",
+      "duration": 2017.0,
+      "checked_ranges": [
+        [
+          675.0,
+          703.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-29T17:44:13.668251+00:00"
     }
   },
   "exhausted_ids": [],
@@ -5826,7 +5602,7 @@
       "weight_humor_twist": 0.3,
       "creative_directive": "Start immediately mid-action within 1.5s, then execute a 1.2x climax zoom at the absurd payoff point with visual emphasis and preserved action audio."
     },
-    "pending_target_slot": "2026-11-29T16:57:00Z",
+    "pending_target_slot": "",
     "last_hook_scout_date": "2026-11-29",
     "last_style_evolved_at": "2026-11-28T15:46:45.808523+00:00",
     "last_tuned_week": "",
