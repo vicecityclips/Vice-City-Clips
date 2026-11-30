@@ -286,6 +286,66 @@
         }
       ],
       "harvested_at": "2026-11-30T16:51:43.066847+00:00"
+    },
+    {
+      "vault_path": "clip_vault/77C8Q8vXKLo_14s.mp4",
+      "video_id": "77C8Q8vXKLo",
+      "channel_name": "GhillieMaster",
+      "source_title": "GTA 6 Police Chases Are AMAZING! (5 Star Rampage & Escape; Hot Together Achievement)",
+      "source_total_dur": 1154.0,
+      "source_start_sec": 742.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 6.67,
+      "transcript_en": "Watch this we're gonna land in here. Jump Lucia!",
+      "word_events": [
+        {
+          "word": "Watch",
+          "start": 9.71,
+          "end": 10.35
+        },
+        {
+          "word": "this",
+          "start": 10.35,
+          "end": 10.57
+        },
+        {
+          "word": "we're",
+          "start": 10.57,
+          "end": 10.75
+        },
+        {
+          "word": "gonna",
+          "start": 10.75,
+          "end": 10.87
+        },
+        {
+          "word": "land",
+          "start": 10.87,
+          "end": 11.07
+        },
+        {
+          "word": "in",
+          "start": 11.07,
+          "end": 11.27
+        },
+        {
+          "word": "here.",
+          "start": 11.27,
+          "end": 11.85
+        },
+        {
+          "word": "Jump",
+          "start": 12.59,
+          "end": 13.11
+        },
+        {
+          "word": "Lucia!",
+          "start": 13.11,
+          "end": 13.63
+        }
+      ],
+      "harvested_at": "2026-11-30T22:58:08.015617+00:00"
     }
   ],
   "scheduled_slots": [
@@ -1196,9 +1256,13 @@
         [
           7244.0,
           7272.0
+        ],
+        [
+          935.0,
+          963.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T21:44:07.353336+00:00"
+      "last_deleted_at": "2026-11-30T22:59:33.071547+00:00"
     },
     "e-LIKNugH8g": {
       "title": "Grand Theft Auto 6 - Part 4 - Lucia Comes Home From Prison",
@@ -5093,9 +5157,13 @@
         [
           149.0,
           177.0
+        ],
+        [
+          338.0,
+          366.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T21:37:16.699001+00:00"
+      "last_deleted_at": "2026-11-30T23:03:48.574185+00:00"
     },
     "CZfDwNL7yB0": {
       "title": "GTA 6 | Free Roam Gameplay - Exploring Vice City & Police Chase",
@@ -5137,9 +5205,13 @@
         [
           935.0,
           963.1
+        ],
+        [
+          224.0,
+          252.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T21:35:37.526066+00:00"
+      "last_deleted_at": "2026-11-30T23:06:30.715986+00:00"
     },
     "9lcsRzvkbwI": {
       "title": "GTA 6: Lucia Port Gellhorn Police Chase! (GTA 6 Free Roam Gameplay)",
@@ -5205,9 +5277,13 @@
         [
           476.0,
           504.0
+        ],
+        [
+          96.0,
+          124.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T22:39:02.202035+00:00"
+      "last_deleted_at": "2026-11-30T23:01:59.551410+00:00"
     },
     "jyfHzP7PjmQ": {
       "title": "Grand Theft Auto 6 (GTA 6) – Open World Free Roam Gameplay | Hijacking , Police Fight etc  (PS5 4K)",
@@ -5273,9 +5349,13 @@
         [
           472.0,
           500.0
+        ],
+        [
+          1715.0,
+          1743.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T21:41:03.334990+00:00"
+      "last_deleted_at": "2026-11-30T23:04:16.957197+00:00"
     },
     "avLzYsk83TY": {
       "title": "I Stole a SRT TRACKHAWK and UPGRADED it GTA 6!",
@@ -5313,9 +5393,13 @@
         [
           1065.0,
           1093.1
+        ],
+        [
+          90.0,
+          118.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T21:35:07.718293+00:00"
+      "last_deleted_at": "2026-11-30T23:07:18.165845+00:00"
     },
     "Rrb85OTk8f0": {
       "title": "GTA 6 – Insane Vice City Open World Heist Spree 5 Star Police Chase Evasion! (4K PS5 Pro)",
@@ -5333,9 +5417,13 @@
         [
           2489.0,
           2517.0
+        ],
+        [
+          2105.0,
+          2133.1
         ]
       ],
-      "last_deleted_at": "2026-11-29T21:46:48.675943+00:00"
+      "last_deleted_at": "2026-11-30T22:56:43.984532+00:00"
     },
     "BiCHYiP8ojQ": {
       "title": "GTA 6 Open World Free Roam Gameplay– Hijack Bus & Police Chase | INSANE Bus Chase Gameplay - PS5",
@@ -5397,9 +5485,13 @@
         [
           4380.0,
           4408.0
+        ],
+        [
+          6972.0,
+          7000.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T22:36:55.409308+00:00"
+      "last_deleted_at": "2026-11-30T22:57:41.088462+00:00"
     },
     "9KcLZZWFDm4": {
       "title": "GTA 5 LIVE #gta5 #gtav #gaming",
@@ -5909,9 +6001,13 @@
         [
           1071.0,
           1099.0
+        ],
+        [
+          612.0,
+          640.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T22:36:01.158108+00:00"
+      "last_deleted_at": "2026-11-30T22:57:14.814343+00:00"
     },
     "MaKJ-7c0ISo": {
       "title": "I Robbed TWO BIG BANKS in GTA 6 free roam (6 STARS)",
@@ -5925,9 +6021,13 @@
         [
           740.0,
           768.0
+        ],
+        [
+          291.0,
+          319.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T21:46:18.254186+00:00"
+      "last_deleted_at": "2026-11-30T22:59:59.951342+00:00"
     },
     "MXMw7g_V_E4": {
       "title": "25 Secret Gameplay Mechanics in GTA 6",
@@ -5941,9 +6041,13 @@
         [
           801.0,
           829.0
+        ],
+        [
+          415.0,
+          443.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T21:45:09.444011+00:00"
+      "last_deleted_at": "2026-11-30T23:00:29.459413+00:00"
     },
     "B5aAeVTWOYE": {
       "title": "GTA 6 - FREE ROAM POLICE CHASE & STEALING A JET PS5 PRO GAMEPLAY",
@@ -5957,9 +6061,13 @@
         [
           675.0,
           703.1
+        ],
+        [
+          805.0,
+          833.1
         ]
       ],
-      "last_deleted_at": "2026-11-29T21:43:37.516464+00:00"
+      "last_deleted_at": "2026-11-30T22:56:15.920537+00:00"
     },
     "77C8Q8vXKLo": {
       "title": "GTA 6 Police Chases Are AMAZING! (5 Star Rampage & Escape; Hot Together Achievement)",
@@ -5973,9 +6081,12 @@
         [
           876.0,
           904.0
+        ],
+        [
+          742.0,
+          770.0
         ]
-      ],
-      "last_deleted_at": "2026-11-29T21:45:47.820636+00:00"
+      ]
     },
     "RtghspIPQeU": {
       "title": "GTA 6 - Best Ending (True Ending)",
@@ -5989,9 +6100,13 @@
         [
           356.0,
           384.0
+        ],
+        [
+          291.0,
+          319.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T21:44:34.761374+00:00"
+      "last_deleted_at": "2026-11-30T23:02:27.215598+00:00"
     },
     "fLU79sRh1Gk": {
       "title": "GTA 6 IS FINALLY HERE! (Grand Theft Auto VI #1)",
@@ -6041,9 +6156,13 @@
         [
           13281.0,
           13309.0
+        ],
+        [
+          16535.0,
+          16563.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T22:33:56.153671+00:00"
+      "last_deleted_at": "2026-11-30T23:05:15.322891+00:00"
     },
     "nABL5V-0ZWA": {
       "title": "GTA 6 - Part 12 - Meeting Raul Was A Disaster",
@@ -6789,9 +6908,13 @@
         [
           14390.0,
           14418.0
+        ],
+        [
+          1006.0,
+          1034.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T20:37:40.143746+00:00"
+      "last_deleted_at": "2026-11-30T23:02:51.075385+00:00"
     },
     "bAFZrojvCp4": {
       "title": "GTA 6 - The $5,000,000 Cartel Bank Heist (4K PS5 Pro)",
@@ -6845,9 +6968,13 @@
         [
           1652.0,
           1680.0
+        ],
+        [
+          474.0,
+          502.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T22:36:27.305178+00:00"
+      "last_deleted_at": "2026-11-30T22:59:07.484906+00:00"
     },
     "lh3QeJ2kKww": {
       "title": "Robbing The BEST Stores in GTA 6 FREE ROAM! (Max Money)",
@@ -7208,6 +7335,30 @@
         ]
       ],
       "last_deleted_at": "2026-11-30T20:42:54.756050+00:00"
+    },
+    "CtOzPk5o2QQ": {
+      "title": "It's so good! GTA6 LIVESTREAM w/ DansGaming - PS5 Pro Gameplay - Part 12",
+      "channel_name": "DansGaming",
+      "duration": 21778.0,
+      "checked_ranges": [
+        [
+          20819.0,
+          20847.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-30T23:01:32.349499+00:00"
+    },
+    "_WFaBiC8JkI": {
+      "title": "LUCIA DESERVES BETTER | GTA VI",
+      "channel_name": "CarryisLive",
+      "duration": 13092.0,
+      "checked_ranges": [
+        [
+          3789.0,
+          3817.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-30T23:06:50.987245+00:00"
     }
   },
   "exhausted_ids": [],
