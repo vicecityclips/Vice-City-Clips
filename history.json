@@ -41,7 +41,253 @@
       "timestamp": "2026-11-23T04:59:34.059527+00:00"
     }
   ],
-  "vault_queue": [],
+  "vault_queue": [
+    {
+      "vault_path": "clip_vault/6n8FQKK2iTE_12s.mp4",
+      "video_id": "6n8FQKK2iTE",
+      "channel_name": "Hollow",
+      "source_title": "GTA 6 - Part 3 - Picking Up Lucia From Prison",
+      "source_total_dur": 6356.0,
+      "source_start_sec": 2365.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.34,
+      "transcript_en": "I'm gonna use this. Look, he's got his hair on a pony tail because it's long, right? From the fear coming off, any had made out. The hamlet correction of facility. Woo! Yo! It's happening! Now letting me out. Well, for real? Where? I don't know.",
+      "word_events": [
+        {
+          "word": "I'm",
+          "start": 0.0,
+          "end": 0.0
+        },
+        {
+          "word": "gonna",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "word": "use",
+          "start": 0.14,
+          "end": 0.14
+        },
+        {
+          "word": "this.",
+          "start": 0.14,
+          "end": 0.74
+        },
+        {
+          "word": "Look,",
+          "start": 1.2,
+          "end": 1.7
+        },
+        {
+          "word": "he's",
+          "start": 9.56,
+          "end": 9.8
+        },
+        {
+          "word": "got",
+          "start": 9.8,
+          "end": 9.9
+        },
+        {
+          "word": "his",
+          "start": 9.9,
+          "end": 10.08
+        },
+        {
+          "word": "hair",
+          "start": 10.08,
+          "end": 10.18
+        },
+        {
+          "word": "on",
+          "start": 10.18,
+          "end": 10.32
+        },
+        {
+          "word": "a",
+          "start": 10.32,
+          "end": 10.4
+        },
+        {
+          "word": "pony",
+          "start": 10.4,
+          "end": 10.6
+        },
+        {
+          "word": "tail",
+          "start": 10.6,
+          "end": 10.8
+        },
+        {
+          "word": "because",
+          "start": 10.8,
+          "end": 10.96
+        },
+        {
+          "word": "it's",
+          "start": 10.96,
+          "end": 11.2
+        },
+        {
+          "word": "long,",
+          "start": 11.2,
+          "end": 11.46
+        },
+        {
+          "word": "right?",
+          "start": 11.52,
+          "end": 11.76
+        },
+        {
+          "word": "From",
+          "start": 15.44,
+          "end": 15.64
+        },
+        {
+          "word": "the",
+          "start": 15.64,
+          "end": 16.12
+        },
+        {
+          "word": "fear",
+          "start": 16.12,
+          "end": 16.38
+        },
+        {
+          "word": "coming",
+          "start": 16.38,
+          "end": 16.66
+        },
+        {
+          "word": "off,",
+          "start": 16.66,
+          "end": 17.18
+        },
+        {
+          "word": "any",
+          "start": 17.3,
+          "end": 17.44
+        },
+        {
+          "word": "had",
+          "start": 17.44,
+          "end": 17.62
+        },
+        {
+          "word": "made",
+          "start": 17.62,
+          "end": 17.9
+        },
+        {
+          "word": "out.",
+          "start": 17.9,
+          "end": 18.15
+        },
+        {
+          "word": "The",
+          "start": 18.68,
+          "end": 18.84
+        },
+        {
+          "word": "hamlet",
+          "start": 18.84,
+          "end": 19.14
+        },
+        {
+          "word": "correction",
+          "start": 19.14,
+          "end": 19.5
+        },
+        {
+          "word": "of",
+          "start": 19.5,
+          "end": 19.7
+        },
+        {
+          "word": "facility.",
+          "start": 19.7,
+          "end": 20.04
+        },
+        {
+          "word": "Woo!",
+          "start": 20.74,
+          "end": 20.88
+        },
+        {
+          "word": "Yo!",
+          "start": 20.88,
+          "end": 21.12
+        },
+        {
+          "word": "It's",
+          "start": 21.68,
+          "end": 21.96
+        },
+        {
+          "word": "happening!",
+          "start": 21.96,
+          "end": 22.22
+        },
+        {
+          "word": "Now",
+          "start": 22.82,
+          "end": 22.92
+        },
+        {
+          "word": "letting",
+          "start": 22.92,
+          "end": 23.08
+        },
+        {
+          "word": "me",
+          "start": 23.08,
+          "end": 23.38
+        },
+        {
+          "word": "out.",
+          "start": 23.38,
+          "end": 23.72
+        },
+        {
+          "word": "Well,",
+          "start": 24.3,
+          "end": 24.5
+        },
+        {
+          "word": "for",
+          "start": 25.0,
+          "end": 25.26
+        },
+        {
+          "word": "real?",
+          "start": 25.26,
+          "end": 25.6
+        },
+        {
+          "word": "Where?",
+          "start": 26.14,
+          "end": 26.28
+        },
+        {
+          "word": "I",
+          "start": 26.86,
+          "end": 27.2
+        },
+        {
+          "word": "don't",
+          "start": 27.2,
+          "end": 27.38
+        },
+        {
+          "word": "know.",
+          "start": 27.38,
+          "end": 27.74
+        }
+      ],
+      "harvested_at": "2026-11-30T16:51:43.066847+00:00"
+    }
+  ],
   "scheduled_slots": [
     "2026-11-23T02:00:00Z",
     "2026-11-23T14:00:00Z",
@@ -402,9 +648,13 @@
         [
           1327.0,
           1355.0
+        ],
+        [
+          2755.0,
+          2783.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T15:34:09.342587+00:00"
+      "last_deleted_at": "2026-11-30T16:52:54.747674+00:00"
     },
     "Is0geNyXdRc": {
       "title": "we need to talk about animals in GTA 6",
@@ -1094,9 +1344,13 @@
         [
           2357.0,
           2385.0
+        ],
+        [
+          1973.0,
+          2001.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T14:45:18.532914+00:00"
+      "last_deleted_at": "2026-11-30T16:54:11.075042+00:00"
     },
     "78_aTj6ay5M": {
       "title": "GTA 6 - ALL ENDINGS (Good, Bad, Secret, True)",
@@ -1214,9 +1468,13 @@
         [
           1912.0,
           1940.0
+        ],
+        [
+          2489.0,
+          2517.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T16:36:25.615789+00:00"
+      "last_deleted_at": "2026-11-30T16:52:30.250165+00:00"
     },
     "AmcY5pQBMp0": {
       "title": "GTA 6 Gameplay Walkthrough - Part 6!! 🔴",
@@ -1378,9 +1636,13 @@
         [
           5416.0,
           5444.0
+        ],
+        [
+          6596.0,
+          6624.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T16:33:35.630121+00:00"
+      "last_deleted_at": "2026-11-30T16:49:17.307857+00:00"
     },
     "45FqURpMNCs": {
       "title": "GTA 6 - CHAPTER 2! Playing GTA 6 for the First Time",
@@ -1482,9 +1744,13 @@
         [
           19645.0,
           19673.0
+        ],
+        [
+          4632.0,
+          4660.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T15:42:25.440332+00:00"
+      "last_deleted_at": "2026-11-30T16:50:57.425921+00:00"
     },
     "4H1EnZRwoQ0": {
       "title": "GTA 6 - Full Chapter 5 Walkthrough (No Commentary) 4K",
@@ -1634,9 +1900,13 @@
         [
           2753.0,
           2781.0
+        ],
+        [
+          1768.0,
+          1796.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T16:41:29.136750+00:00"
+      "last_deleted_at": "2026-11-30T16:51:22.564344+00:00"
     },
     "ByAS0Ak3-qA": {
       "title": "Grand Theft Auto VI Gameplay Walkthrough Part 1 [GTA 6] - No Commentary",
@@ -1758,9 +2028,13 @@
         [
           2548.0,
           2576.0
+        ],
+        [
+          12759.0,
+          12787.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T14:44:44.386170+00:00"
+      "last_deleted_at": "2026-11-30T16:55:59.207380+00:00"
     },
     "GWEt9P9FsfM": {
       "title": "Grand Theft Auto 6 - Part 3 - Getting Ripped",
@@ -2050,9 +2324,13 @@
         [
           5286.0,
           5314.0
+        ],
+        [
+          2556.0,
+          2584.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T16:34:10.480504+00:00"
+      "last_deleted_at": "2026-11-30T16:53:17.814249+00:00"
     },
     "Wu1xFlGRscE": {
       "title": "Valkyrae plays GTA VI (Part 1)",
@@ -2158,9 +2436,13 @@
         [
           8142.0,
           8170.0
+        ],
+        [
+          421.0,
+          449.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T16:41:53.521574+00:00"
+      "last_deleted_at": "2026-11-30T16:58:36.090899+00:00"
     },
     "68JfbN8uwLo": {
       "title": "Full Chapter 1 Playthrough In Grand Theft Auto 6",
@@ -2590,9 +2872,13 @@
         [
           5290.0,
           5318.0
+        ],
+        [
+          551.0,
+          579.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T16:35:58.648373+00:00"
+      "last_deleted_at": "2026-11-30T16:50:08.825497+00:00"
     },
     "PDqRBXHcTxo": {
       "title": "🔴 LIVE! - PLAYING GTA 6 RIGHT NOW! (PS5 PRO)",
@@ -3559,9 +3845,13 @@
         [
           7957.0,
           7985.0
+        ],
+        [
+          411.0,
+          439.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T16:43:01.964470+00:00"
+      "last_deleted_at": "2026-11-30T16:49:41.542103+00:00"
     },
     "ac5wYqgCK3Q": {
       "title": "It's so good! GTA6 LIVESTREAM w/ DansGaming - PS5 Pro Gameplay - Part 9",
@@ -3603,9 +3893,13 @@
         [
           2743.0,
           2771.0
+        ],
+        [
+          1071.0,
+          1099.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T13:59:39.930661+00:00"
+      "last_deleted_at": "2026-11-30T16:59:22.661408+00:00"
     },
     "QpnimMR63uA": {
       "title": "The Vanoss Crew Plays GTA 6! (Full Livestream VOD) [Day 2 - Part 1]",
@@ -3643,9 +3937,13 @@
         [
           155.0,
           183.0
+        ],
+        [
+          681.0,
+          709.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T15:32:33.554929+00:00"
+      "last_deleted_at": "2026-11-30T16:55:32.821537+00:00"
     },
     "bKQOP87Ac04": {
       "title": "GTA 6 - The Big Score Heist Mission (4K ULTRA HD)",
@@ -3663,9 +3961,13 @@
         [
           1065.0,
           1093.0
+        ],
+        [
+          1000.0,
+          1028.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T15:32:01.532806+00:00"
+      "last_deleted_at": "2026-11-30T16:56:25.962123+00:00"
     },
     "YmUcpqsj1MY": {
       "title": "playing GTA6",
@@ -3755,9 +4057,13 @@
         [
           612.0,
           640.0
+        ],
+        [
+          935.0,
+          963.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T16:38:20.676789+00:00"
+      "last_deleted_at": "2026-11-30T16:53:42.747920+00:00"
     },
     "o9EDyUGfBbA": {
       "title": "Sneaking Into the Police Station in GTA 6 (Free Roam)",
@@ -3903,9 +4209,13 @@
         [
           340.0,
           368.0
+        ],
+        [
+          876.0,
+          904.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T14:37:17.933197+00:00"
+      "last_deleted_at": "2026-11-30T16:50:32.532278+00:00"
     },
     "7P7ptD7ykiw": {
       "title": "GTA 6 - All 13 Endings Breakdown",
@@ -4248,9 +4558,12 @@
         [
           6135.0,
           6163.0
+        ],
+        [
+          2365.0,
+          2393.0
         ]
-      ],
-      "last_deleted_at": "2026-11-29T16:41:03.181029+00:00"
+      ]
     },
     "ey0qks0aQ-c": {
       "title": "GTA 6 - Ocean Beach Shootout + Five Star Escape",
@@ -4396,9 +4709,13 @@
         [
           1071.0,
           1099.0
+        ],
+        [
+          20492.0,
+          20520.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T15:40:07.198067+00:00"
+      "last_deleted_at": "2026-11-30T16:58:11.504963+00:00"
     },
     "z5pdLrtQT3s": {
       "title": "GTA 6 is the FUNNIEST VIDEO GAME EVER!!",
@@ -5012,9 +5329,13 @@
         [
           805.0,
           833.0
+        ],
+        [
+          5361.0,
+          5389.0
         ]
       ],
-      "last_deleted_at": "2026-11-29T14:40:45.155665+00:00"
+      "last_deleted_at": "2026-11-30T16:55:07.614111+00:00"
     },
     "IrcNkgDu4_k": {
       "title": "Grand Theft Auto VI #3 (STARTING CHAPTER 3) | Joe Bartolozzi",
