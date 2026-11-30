@@ -5312,9 +5312,13 @@
         [
           415.0,
           443.0
+        ],
+        [
+          350.0,
+          378.0
         ]
       ],
-      "last_deleted_at": "2026-11-28T23:32:58.779366+00:00"
+      "last_deleted_at": "2026-11-30T02:13:35.803664+00:00"
     },
     "kdaWgNJwekw": {
       "title": "GTA 6 Free Roam Chaos: Testing Cops, NPCs & Destruction (4K)",
@@ -5975,6 +5979,42 @@
         ]
       ],
       "last_deleted_at": "2026-11-30T00:43:51.354001+00:00"
+    },
+    "sVfoRNY4tBc": {
+      "title": "🔴 GTA 6 FREE ROAM - EXPLORING THE MAP! (Finding Secret Cars, Locations & Events)",
+      "channel_name": "XpertThief",
+      "duration": 15304.0,
+      "checked_ranges": [
+        [
+          11666.0,
+          11694.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-30T02:11:43.678167+00:00"
+    },
+    "BJDnGSkReWo": {
+      "title": "Ocean View Beach Rampage - GTA 6 Gameplay",
+      "channel_name": "TmarTn2",
+      "duration": 1144.0,
+      "checked_ranges": [
+        [
+          537.0,
+          565.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-30T02:15:04.215589+00:00"
+    },
+    "WiL9QZtZ_M0": {
+      "title": "The GTA 6 BEACH… it’s INCREDIBLE 🌴😳 (Gameplay)",
+      "channel_name": "Thoomas and Thoomas 2.0",
+      "duration": 1085.0,
+      "checked_ranges": [
+        [
+          415.0,
+          443.0
+        ]
+      ],
+      "last_deleted_at": "2026-11-30T02:15:40.572758+00:00"
     }
   },
   "exhausted_ids": [],
