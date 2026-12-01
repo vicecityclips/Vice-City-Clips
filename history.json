@@ -41,313 +41,7 @@
       "timestamp": "2026-11-23T04:59:34.059527+00:00"
     }
   ],
-  "vault_queue": [
-    {
-      "vault_path": "clip_vault/6n8FQKK2iTE_12s.mp4",
-      "video_id": "6n8FQKK2iTE",
-      "channel_name": "Hollow",
-      "source_title": "GTA 6 - Part 3 - Picking Up Lucia From Prison",
-      "source_total_dur": 6356.0,
-      "source_start_sec": 2365.0,
-      "duration_sec": 28.0,
-      "local_peak_sec": 11.0,
-      "viral_score": 7.34,
-      "transcript_en": "I'm gonna use this. Look, he's got his hair on a pony tail because it's long, right? From the fear coming off, any had made out. The hamlet correction of facility. Woo! Yo! It's happening! Now letting me out. Well, for real? Where? I don't know.",
-      "word_events": [
-        {
-          "word": "I'm",
-          "start": 0.0,
-          "end": 0.0
-        },
-        {
-          "word": "gonna",
-          "start": 0.0,
-          "end": 0.14
-        },
-        {
-          "word": "use",
-          "start": 0.14,
-          "end": 0.14
-        },
-        {
-          "word": "this.",
-          "start": 0.14,
-          "end": 0.74
-        },
-        {
-          "word": "Look,",
-          "start": 1.2,
-          "end": 1.7
-        },
-        {
-          "word": "he's",
-          "start": 9.56,
-          "end": 9.8
-        },
-        {
-          "word": "got",
-          "start": 9.8,
-          "end": 9.9
-        },
-        {
-          "word": "his",
-          "start": 9.9,
-          "end": 10.08
-        },
-        {
-          "word": "hair",
-          "start": 10.08,
-          "end": 10.18
-        },
-        {
-          "word": "on",
-          "start": 10.18,
-          "end": 10.32
-        },
-        {
-          "word": "a",
-          "start": 10.32,
-          "end": 10.4
-        },
-        {
-          "word": "pony",
-          "start": 10.4,
-          "end": 10.6
-        },
-        {
-          "word": "tail",
-          "start": 10.6,
-          "end": 10.8
-        },
-        {
-          "word": "because",
-          "start": 10.8,
-          "end": 10.96
-        },
-        {
-          "word": "it's",
-          "start": 10.96,
-          "end": 11.2
-        },
-        {
-          "word": "long,",
-          "start": 11.2,
-          "end": 11.46
-        },
-        {
-          "word": "right?",
-          "start": 11.52,
-          "end": 11.76
-        },
-        {
-          "word": "From",
-          "start": 15.44,
-          "end": 15.64
-        },
-        {
-          "word": "the",
-          "start": 15.64,
-          "end": 16.12
-        },
-        {
-          "word": "fear",
-          "start": 16.12,
-          "end": 16.38
-        },
-        {
-          "word": "coming",
-          "start": 16.38,
-          "end": 16.66
-        },
-        {
-          "word": "off,",
-          "start": 16.66,
-          "end": 17.18
-        },
-        {
-          "word": "any",
-          "start": 17.3,
-          "end": 17.44
-        },
-        {
-          "word": "had",
-          "start": 17.44,
-          "end": 17.62
-        },
-        {
-          "word": "made",
-          "start": 17.62,
-          "end": 17.9
-        },
-        {
-          "word": "out.",
-          "start": 17.9,
-          "end": 18.15
-        },
-        {
-          "word": "The",
-          "start": 18.68,
-          "end": 18.84
-        },
-        {
-          "word": "hamlet",
-          "start": 18.84,
-          "end": 19.14
-        },
-        {
-          "word": "correction",
-          "start": 19.14,
-          "end": 19.5
-        },
-        {
-          "word": "of",
-          "start": 19.5,
-          "end": 19.7
-        },
-        {
-          "word": "facility.",
-          "start": 19.7,
-          "end": 20.04
-        },
-        {
-          "word": "Woo!",
-          "start": 20.74,
-          "end": 20.88
-        },
-        {
-          "word": "Yo!",
-          "start": 20.88,
-          "end": 21.12
-        },
-        {
-          "word": "It's",
-          "start": 21.68,
-          "end": 21.96
-        },
-        {
-          "word": "happening!",
-          "start": 21.96,
-          "end": 22.22
-        },
-        {
-          "word": "Now",
-          "start": 22.82,
-          "end": 22.92
-        },
-        {
-          "word": "letting",
-          "start": 22.92,
-          "end": 23.08
-        },
-        {
-          "word": "me",
-          "start": 23.08,
-          "end": 23.38
-        },
-        {
-          "word": "out.",
-          "start": 23.38,
-          "end": 23.72
-        },
-        {
-          "word": "Well,",
-          "start": 24.3,
-          "end": 24.5
-        },
-        {
-          "word": "for",
-          "start": 25.0,
-          "end": 25.26
-        },
-        {
-          "word": "real?",
-          "start": 25.26,
-          "end": 25.6
-        },
-        {
-          "word": "Where?",
-          "start": 26.14,
-          "end": 26.28
-        },
-        {
-          "word": "I",
-          "start": 26.86,
-          "end": 27.2
-        },
-        {
-          "word": "don't",
-          "start": 27.2,
-          "end": 27.38
-        },
-        {
-          "word": "know.",
-          "start": 27.38,
-          "end": 27.74
-        }
-      ],
-      "harvested_at": "2026-11-30T16:51:43.066847+00:00"
-    },
-    {
-      "vault_path": "clip_vault/77C8Q8vXKLo_14s.mp4",
-      "video_id": "77C8Q8vXKLo",
-      "channel_name": "GhillieMaster",
-      "source_title": "GTA 6 Police Chases Are AMAZING! (5 Star Rampage & Escape; Hot Together Achievement)",
-      "source_total_dur": 1154.0,
-      "source_start_sec": 742.0,
-      "duration_sec": 28.0,
-      "local_peak_sec": 11.0,
-      "viral_score": 6.67,
-      "transcript_en": "Watch this we're gonna land in here. Jump Lucia!",
-      "word_events": [
-        {
-          "word": "Watch",
-          "start": 9.71,
-          "end": 10.35
-        },
-        {
-          "word": "this",
-          "start": 10.35,
-          "end": 10.57
-        },
-        {
-          "word": "we're",
-          "start": 10.57,
-          "end": 10.75
-        },
-        {
-          "word": "gonna",
-          "start": 10.75,
-          "end": 10.87
-        },
-        {
-          "word": "land",
-          "start": 10.87,
-          "end": 11.07
-        },
-        {
-          "word": "in",
-          "start": 11.07,
-          "end": 11.27
-        },
-        {
-          "word": "here.",
-          "start": 11.27,
-          "end": 11.85
-        },
-        {
-          "word": "Jump",
-          "start": 12.59,
-          "end": 13.11
-        },
-        {
-          "word": "Lucia!",
-          "start": 13.11,
-          "end": 13.63
-        }
-      ],
-      "harvested_at": "2026-11-30T22:58:08.015617+00:00"
-    }
-  ],
+  "vault_queue": [],
   "scheduled_slots": [
     "2026-11-23T02:00:00Z",
     "2026-11-23T14:00:00Z",
@@ -358,7 +52,8 @@
     "2026-11-25T12:25:00Z",
     "2026-11-28T17:05:00Z",
     "2026-11-29T09:15:00Z",
-    "2026-11-29T19:00:00Z"
+    "2026-11-29T19:00:00Z",
+    "2026-12-01T14:57:00Z"
   ],
   "uploads": [
     {
@@ -465,6 +160,18 @@
       "publish_hour_ist": 0,
       "scheduled_for": "2026-11-29T19:00:00Z",
       "uploaded_at": "2026-11-29T17:49:05.655719+00:00"
+    },
+    {
+      "title": "White Plane Smashes Building! 😱 GTA 6 Mayhem",
+      "url": "https://youtube.com/shorts/4UieQtFSyik",
+      "type": "short",
+      "clip_count": 2,
+      "duration_sec": 55.19,
+      "hook_style": "question",
+      "style_version": "v1.2",
+      "publish_hour_ist": 20,
+      "scheduled_for": "2026-12-01T14:57:00Z",
+      "uploaded_at": "2026-12-01T14:00:48.170676+00:00"
     }
   ],
   "revisit_pool": {
@@ -4842,8 +4549,13 @@
         [
           2365.0,
           2393.0
+        ],
+        [
+          2365.0,
+          2393.0
         ]
-      ]
+      ],
+      "last_deleted_at": "2026-12-01T14:00:48.170122+00:00"
     },
     "ey0qks0aQ-c": {
       "title": "GTA 6 - Ocean Beach Shootout + Five Star Escape",
@@ -6145,8 +5857,13 @@
         [
           742.0,
           770.0
+        ],
+        [
+          742.0,
+          770.0
         ]
-      ]
+      ],
+      "last_deleted_at": "2026-12-01T14:00:48.170653+00:00"
     },
     "RtghspIPQeU": {
       "title": "GTA 6 - Best Ending (True Ending)",
@@ -6856,9 +6573,13 @@
         [
           352.0,
           380.0
+        ],
+        [
+          411.0,
+          439.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T11:49:44.498679+00:00"
+      "last_deleted_at": "2026-12-01T13:53:12.509283+00:00"
     },
     "eywmEIDYTMg": {
       "title": "The Vanoss Crew Plays GTA 6! (Full Livestream VOD) [Day 1 - Part 2]",
@@ -6872,9 +6593,13 @@
         [
           2755.0,
           2783.1
+        ],
+        [
+          7961.0,
+          7989.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T12:52:42.032478+00:00"
+      "last_deleted_at": "2026-12-01T13:54:13.952373+00:00"
     },
     "xKwfE3zKW8s": {
       "title": "Grand Theft Auto VI - Gameplay Walkthrough Part 1 - Jason and Lucia! (GTA6)",
@@ -6904,9 +6629,13 @@
         [
           4563.0,
           4591.1
+        ],
+        [
+          7961.0,
+          7989.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T12:55:41.746941+00:00"
+      "last_deleted_at": "2026-12-01T13:57:09.595941+00:00"
     },
     "noA1Lq9Aak8": {
       "title": "THE TIME HAS FINALLY COME!!! | Grand Theft Auto VI VOD (pt.1)",
@@ -6920,9 +6649,13 @@
         [
           9066.0,
           9094.1
+        ],
+        [
+          9704.0,
+          9732.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T12:56:43.410953+00:00"
+      "last_deleted_at": "2026-12-01T13:51:32.583767+00:00"
     },
     "Gonim4u1nJs": {
       "title": "Grand Theft Auto VI - Gameplay Walkthrough Part 5 - Drugs and Meditation (GTA6)",
@@ -6936,9 +6669,13 @@
         [
           4516.0,
           4544.1
+        ],
+        [
+          3990.0,
+          4018.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T12:54:35.301970+00:00"
+      "last_deleted_at": "2026-12-01T13:55:42.752084+00:00"
     },
     "mT7DP82S3jA": {
       "title": "GTA 6 Free Roam Turns Into An INSANE Police Chase 😱🚔🔥",
@@ -7504,9 +7241,13 @@
         [
           5745.0,
           5773.0
+        ],
+        [
+          8605.0,
+          8633.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T11:52:14.415858+00:00"
+      "last_deleted_at": "2026-12-01T13:56:41.341137+00:00"
     },
     "BWUjs-FxGIU": {
       "title": "DON'T Finish Chapter 3 in GTA 6 Until You Do THIS!",
@@ -7516,9 +7257,13 @@
         [
           155.0,
           183.0
+        ],
+        [
+          480.0,
+          508.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T11:53:56.222286+00:00"
+      "last_deleted_at": "2026-12-01T13:55:14.351966+00:00"
     },
     "jPuLCRLJy-0": {
       "title": "I Busted 50 Extreme Myths in GTA 6..",
@@ -7528,9 +7273,13 @@
         [
           155.0,
           183.0
+        ],
+        [
+          545.0,
+          573.1
         ]
       ],
-      "last_deleted_at": "2026-11-30T11:54:25.011016+00:00"
+      "last_deleted_at": "2026-12-01T13:52:44.529979+00:00"
     },
     "5EKpyIzreng": {
       "title": "GTA 6 - Mission #20 - Discharge Time (PS5 Pro 4K)",
@@ -7783,6 +7532,18 @@
         ]
       ],
       "last_deleted_at": "2026-12-01T11:21:16.392144+00:00"
+    },
+    "7XuzT5dV3ZQ": {
+      "title": "WELCOME TO VICE CITY! 🔥| GTA 6 Tamil Gameplay – Part 13",
+      "channel_name": "Tamil Ultimate Gaming",
+      "duration": 2048.0,
+      "checked_ranges": [
+        [
+          734.0,
+          762.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-01T13:50:05.232289+00:00"
     }
   },
   "exhausted_ids": [],
@@ -7846,7 +7607,7 @@
       "weight_humor_twist": 0.3,
       "creative_directive": "Start immediately mid-action within 1.5s, then execute a 1.2x climax zoom at the absurd payoff point with visual emphasis and preserved action audio."
     },
-    "pending_target_slot": "2026-12-01T14:15:00Z",
+    "pending_target_slot": "",
     "last_hook_scout_date": "2026-12-01",
     "last_style_evolved_at": "2026-11-28T15:46:45.808523+00:00",
     "last_tuned_week": "",
