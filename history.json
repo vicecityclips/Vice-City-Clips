@@ -1672,9 +1672,13 @@
         [
           11211.0,
           11239.0
+        ],
+        [
+          10683.0,
+          10711.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T00:46:04.204292+00:00"
+      "last_deleted_at": "2026-12-01T03:09:05.568309+00:00"
     },
     "6E2cBXFCDyQ": {
       "title": "GTA 6 - Stealing a Jet From the Military Base",
@@ -6280,9 +6284,13 @@
         [
           350.0,
           378.0
+        ],
+        [
+          155.0,
+          183.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T02:13:35.803664+00:00"
+      "last_deleted_at": "2026-12-01T03:03:06.922116+00:00"
     },
     "kdaWgNJwekw": {
       "title": "GTA 6 Free Roam Chaos: Testing Cops, NPCs & Destruction (4K)",
@@ -6296,9 +6304,13 @@
         [
           545.0,
           573.1
+        ],
+        [
+          291.0,
+          319.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T00:42:51.343915+00:00"
+      "last_deleted_at": "2026-12-01T03:02:06.401421+00:00"
     },
     "2AifkPOJoV4": {
       "title": "Can You SINK The Cruise Ship In GTA 6?",
@@ -7140,9 +7152,13 @@
         [
           6058.0,
           6086.0
+        ],
+        [
+          4646.0,
+          4674.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T00:43:51.354001+00:00"
+      "last_deleted_at": "2026-12-01T03:07:08.517590+00:00"
     },
     "sVfoRNY4tBc": {
       "title": "🔴 GTA 6 FREE ROAM - EXPLORING THE MAP! (Finding Secret Cars, Locations & Events)",
@@ -7152,9 +7168,13 @@
         [
           11666.0,
           11694.0
+        ],
+        [
+          5290.0,
+          5318.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T02:11:43.678167+00:00"
+      "last_deleted_at": "2026-12-01T03:09:34.809276+00:00"
     },
     "BJDnGSkReWo": {
       "title": "Ocean View Beach Rampage - GTA 6 Gameplay",
@@ -7164,9 +7184,13 @@
         [
           537.0,
           565.0
+        ],
+        [
+          1000.0,
+          1028.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T02:15:04.215589+00:00"
+      "last_deleted_at": "2026-12-01T03:10:13.650677+00:00"
     },
     "WiL9QZtZ_M0": {
       "title": "The GTA 6 BEACH… it’s INCREDIBLE 🌴😳 (Gameplay)",
@@ -7176,9 +7200,13 @@
         [
           415.0,
           443.0
+        ],
+        [
+          90.0,
+          118.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T02:15:40.572758+00:00"
+      "last_deleted_at": "2026-12-01T03:10:47.442334+00:00"
     },
     "bA6ft8ob3Gk": {
       "title": "I Robbed EVERY VAULT in GTA 6 and Nobody Noticed",
@@ -7527,6 +7555,18 @@
         ]
       ],
       "last_deleted_at": "2026-12-01T01:05:33.599945+00:00"
+    },
+    "QOWvGLabX-o": {
+      "title": "GTA 6 – Raul’s EPIC Bank Robbery Getaway! (Police Chase Mission)",
+      "channel_name": "Champs Network",
+      "duration": 951.0,
+      "checked_ranges": [
+        [
+          480.0,
+          508.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-01T03:05:12.643502+00:00"
     }
   },
   "exhausted_ids": [],
