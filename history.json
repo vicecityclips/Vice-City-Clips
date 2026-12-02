@@ -41,272 +41,7 @@
       "timestamp": "2026-11-23T04:59:34.059527+00:00"
     }
   ],
-  "vault_queue": [
-    {
-      "vault_path": "clip_vault/izXcd-bU72k_8s.mp4",
-      "video_id": "izXcd-bU72k",
-      "channel_name": "IShowSpeed",
-      "source_title": "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
-      "source_total_dur": 20702.0,
-      "source_start_sec": 4831.0,
-      "duration_sec": 28.0,
-      "local_peak_sec": 11.0,
-      "viral_score": 7.34,
-      "transcript_en": "No, hey, now come on, bro. Don't take care of that. Nooo, easy! Told you.",
-      "word_events": [
-        {
-          "word": "No,",
-          "start": 0.0,
-          "end": 0.34
-        },
-        {
-          "word": "hey,",
-          "start": 0.4,
-          "end": 0.48
-        },
-        {
-          "word": "now",
-          "start": 0.64,
-          "end": 0.72
-        },
-        {
-          "word": "come",
-          "start": 0.72,
-          "end": 0.94
-        },
-        {
-          "word": "on,",
-          "start": 0.94,
-          "end": 1.28
-        },
-        {
-          "word": "bro.",
-          "start": 1.62,
-          "end": 1.62
-        },
-        {
-          "word": "Don't",
-          "start": 7.9,
-          "end": 8.08
-        },
-        {
-          "word": "take",
-          "start": 8.08,
-          "end": 8.36
-        },
-        {
-          "word": "care",
-          "start": 8.36,
-          "end": 8.62
-        },
-        {
-          "word": "of",
-          "start": 8.62,
-          "end": 8.8
-        },
-        {
-          "word": "that.",
-          "start": 8.8,
-          "end": 9.2
-        },
-        {
-          "word": "Nooo,",
-          "start": 11.37,
-          "end": 11.95
-        },
-        {
-          "word": "easy!",
-          "start": 12.05,
-          "end": 12.47
-        },
-        {
-          "word": "Told",
-          "start": 20.36,
-          "end": 20.66
-        },
-        {
-          "word": "you.",
-          "start": 20.66,
-          "end": 20.94
-        }
-      ],
-      "harvested_at": "2026-12-02T13:43:06.419458+00:00"
-    },
-    {
-      "vault_path": "clip_vault/pEXMP0apxDc_12s.mp4",
-      "video_id": "pEXMP0apxDc",
-      "channel_name": "Mike The Goon",
-      "source_title": "GTA 6 - 6-Star Airport Cop Shootout",
-      "source_total_dur": 831.0,
-      "source_start_sec": 545.0,
-      "duration_sec": 28.07,
-      "local_peak_sec": 11.0,
-      "viral_score": 7.2,
-      "transcript_en": "",
-      "word_events": [],
-      "harvested_at": "2026-12-02T13:52:05.258121+00:00"
-    },
-    {
-      "vault_path": "clip_vault/2AifkPOJoV4_10s.mp4",
-      "video_id": "2AifkPOJoV4",
-      "channel_name": "ProScrood",
-      "source_title": "Can You SINK The Cruise Ship In GTA 6?",
-      "source_total_dur": 1047.0,
-      "source_start_sec": 608.0,
-      "duration_sec": 28.0,
-      "local_peak_sec": 11.0,
-      "viral_score": 7.19,
-      "transcript_en": "and that wasn't gonna do anything. I want to buy this on flat. Okay, I'm with it. Holy fuck. And here we go. Come on, you see my phone.",
-      "word_events": [
-        {
-          "word": "and",
-          "start": 0.0,
-          "end": 0.12
-        },
-        {
-          "word": "that",
-          "start": 0.12,
-          "end": 0.3
-        },
-        {
-          "word": "wasn't",
-          "start": 0.3,
-          "end": 0.52
-        },
-        {
-          "word": "gonna",
-          "start": 0.52,
-          "end": 0.7
-        },
-        {
-          "word": "do",
-          "start": 0.7,
-          "end": 0.82
-        },
-        {
-          "word": "anything.",
-          "start": 0.82,
-          "end": 1.2
-        },
-        {
-          "word": "I",
-          "start": 1.3,
-          "end": 1.36
-        },
-        {
-          "word": "want",
-          "start": 1.36,
-          "end": 1.44
-        },
-        {
-          "word": "to",
-          "start": 1.44,
-          "end": 1.54
-        },
-        {
-          "word": "buy",
-          "start": 1.54,
-          "end": 1.62
-        },
-        {
-          "word": "this",
-          "start": 1.62,
-          "end": 1.78
-        },
-        {
-          "word": "on",
-          "start": 1.78,
-          "end": 1.9
-        },
-        {
-          "word": "flat.",
-          "start": 1.9,
-          "end": 2.12
-        },
-        {
-          "word": "Okay,",
-          "start": 2.28,
-          "end": 2.42
-        },
-        {
-          "word": "I'm",
-          "start": 2.52,
-          "end": 2.56
-        },
-        {
-          "word": "with",
-          "start": 2.56,
-          "end": 2.66
-        },
-        {
-          "word": "it.",
-          "start": 2.66,
-          "end": 3.06
-        },
-        {
-          "word": "Holy",
-          "start": 3.22,
-          "end": 3.4
-        },
-        {
-          "word": "fuck.",
-          "start": 3.4,
-          "end": 3.92
-        },
-        {
-          "word": "And",
-          "start": 10.06,
-          "end": 10.36
-        },
-        {
-          "word": "here",
-          "start": 10.36,
-          "end": 10.54
-        },
-        {
-          "word": "we",
-          "start": 10.54,
-          "end": 10.68
-        },
-        {
-          "word": "go.",
-          "start": 10.68,
-          "end": 11.12
-        },
-        {
-          "word": "Come",
-          "start": 21.69,
-          "end": 21.83
-        },
-        {
-          "word": "on,",
-          "start": 21.83,
-          "end": 21.95
-        },
-        {
-          "word": "you",
-          "start": 22.03,
-          "end": 22.09
-        },
-        {
-          "word": "see",
-          "start": 22.09,
-          "end": 22.09
-        },
-        {
-          "word": "my",
-          "start": 22.09,
-          "end": 22.23
-        },
-        {
-          "word": "phone.",
-          "start": 22.23,
-          "end": 22.41
-        }
-      ],
-      "harvested_at": "2026-12-02T06:07:11.641975+00:00"
-    }
-  ],
+  "vault_queue": [],
   "scheduled_slots": [
     "2026-11-23T02:00:00Z",
     "2026-11-23T14:00:00Z",
@@ -318,7 +53,8 @@
     "2026-11-28T17:05:00Z",
     "2026-11-29T09:15:00Z",
     "2026-11-29T19:00:00Z",
-    "2026-12-01T14:57:00Z"
+    "2026-12-01T14:57:00Z",
+    "2026-12-02T19:13:00Z"
   ],
   "uploads": [
     {
@@ -437,6 +173,18 @@
       "publish_hour_ist": 20,
       "scheduled_for": "2026-12-01T14:57:00Z",
       "uploaded_at": "2026-12-01T14:00:48.170676+00:00"
+    },
+    {
+      "title": "Can You Survive These 3 Vice City Chaos Clips! 😱",
+      "url": "https://youtube.com/shorts/-ph6bTaa4HU",
+      "type": "short",
+      "clip_count": 3,
+      "duration_sec": 54.8,
+      "hook_style": "challenge",
+      "style_version": "v1.3",
+      "publish_hour_ist": 0,
+      "scheduled_for": "2026-12-02T19:13:00Z",
+      "uploaded_at": "2026-12-02T18:00:53.120153+00:00"
     }
   ],
   "revisit_pool": {
@@ -524,9 +272,13 @@
         [
           145.0,
           173.0
+        ],
+        [
+          1260.0,
+          1288.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:07:21.625028+00:00"
+      "last_deleted_at": "2026-12-02T17:56:06.791473+00:00"
     },
     "fa20ZBsbp34": {
       "title": "I Tried to Put GTA 6's Entire Story in the Correct Order",
@@ -676,9 +428,13 @@
         [
           935.0,
           963.0
+        ],
+        [
+          1703.0,
+          1731.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:09:20.300669+00:00"
+      "last_deleted_at": "2026-12-02T17:56:31.487597+00:00"
     },
     "ys_3h2nuNCY": {
       "title": "GTA 6 Gameplay Walkthrough Part 1 - INTRO (PS5 PRO 4K)",
@@ -1932,8 +1688,13 @@
         [
           4831.0,
           4859.0
+        ],
+        [
+          4831.0,
+          4859.0
         ]
-      ]
+      ],
+      "last_deleted_at": "2026-12-02T18:00:53.119412+00:00"
     },
     "tAxXEa1QClw": {
       "title": "GTA VI pt 1 | 11.19.26",
@@ -2143,9 +1904,13 @@
         [
           1768.0,
           1796.0
+        ],
+        [
+          8865.0,
+          8893.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T16:51:22.564344+00:00"
+      "last_deleted_at": "2026-12-02T17:56:57.404329+00:00"
     },
     "ByAS0Ak3-qA": {
       "title": "Grand Theft Auto VI Gameplay Walkthrough Part 1 [GTA 6] - No Commentary",
@@ -2899,9 +2664,13 @@
         [
           285.0,
           313.0
+        ],
+        [
+          675.0,
+          703.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T17:47:23.930008+00:00"
+      "last_deleted_at": "2026-12-02T17:48:44.118594+00:00"
     },
     "iR2NLwDw6JE": {
       "title": "Robbing A MANSION in GTA 6! (Rare Cars)",
@@ -3159,9 +2928,13 @@
         [
           3070.0,
           3098.0
+        ],
+        [
+          346.0,
+          374.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:08:22.745809+00:00"
+      "last_deleted_at": "2026-12-02T17:52:30.894509+00:00"
     },
     "jqkhD_E_WnA": {
       "title": "Grand Theft Auto VI Gameplay Walkthrough Part 11 - No Commentary (GTA 6 PS5 Gameplay)",
@@ -4500,9 +4273,13 @@
         [
           1260.0,
           1288.0
+        ],
+        [
+          92.0,
+          120.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:04:18.039641+00:00"
+      "last_deleted_at": "2026-12-02T17:58:15.006617+00:00"
     },
     "OzTrwPr2Ovs": {
       "title": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
@@ -5165,9 +4942,13 @@
         [
           2365.0,
           2393.0
+        ],
+        [
+          1520.0,
+          1548.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T14:00:48.170122+00:00"
+      "last_deleted_at": "2026-12-02T17:57:47.505416+00:00"
     },
     "ey0qks0aQ-c": {
       "title": "GTA 6 - Ocean Beach Shootout + Five Star Escape",
@@ -5573,9 +5354,13 @@
         [
           805.0,
           833.0
+        ],
+        [
+          31.1,
+          59.1
         ]
       ],
-      "last_deleted_at": "2026-11-30T21:44:41.559812+00:00"
+      "last_deleted_at": "2026-12-02T17:53:20.627731+00:00"
     },
     "ECQTnA_fV2Y": {
       "title": "GTA 6 - Chaos At Vice Beach & Police Chase Free Roam PS5 Pro Gameplay! (No Commentary)",
@@ -6101,9 +5886,13 @@
         [
           210.0,
           238.0
+        ],
+        [
+          1392.0,
+          1420.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T00:58:55.758562+00:00"
+      "last_deleted_at": "2026-12-02T17:54:03.104812+00:00"
     },
     "a9jqfNmmFLk": {
       "title": "I SHOT UP a Luxury Yacht Party in GTA 6…",
@@ -6913,8 +6702,13 @@
         [
           608.0,
           636.0
+        ],
+        [
+          608.0,
+          636.0
         ]
-      ]
+      ],
+      "last_deleted_at": "2026-12-02T18:00:53.120133+00:00"
     },
     "rMvQ6Qb_FbM": {
       "title": "GRAND THEFT AUTO 6 GAMEPLAY – THE WAIT IS FINALLY OVER! – FIRST TIME PLAYING GTA VI",
@@ -7096,9 +6890,13 @@
         [
           159.0,
           187.0
+        ],
+        [
+          82.0,
+          110.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T08:11:17.248638+00:00"
+      "last_deleted_at": "2026-12-02T17:55:45.276156+00:00"
     },
     "IsTqCZQIyGQ": {
       "title": "GTA 6 - Mission #16 - Day Release [Nightclub]",
@@ -7116,9 +6914,13 @@
         [
           1201.0,
           1229.0
+        ],
+        [
+          941.0,
+          969.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T05:59:18.455014+00:00"
+      "last_deleted_at": "2026-12-02T17:50:59.879437+00:00"
     },
     "3WujZr0hiw8": {
       "title": "Can A Fighter Jet SINK the Cruise Ship in GTA 6?",
@@ -7184,8 +6986,13 @@
         [
           545.0,
           573.1
+        ],
+        [
+          545.0,
+          573.1
         ]
-      ]
+      ],
+      "last_deleted_at": "2026-12-02T18:00:53.119761+00:00"
     },
     "Jq7cdhOOO0E": {
       "title": "THE WAIT IS FINALLY OVER... | GTA 6 #1",
@@ -7411,9 +7218,13 @@
         [
           1912.0,
           1940.0
+        ],
+        [
+          931.0,
+          959.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T11:14:08.179993+00:00"
+      "last_deleted_at": "2026-12-02T17:49:31.215056+00:00"
     },
     "587Q2Wc_rJw": {
       "title": "GTA 6 Part 1 - Vice City - Gameplay Walkthrough (Grand Theft Auto 6)",
@@ -7519,9 +7330,13 @@
         [
           7961.0,
           7989.0
+        ],
+        [
+          8723.0,
+          8751.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T13:54:13.952373+00:00"
+      "last_deleted_at": "2026-12-02T17:54:52.270929+00:00"
     },
     "xKwfE3zKW8s": {
       "title": "Grand Theft Auto VI - Gameplay Walkthrough Part 1 - Jason and Lucia! (GTA6)",
@@ -7579,9 +7394,13 @@
         [
           9704.0,
           9732.0
+        ],
+        [
+          7376.0,
+          7404.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T13:51:32.583767+00:00"
+      "last_deleted_at": "2026-12-02T17:48:20.399406+00:00"
     },
     "Gonim4u1nJs": {
       "title": "Grand Theft Auto VI - Gameplay Walkthrough Part 5 - Drugs and Meditation (GTA6)",
@@ -7667,9 +7486,13 @@
         [
           1455.0,
           1483.0
+        ],
+        [
+          675.0,
+          703.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:09:52.345974+00:00"
+      "last_deleted_at": "2026-12-02T17:57:23.634320+00:00"
     },
     "mATQ5maJ234": {
       "title": "GTA 6 Walkthrough Gameplay Part 3 - LUCIA CAMINOS (GRAND THEFT AUTO 6)",
@@ -8275,9 +8098,13 @@
         [
           478.0,
           506.0
+        ],
+        [
+          870.0,
+          898.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T11:19:05.494841+00:00"
+      "last_deleted_at": "2026-12-02T17:49:07.249824+00:00"
     },
     "srsDbwTAI1Y": {
       "title": "GTA 6 - Chapter 3 Full Playthrough",
@@ -8707,9 +8534,13 @@
         [
           29.0,
           57.0
+        ],
+        [
+          214.0,
+          242.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:11:31.116192+00:00"
+      "last_deleted_at": "2026-12-02T17:50:00.674215+00:00"
     },
     "durdqwLvI_o": {
       "title": "GTA 6 Walkthrough Gameplay Part 14 - VIPER (GRAND THEFT AUTO 6)",
@@ -8818,6 +8649,30 @@
         ]
       ],
       "last_deleted_at": "2026-12-02T16:04:32.615114+00:00"
+    },
+    "5-kgO5ZqUg0": {
+      "title": "Robbing RICH Houses in GTA 6...",
+      "channel_name": "Loochy",
+      "duration": 18158.0,
+      "checked_ranges": [
+        [
+          13356.0,
+          13384.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-02T17:52:57.176248+00:00"
+    },
+    "SFPkJznh6Lc": {
+      "title": "GTA 6 Walkthrough Gameplay Part 15 - MEET THE HEDERS (GRAND THEFT AUTO 6)",
+      "channel_name": "theRadBrad",
+      "duration": 4387.0,
+      "checked_ranges": [
+        [
+          616.0,
+          644.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-02T17:54:29.054512+00:00"
     }
   },
   "exhausted_ids": [],
@@ -8885,7 +8740,7 @@
       "weight_humor_twist": 0.3,
       "creative_directive": "updated 1-sentence editing/hook rule"
     },
-    "pending_target_slot": "2026-12-02T17:27:00Z",
+    "pending_target_slot": "",
     "last_hook_scout_date": "2026-12-02",
     "last_style_evolved_at": "2026-12-02T16:15:35.401338+00:00",
     "last_tuned_week": "",
