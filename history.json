@@ -43,6 +43,110 @@
   ],
   "vault_queue": [
     {
+      "vault_path": "clip_vault/izXcd-bU72k_8s.mp4",
+      "video_id": "izXcd-bU72k",
+      "channel_name": "IShowSpeed",
+      "source_title": "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
+      "source_total_dur": 20702.0,
+      "source_start_sec": 4831.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.34,
+      "transcript_en": "No, hey, now come on, bro. Don't take care of that. Nooo, easy! Told you.",
+      "word_events": [
+        {
+          "word": "No,",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "word": "hey,",
+          "start": 0.4,
+          "end": 0.48
+        },
+        {
+          "word": "now",
+          "start": 0.64,
+          "end": 0.72
+        },
+        {
+          "word": "come",
+          "start": 0.72,
+          "end": 0.94
+        },
+        {
+          "word": "on,",
+          "start": 0.94,
+          "end": 1.28
+        },
+        {
+          "word": "bro.",
+          "start": 1.62,
+          "end": 1.62
+        },
+        {
+          "word": "Don't",
+          "start": 7.9,
+          "end": 8.08
+        },
+        {
+          "word": "take",
+          "start": 8.08,
+          "end": 8.36
+        },
+        {
+          "word": "care",
+          "start": 8.36,
+          "end": 8.62
+        },
+        {
+          "word": "of",
+          "start": 8.62,
+          "end": 8.8
+        },
+        {
+          "word": "that.",
+          "start": 8.8,
+          "end": 9.2
+        },
+        {
+          "word": "Nooo,",
+          "start": 11.37,
+          "end": 11.95
+        },
+        {
+          "word": "easy!",
+          "start": 12.05,
+          "end": 12.47
+        },
+        {
+          "word": "Told",
+          "start": 20.36,
+          "end": 20.66
+        },
+        {
+          "word": "you.",
+          "start": 20.66,
+          "end": 20.94
+        }
+      ],
+      "harvested_at": "2026-12-02T13:43:06.419458+00:00"
+    },
+    {
+      "vault_path": "clip_vault/pEXMP0apxDc_12s.mp4",
+      "video_id": "pEXMP0apxDc",
+      "channel_name": "Mike The Goon",
+      "source_title": "GTA 6 - 6-Star Airport Cop Shootout",
+      "source_total_dur": 831.0,
+      "source_start_sec": 545.0,
+      "duration_sec": 28.07,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.2,
+      "transcript_en": "",
+      "word_events": [],
+      "harvested_at": "2026-12-02T13:52:05.258121+00:00"
+    },
+    {
       "vault_path": "clip_vault/2AifkPOJoV4_10s.mp4",
       "video_id": "2AifkPOJoV4",
       "channel_name": "ProScrood",
@@ -608,9 +712,13 @@
         [
           2755.0,
           2783.0
+        ],
+        [
+          1006.0,
+          1034.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T16:52:54.747674+00:00"
+      "last_deleted_at": "2026-12-02T13:45:54.041941+00:00"
     },
     "Is0geNyXdRc": {
       "title": "we need to talk about animals in GTA 6",
@@ -1820,9 +1928,12 @@
         [
           2371.0,
           2399.0
+        ],
+        [
+          4831.0,
+          4859.0
         ]
-      ],
-      "last_deleted_at": "2026-11-30T20:33:22.191438+00:00"
+      ]
     },
     "tAxXEa1QClw": {
       "title": "GTA VI pt 1 | 11.19.26",
@@ -1960,9 +2071,13 @@
         [
           2625.0,
           2653.0
+        ],
+        [
+          10817.0,
+          10845.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T20:01:09.187039+00:00"
+      "last_deleted_at": "2026-12-02T13:47:10.536511+00:00"
     },
     "42f6LTXqss0": {
       "title": "GTA 6 Gameplay Walkthrough Part 1 FULL GAME [4K ULTRA HD PS5 PRO] No Commentary",
@@ -5262,9 +5377,13 @@
         [
           1130.0,
           1158.0
+        ],
+        [
+          161.0,
+          189.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T11:13:38.580837+00:00"
+      "last_deleted_at": "2026-12-02T13:46:17.051930+00:00"
     },
     "jZnf9LSeC5I": {
       "title": "POOR to RICH in GTA 6!",
@@ -5338,9 +5457,13 @@
         [
           805.0,
           833.0
+        ],
+        [
+          870.0,
+          898.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T19:57:45.284496+00:00"
+      "last_deleted_at": "2026-12-02T13:47:34.521838+00:00"
     },
     "kR8bhkVAgBY": {
       "title": "iShowSpeed's First Time Playing GTA 6!",
@@ -5826,9 +5949,13 @@
         [
           870.0,
           898.0
+        ],
+        [
+          90.0,
+          118.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T11:20:36.758255+00:00"
+      "last_deleted_at": "2026-12-02T13:42:37.360227+00:00"
     },
     "hzOHcW-mUkY": {
       "title": "Rockstar in Full Panic as GTA 6 Crisis Worsens...",
@@ -5906,9 +6033,13 @@
         [
           1071.0,
           1099.0
+        ],
+        [
+          4640.0,
+          4668.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T00:58:31.406480+00:00"
+      "last_deleted_at": "2026-12-02T13:44:33.692713+00:00"
     },
     "s383rL0WgV0": {
       "title": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
@@ -6058,9 +6189,13 @@
         [
           5361.0,
           5389.0
+        ],
+        [
+          2176.0,
+          2204.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T16:55:07.614111+00:00"
+      "last_deleted_at": "2026-12-02T13:47:56.477381+00:00"
     },
     "IrcNkgDu4_k": {
       "title": "Grand Theft Auto VI #3 (STARTING CHAPTER 3) | Joe Bartolozzi",
@@ -6845,9 +6980,13 @@
         [
           2696.0,
           2724.0
+        ],
+        [
+          1579.0,
+          1607.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T00:55:19.309416+00:00"
+      "last_deleted_at": "2026-12-02T13:48:22.503430+00:00"
     },
     "niLOT2BORKE": {
       "title": "GTA 6 | Thrillbillies | Full Mission (PS5 Pro Gameplay 4K)",
@@ -7013,9 +7152,12 @@
         [
           31.0,
           59.0
+        ],
+        [
+          545.0,
+          573.1
         ]
-      ],
-      "last_deleted_at": "2026-12-01T06:03:10.223753+00:00"
+      ]
     },
     "Jq7cdhOOO0E": {
       "title": "THE WAIT IS FINALLY OVER... | GTA 6 #1",
@@ -7169,9 +7311,13 @@
         [
           864.0,
           892.0
+        ],
+        [
+          1461.0,
+          1489.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T11:15:41.051496+00:00"
+      "last_deleted_at": "2026-12-02T13:49:14.884599+00:00"
     },
     "x5MyJPeynmQ": {
       "title": "GTA 6 - Full Chapter 2 Walkthrough (No Commentary) 4K",
@@ -7209,9 +7355,13 @@
         [
           1585.0,
           1613.0
+        ],
+        [
+          90.0,
+          118.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T11:11:22.069351+00:00"
+      "last_deleted_at": "2026-12-02T13:49:41.102373+00:00"
     },
     "MK8JLvYd34E": {
       "title": "GTA 6 – All Bigfoot Encounters Full Mission Gameplay PS5 4K",
@@ -7669,9 +7819,13 @@
         [
           474.0,
           502.0
+        ],
+        [
+          1256.0,
+          1284.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T22:59:07.484906+00:00"
+      "last_deleted_at": "2026-12-02T13:42:10.209977+00:00"
     },
     "lh3QeJ2kKww": {
       "title": "Robbing The BEST Stores in GTA 6 FREE ROAM! (Max Money)",
@@ -7725,9 +7879,13 @@
         [
           16336.0,
           16364.0
+        ],
+        [
+          19590.0,
+          19618.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T01:03:46.464764+00:00"
+      "last_deleted_at": "2026-12-02T13:51:28.138370+00:00"
     },
     "we6ICUqjXYY": {
       "title": "The Vanoss Crew Plays GTA 6! (Full Livestream VOD) [Day 1 - Part 1]",
@@ -7761,9 +7919,13 @@
         [
           1916.0,
           1944.0
+        ],
+        [
+          10750.0,
+          10778.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T01:03:15.649091+00:00"
+      "last_deleted_at": "2026-12-02T13:44:10.722352+00:00"
     },
     "Kdgol9v3wzw": {
       "title": "Grand Theft Auto VI | We've Arrived In Chapter 2 | #4",
@@ -8009,9 +8171,13 @@
         [
           9645.0,
           9673.0
+        ],
+        [
+          15745.0,
+          15773.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T08:12:41.624474+00:00"
+      "last_deleted_at": "2026-12-02T13:45:29.584664+00:00"
     },
     "VN-9_UQksI4": {
       "title": "Search the Impound for the Phoenix | Cal's Steal Car from Cops Mission | GTA 6",
@@ -8133,9 +8299,13 @@
         [
           1195.0,
           1223.0
+        ],
+        [
+          3657.0,
+          3685.0
         ]
       ],
-      "last_deleted_at": "2026-11-30T17:57:22.968284+00:00"
+      "last_deleted_at": "2026-12-02T13:50:33.864791+00:00"
     },
     "gOxbjz6y7_o": {
       "title": "GTA 6 Gameplay Walkthrough Part 38 - SUNSET (PS5 Pro 4K)",
@@ -8606,7 +8776,9 @@
       "challenge"
     ],
     "cadence_experiments": [],
-    "qa_failures": [],
+    "qa_failures": [
+      "2026-12-02 13:55 | Script QA defect: Misleading title: advertises GTA 6 moments but content is Vice City clips"
+    ],
     "style_dna": {
       "version": "v1.2",
       "champion_version": "v1.0",
@@ -8639,7 +8811,7 @@
       "weight_humor_twist": 0.3,
       "creative_directive": "Start immediately mid-action within 1.5s, then execute a 1.2x climax zoom at the absurd payoff point with visual emphasis and preserved action audio."
     },
-    "pending_target_slot": "2026-12-02T13:15:00Z",
+    "pending_target_slot": "2026-12-02T15:07:00Z",
     "last_hook_scout_date": "2026-12-02",
     "last_style_evolved_at": "2026-11-28T15:46:45.808523+00:00",
     "last_tuned_week": "",
