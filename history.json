@@ -41,7 +41,22 @@
       "timestamp": "2026-11-23T04:59:34.059527+00:00"
     }
   ],
-  "vault_queue": [],
+  "vault_queue": [
+    {
+      "vault_path": "clip_vault/qpTWAD4FYF4_18s.mp4",
+      "video_id": "qpTWAD4FYF4",
+      "channel_name": "GAMERALISIMUS",
+      "source_title": "GTA 6 - All Cutscenes Full Movie & Ending Chapter 1 (Grand Theft Auto VI)",
+      "source_total_dur": 9665.0,
+      "source_start_sec": 9326.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.37,
+      "transcript_en": "",
+      "word_events": [],
+      "harvested_at": "2026-12-02T21:48:40.797322+00:00"
+    }
+  ],
   "scheduled_slots": [
     "2026-11-23T02:00:00Z",
     "2026-11-23T14:00:00Z",
@@ -1272,9 +1287,13 @@
         [
           1841.0,
           1869.0
+        ],
+        [
+          1656.0,
+          1684.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T19:38:52.508769+00:00"
+      "last_deleted_at": "2026-12-02T21:53:22.575569+00:00"
     },
     "78_aTj6ay5M": {
       "title": "GTA 6 - ALL ENDINGS (Good, Bad, Secret, True)",
@@ -1412,9 +1431,13 @@
         [
           4108.0,
           4136.0
+        ],
+        [
+          3275.0,
+          3303.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T19:47:39.373938+00:00"
+      "last_deleted_at": "2026-12-02T21:50:06.257276+00:00"
     },
     "AmcY5pQBMp0": {
       "title": "GTA 6 Gameplay Walkthrough - Part 6!! 🔴",
@@ -2364,9 +2387,13 @@
         [
           5036.0,
           5064.0
+        ],
+        [
+          6720.0,
+          6748.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:10:22.460366+00:00"
+      "last_deleted_at": "2026-12-02T21:47:43.599976+00:00"
     },
     "l-oEKLu4Y3w": {
       "title": "BACK AT IT AGAIN IN THE VICE CITY!!!! | NO PROMOTIONS",
@@ -2864,9 +2891,13 @@
         [
           3663.0,
           3691.0
+        ],
+        [
+          3736.0,
+          3764.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T19:50:11.840658+00:00"
+      "last_deleted_at": "2026-12-02T21:56:41.396157+00:00"
     },
     "eUV1L9Y4kkw": {
       "title": "🔴 GTA 6 DAY 8 LIVE 🔴 78% COMPLETE  🔴 COMPLETING GRAND THEFT AUTO VI 🔴",
@@ -2988,9 +3019,13 @@
         [
           7695.0,
           7723.0
+        ],
+        [
+          1327.0,
+          1355.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T17:44:42.736349+00:00"
+      "last_deleted_at": "2026-12-02T22:00:40.046908+00:00"
     },
     "pUxlD-8gp94": {
       "title": "GTA 6 - Chapter 2 FULL GAME Walkthrough (No Commentary Gameplay)",
@@ -3977,9 +4012,13 @@
         [
           285.0,
           313.0
+        ],
+        [
+          610.0,
+          638.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T17:55:00.905597+00:00"
+      "last_deleted_at": "2026-12-02T21:57:47.155661+00:00"
     },
     "OIeLbmyraRQ": {
       "title": "🔴 BEATING GTA 6 RIGHT NOW 100% (FINAL MISSION)",
@@ -4481,9 +4520,13 @@
         [
           610.0,
           638.0
+        ],
+        [
+          1325.0,
+          1353.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T19:42:08.133371+00:00"
+      "last_deleted_at": "2026-12-02T21:51:45.562139+00:00"
     },
     "d9hMmy0t0pg": {
       "title": "GTA 6 Official Extended Look Trailer (2026) Grand Theft Auto 6",
@@ -4537,9 +4580,13 @@
         [
           482.0,
           510.0
+        ],
+        [
+          1118.0,
+          1146.1
         ]
       ],
-      "last_deleted_at": "2026-12-01T17:49:39.078856+00:00"
+      "last_deleted_at": "2026-12-02T21:54:56.616343+00:00"
     },
     "7P7ptD7ykiw": {
       "title": "GTA 6 - All 13 Endings Breakdown",
@@ -4625,9 +4672,13 @@
         [
           612.0,
           640.0
+        ],
+        [
+          3275.0,
+          3303.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:03:46.154353+00:00"
+      "last_deleted_at": "2026-12-02T21:51:11.850493+00:00"
     },
     "unQFNN9Eo9I": {
       "title": "GTA 6 True Ending - Jason, Lucia & Tomas Happy Family (Grand Theft Auto 6)",
@@ -4681,9 +4732,13 @@
         [
           876.0,
           904.0
+        ],
+        [
+          740.0,
+          768.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T19:42:37.203921+00:00"
+      "last_deleted_at": "2026-12-02T21:55:25.725872+00:00"
     },
     "Hcg067atjCU": {
       "title": "I Raced IShowSpeed To $1,000,000 In GTA 6",
@@ -4938,9 +4993,12 @@
         [
           5361.0,
           5389.0
+        ],
+        [
+          9326.0,
+          9354.0
         ]
-      ],
-      "last_deleted_at": "2026-12-01T16:02:09.923016+00:00"
+      ]
     },
     "6n8FQKK2iTE": {
       "title": "GTA 6 - Part 3 - Picking Up Lucia From Prison",
@@ -6494,9 +6552,13 @@
         [
           742.0,
           770.0
+        ],
+        [
+          1071.0,
+          1099.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T14:00:48.170653+00:00"
+      "last_deleted_at": "2026-12-02T21:53:54.820824+00:00"
     },
     "RtghspIPQeU": {
       "title": "GTA 6 - Best Ending (True Ending)",
@@ -8046,9 +8108,13 @@
         [
           675.0,
           703.0
+        ],
+        [
+          155.0,
+          183.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T08:12:14.796203+00:00"
+      "last_deleted_at": "2026-12-02T21:54:27.701102+00:00"
     },
     "XlZjj2u7-nQ": {
       "title": "GTA 6 – Saw Hunt Mission & All Secret Outcomes Gameplay PS5 4K",
@@ -8102,9 +8168,13 @@
         [
           616.0,
           644.0
+        ],
+        [
+          415.0,
+          443.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T11:19:33.579243+00:00"
+      "last_deleted_at": "2026-12-02T21:58:50.685173+00:00"
     },
     "pknmtgdrltI": {
       "title": "Search the impound for the Phoenix (Unwanted Attention) - GTA6",
@@ -8538,9 +8608,13 @@
         [
           734.0,
           762.0
+        ],
+        [
+          1396.0,
+          1424.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T13:50:05.232289+00:00"
+      "last_deleted_at": "2026-12-02T21:57:16.348123+00:00"
     },
     "XVyTnL9VAMw": {
       "title": "GTA 6 STORYMODE GAMEPLAY PT9",
@@ -8562,9 +8636,13 @@
         [
           220.0,
           248.0
+        ],
+        [
+          25.0,
+          53.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:03:15.519094+00:00"
+      "last_deleted_at": "2026-12-02T21:52:16.323299+00:00"
     },
     "7LdXoBl6tvk": {
       "title": "I Tried the BEST Cheat Codes in GTA 6",
@@ -8634,9 +8712,13 @@
         [
           2097.0,
           2125.0
+        ],
+        [
+          29.0,
+          57.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T19:44:04.285284+00:00"
+      "last_deleted_at": "2026-12-02T21:56:10.960917+00:00"
     },
     "al5HLcgBNTQ": {
       "title": "GTA 6 – COMPLETE President Russo Brainwash Missions Walkthrough & Rewards",
@@ -8733,6 +8815,18 @@
         ]
       ],
       "last_deleted_at": "2026-12-02T17:54:29.054512+00:00"
+    },
+    "d73qjGIDkJE": {
+      "title": "GTA 6 - FREE ROAM ROBBING STORES & CRAZY POLICE CHASES PS5 PRO 4K GAMEPLAY! (NO COMMENTARY)",
+      "channel_name": "NoAnnoyingCommentary",
+      "duration": 3136.0,
+      "checked_ranges": [
+        [
+          1520.0,
+          1548.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-02T21:52:48.679148+00:00"
     }
   },
   "exhausted_ids": [],
