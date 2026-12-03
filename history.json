@@ -43,6 +43,395 @@
   ],
   "vault_queue": [
     {
+      "vault_path": "clip_vault/g6cDeB24gmY_12s.mp4",
+      "video_id": "g6cDeB24gmY",
+      "channel_name": "Gar Studio",
+      "source_title": "GTA 6 Gameplay: Jason & Lucia Free Roam, Mini Games & More - 8 Minutes Gameplay Concept",
+      "source_total_dur": 535.0,
+      "source_start_sec": 415.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.6,
+      "transcript_en": "",
+      "word_events": [],
+      "harvested_at": "2026-12-03T01:55:36.576817+00:00"
+    },
+    {
+      "vault_path": "clip_vault/6E2cBXFCDyQ_12s.mp4",
+      "video_id": "6E2cBXFCDyQ",
+      "channel_name": "TmarTn2",
+      "source_title": "GTA 6 - Stealing a Jet From the Military Base",
+      "source_total_dur": 797.0,
+      "source_start_sec": 415.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.55,
+      "transcript_en": "Just get a bus through beautiful I think we saw Getting through here is the hard part We're good. He's doing Jason Keep going. Yes, let's go we're in we're the jet set. Oh right here Electric people get out go go go go go go go get in go go go go go go go go We have to hot water this. It was it ready to go can I go?",
+      "word_events": [
+        {
+          "word": "Just",
+          "start": 0.34,
+          "end": 0.92
+        },
+        {
+          "word": "get",
+          "start": 0.92,
+          "end": 1.06
+        },
+        {
+          "word": "a",
+          "start": 1.06,
+          "end": 1.18
+        },
+        {
+          "word": "bus",
+          "start": 1.18,
+          "end": 1.34
+        },
+        {
+          "word": "through",
+          "start": 1.34,
+          "end": 1.64
+        },
+        {
+          "word": "beautiful",
+          "start": 1.64,
+          "end": 2.44
+        },
+        {
+          "word": "I",
+          "start": 2.44,
+          "end": 3.48
+        },
+        {
+          "word": "think",
+          "start": 3.48,
+          "end": 3.64
+        },
+        {
+          "word": "we",
+          "start": 3.64,
+          "end": 3.88
+        },
+        {
+          "word": "saw",
+          "start": 3.88,
+          "end": 4.12
+        },
+        {
+          "word": "Getting",
+          "start": 4.66,
+          "end": 5.14
+        },
+        {
+          "word": "through",
+          "start": 5.14,
+          "end": 5.34
+        },
+        {
+          "word": "here",
+          "start": 5.34,
+          "end": 5.56
+        },
+        {
+          "word": "is",
+          "start": 5.56,
+          "end": 5.7
+        },
+        {
+          "word": "the",
+          "start": 5.7,
+          "end": 5.8
+        },
+        {
+          "word": "hard",
+          "start": 5.8,
+          "end": 5.98
+        },
+        {
+          "word": "part",
+          "start": 5.98,
+          "end": 7.04
+        },
+        {
+          "word": "We're",
+          "start": 7.04,
+          "end": 7.28
+        },
+        {
+          "word": "good.",
+          "start": 7.28,
+          "end": 7.88
+        },
+        {
+          "word": "He's",
+          "start": 7.92,
+          "end": 8.4
+        },
+        {
+          "word": "doing",
+          "start": 8.4,
+          "end": 8.6
+        },
+        {
+          "word": "Jason",
+          "start": 8.6,
+          "end": 9.12
+        },
+        {
+          "word": "Keep",
+          "start": 9.12,
+          "end": 9.66
+        },
+        {
+          "word": "going.",
+          "start": 9.66,
+          "end": 9.86
+        },
+        {
+          "word": "Yes,",
+          "start": 10.12,
+          "end": 10.28
+        },
+        {
+          "word": "let's",
+          "start": 10.28,
+          "end": 10.56
+        },
+        {
+          "word": "go",
+          "start": 10.56,
+          "end": 10.88
+        },
+        {
+          "word": "we're",
+          "start": 10.88,
+          "end": 11.2
+        },
+        {
+          "word": "in",
+          "start": 11.2,
+          "end": 11.76
+        },
+        {
+          "word": "we're",
+          "start": 11.76,
+          "end": 11.94
+        },
+        {
+          "word": "the",
+          "start": 11.94,
+          "end": 12.04
+        },
+        {
+          "word": "jet",
+          "start": 12.04,
+          "end": 12.24
+        },
+        {
+          "word": "set.",
+          "start": 12.24,
+          "end": 12.96
+        },
+        {
+          "word": "Oh",
+          "start": 13.16,
+          "end": 13.64
+        },
+        {
+          "word": "right",
+          "start": 13.64,
+          "end": 13.78
+        },
+        {
+          "word": "here",
+          "start": 13.78,
+          "end": 14.02
+        },
+        {
+          "word": "Electric",
+          "start": 16.2,
+          "end": 16.68
+        },
+        {
+          "word": "people",
+          "start": 16.68,
+          "end": 17.12
+        },
+        {
+          "word": "get",
+          "start": 17.12,
+          "end": 17.36
+        },
+        {
+          "word": "out",
+          "start": 17.36,
+          "end": 17.76
+        },
+        {
+          "word": "go",
+          "start": 17.76,
+          "end": 18.14
+        },
+        {
+          "word": "go",
+          "start": 18.14,
+          "end": 18.48
+        },
+        {
+          "word": "go",
+          "start": 18.48,
+          "end": 18.64
+        },
+        {
+          "word": "go",
+          "start": 18.64,
+          "end": 18.84
+        },
+        {
+          "word": "go",
+          "start": 18.84,
+          "end": 19.0
+        },
+        {
+          "word": "go",
+          "start": 19.0,
+          "end": 19.12
+        },
+        {
+          "word": "go",
+          "start": 19.12,
+          "end": 19.26
+        },
+        {
+          "word": "get",
+          "start": 19.26,
+          "end": 19.52
+        },
+        {
+          "word": "in",
+          "start": 19.52,
+          "end": 20.08
+        },
+        {
+          "word": "go",
+          "start": 20.08,
+          "end": 20.28
+        },
+        {
+          "word": "go",
+          "start": 20.28,
+          "end": 21.2
+        },
+        {
+          "word": "go",
+          "start": 21.2,
+          "end": 21.74
+        },
+        {
+          "word": "go",
+          "start": 21.74,
+          "end": 22.2
+        },
+        {
+          "word": "go",
+          "start": 22.2,
+          "end": 22.72
+        },
+        {
+          "word": "go",
+          "start": 24.1,
+          "end": 24.36
+        },
+        {
+          "word": "go",
+          "start": 24.36,
+          "end": 24.5
+        },
+        {
+          "word": "go",
+          "start": 24.5,
+          "end": 25.06
+        },
+        {
+          "word": "We",
+          "start": 25.06,
+          "end": 25.16
+        },
+        {
+          "word": "have",
+          "start": 25.16,
+          "end": 25.28
+        },
+        {
+          "word": "to",
+          "start": 25.28,
+          "end": 25.36
+        },
+        {
+          "word": "hot",
+          "start": 25.36,
+          "end": 25.46
+        },
+        {
+          "word": "water",
+          "start": 25.46,
+          "end": 25.64
+        },
+        {
+          "word": "this.",
+          "start": 25.64,
+          "end": 25.82
+        },
+        {
+          "word": "It",
+          "start": 25.92,
+          "end": 26.0
+        },
+        {
+          "word": "was",
+          "start": 26.0,
+          "end": 26.0
+        },
+        {
+          "word": "it",
+          "start": 26.0,
+          "end": 26.1
+        },
+        {
+          "word": "ready",
+          "start": 26.1,
+          "end": 26.2
+        },
+        {
+          "word": "to",
+          "start": 26.2,
+          "end": 26.3
+        },
+        {
+          "word": "go",
+          "start": 26.3,
+          "end": 26.92
+        },
+        {
+          "word": "can",
+          "start": 26.92,
+          "end": 27.34
+        },
+        {
+          "word": "I",
+          "start": 27.34,
+          "end": 27.42
+        },
+        {
+          "word": "go?",
+          "start": 27.42,
+          "end": 27.68
+        }
+      ],
+      "harvested_at": "2026-12-03T01:55:01.870101+00:00"
+    },
+    {
       "vault_path": "clip_vault/qpTWAD4FYF4_18s.mp4",
       "video_id": "qpTWAD4FYF4",
       "channel_name": "GAMERALISIMUS",
@@ -239,9 +628,13 @@
         [
           220.0,
           248.0
+        ],
+        [
+          486.0,
+          514.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:05:40.642108+00:00"
+      "last_deleted_at": "2026-12-03T01:45:39.378239+00:00"
     },
     "ARwju5Gyk64": {
       "title": "Grand Theft Auto VI Gameplay Walkthrough Part 1 - No Commentary (GTA 6 PS5 Gameplay)",
@@ -587,9 +980,13 @@
         [
           870.0,
           898.0
+        ],
+        [
+          3665.0,
+          3693.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T17:46:53.845356+00:00"
+      "last_deleted_at": "2026-12-03T01:52:45.286980+00:00"
     },
     "eC0Uenr6-kg": {
       "title": "GTA 6 Gameplay Walkthrough Part 2 FULL GAME [4K PS5 PRO] - No Commentary",
@@ -1395,9 +1792,13 @@
         [
           4762.0,
           4790.0
+        ],
+        [
+          3600.0,
+          3628.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T17:43:36.632542+00:00"
+      "last_deleted_at": "2026-12-03T01:49:59.517371+00:00"
     },
     "cyAPzaLcEsM": {
       "title": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
@@ -1591,9 +1992,12 @@
         [
           285.0,
           313.0
+        ],
+        [
+          415.0,
+          443.0
         ]
-      ],
-      "last_deleted_at": "2026-12-01T19:43:25.927411+00:00"
+      ]
     },
     "PH6WdBYOzSI": {
       "title": "🔴 GTA 6 Has Me Hooked! (LIVE Gameplay)",
@@ -1979,9 +2383,13 @@
         [
           2755.0,
           2783.0
+        ],
+        [
+          805.0,
+          833.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T01:32:15.749447+00:00"
+      "last_deleted_at": "2026-12-03T01:46:55.925470+00:00"
     },
     "x0ZA9Bm4FDc": {
       "title": "WELCOME TO VICE CITY ✧ Grand Theft Auto VI First Playthrough ✧ Part 1",
@@ -2131,9 +2539,13 @@
         [
           2430.0,
           2458.0
+        ],
+        [
+          1248.0,
+          1276.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T21:48:19.094996+00:00"
+      "last_deleted_at": "2026-12-03T01:46:28.870011+00:00"
     },
     "ncSPywrEi8M": {
       "title": "A New Chapter - GTA VI Episode 3",
@@ -3155,9 +3567,12 @@
         [
           208.0,
           236.0
+        ],
+        [
+          415.0,
+          443.0
         ]
-      ],
-      "last_deleted_at": "2026-12-01T19:41:37.051400+00:00"
+      ]
     },
     "Tg90IZCrd9g": {
       "title": "xQc Reuniting With Lucia | GTA 6 Playthrough #3",
@@ -3219,9 +3634,13 @@
         [
           12962.0,
           12990.0
+        ],
+        [
+          13545.0,
+          13573.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T19:39:56.982384+00:00"
+      "last_deleted_at": "2026-12-03T01:47:19.778323+00:00"
     },
     "PS56fBzx46A": {
       "title": "GTA 6 Free Roam Gameplay & Exploring the Map! (No Spoilers)",
@@ -4316,9 +4735,13 @@
         [
           7116.0,
           7144.0
+        ],
+        [
+          6974.0,
+          7002.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:07:51.089543+00:00"
+      "last_deleted_at": "2026-12-03T01:52:22.316294+00:00"
     },
     "yuMlRZAEOW0": {
       "title": "30 Minutes of GTA 6 Free Roam (Heists, Shootouts & More)",
@@ -4436,9 +4859,13 @@
         [
           478.0,
           506.0
+        ],
+        [
+          224.0,
+          252.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T17:46:20.503542+00:00"
+      "last_deleted_at": "2026-12-03T01:54:14.419349+00:00"
     },
     "JLKCydRhcCI": {
       "title": "GTA 6 - Gay Serial Killer Full Mission 4K",
@@ -4464,9 +4891,13 @@
         [
           545.0,
           573.1
+        ],
+        [
+          728.0,
+          756.1
         ]
       ],
-      "last_deleted_at": "2026-12-01T16:06:39.899012+00:00"
+      "last_deleted_at": "2026-12-03T01:49:09.079887+00:00"
     },
     "ZsRpqCFqw_U": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 6!",
@@ -4576,9 +5007,13 @@
         [
           403.0,
           431.0
+        ],
+        [
+          1000.0,
+          1028.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T01:34:42.221221+00:00"
+      "last_deleted_at": "2026-12-03T01:56:41.803474+00:00"
     },
     "T22J5oICxb8": {
       "title": "I'm Getting Very Wacky in GTA 6",
@@ -5136,9 +5571,13 @@
         [
           545.0,
           573.0
+        ],
+        [
+          285.0,
+          313.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T19:45:37.279145+00:00"
+      "last_deleted_at": "2026-12-03T01:49:33.632637+00:00"
     },
     "WLq6sojcQ0c": {
       "title": "Steam Is Finally Dropping The Hammer On GTA6",
@@ -6172,9 +6611,13 @@
         [
           2040.0,
           2068.0
+        ],
+        [
+          5221.0,
+          5249.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T19:48:11.359197+00:00"
+      "last_deleted_at": "2026-12-03T01:48:14.219600+00:00"
     },
     "UU_nqU2bLH8": {
       "title": "Grand Theft Auto 6 - Part 2 - Ex-Girlfriend Mandy",
@@ -6580,9 +7023,13 @@
         [
           226.0,
           254.0
+        ],
+        [
+          746.0,
+          774.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T01:29:19.104440+00:00"
+      "last_deleted_at": "2026-12-03T01:50:55.391829+00:00"
     },
     "77C8Q8vXKLo": {
       "title": "GTA 6 Police Chases Are AMAZING! (5 Star Rampage & Escape; Hot Together Achievement)",
@@ -8788,9 +9235,13 @@
         [
           415.0,
           443.0
+        ],
+        [
+          480.0,
+          508.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T23:36:21.782256+00:00"
+      "last_deleted_at": "2026-12-03T01:51:24.296488+00:00"
     },
     "J18nXpZHyyI": {
       "title": "WAS THAT BIGFOOT?? | Grand Theft Auto 6 - Part 2",
@@ -8800,9 +9251,13 @@
         [
           3866.0,
           3894.0
+        ],
+        [
+          2418.0,
+          2446.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T01:33:28.468739+00:00"
+      "last_deleted_at": "2026-12-03T01:45:11.671783+00:00"
     },
     "0CJNXDtCgIg": {
       "title": "GTA 6 Gameplay Walkthrough ENDING (PS5 Pro 4K)",
