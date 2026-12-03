@@ -267,6 +267,391 @@
       "harvested_at": "2026-12-03T16:18:53.194284+00:00"
     },
     {
+      "vault_path": "clip_vault/0fP4lLA-vZA_12s.mp4",
+      "video_id": "0fP4lLA-vZA",
+      "channel_name": "Vadact",
+      "source_title": "I Spent 24 Hours Robbing Stores in GTA 6",
+      "source_total_dur": 2252.0,
+      "source_start_sec": 870.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.16,
+      "transcript_en": "Whatever that was as gone now that's actually mad I think we found our first Easter egg so fast in this game That's no waste any time though cuz we go some more stores to rob Oh the blood is still here so I don't think I was hallucinating. I think that was real Bro, that's actually crazy Don't make the jump make the jump make the jump Wow, there it goes our vehicle",
+      "word_events": [
+        {
+          "word": "Whatever",
+          "start": 0.0,
+          "end": 0.66
+        },
+        {
+          "word": "that",
+          "start": 0.66,
+          "end": 0.96
+        },
+        {
+          "word": "was",
+          "start": 0.96,
+          "end": 1.14
+        },
+        {
+          "word": "as",
+          "start": 1.14,
+          "end": 1.36
+        },
+        {
+          "word": "gone",
+          "start": 1.36,
+          "end": 1.56
+        },
+        {
+          "word": "now",
+          "start": 1.56,
+          "end": 1.88
+        },
+        {
+          "word": "that's",
+          "start": 1.88,
+          "end": 2.2
+        },
+        {
+          "word": "actually",
+          "start": 2.2,
+          "end": 2.48
+        },
+        {
+          "word": "mad",
+          "start": 2.48,
+          "end": 3.06
+        },
+        {
+          "word": "I",
+          "start": 3.06,
+          "end": 3.76
+        },
+        {
+          "word": "think",
+          "start": 3.76,
+          "end": 3.9
+        },
+        {
+          "word": "we",
+          "start": 3.9,
+          "end": 4.12
+        },
+        {
+          "word": "found",
+          "start": 4.12,
+          "end": 4.28
+        },
+        {
+          "word": "our",
+          "start": 4.28,
+          "end": 4.48
+        },
+        {
+          "word": "first",
+          "start": 4.48,
+          "end": 4.74
+        },
+        {
+          "word": "Easter",
+          "start": 4.74,
+          "end": 5.08
+        },
+        {
+          "word": "egg",
+          "start": 5.08,
+          "end": 5.3
+        },
+        {
+          "word": "so",
+          "start": 5.3,
+          "end": 5.54
+        },
+        {
+          "word": "fast",
+          "start": 5.54,
+          "end": 5.8
+        },
+        {
+          "word": "in",
+          "start": 5.8,
+          "end": 5.94
+        },
+        {
+          "word": "this",
+          "start": 5.94,
+          "end": 6.08
+        },
+        {
+          "word": "game",
+          "start": 6.08,
+          "end": 6.54
+        },
+        {
+          "word": "That's",
+          "start": 6.54,
+          "end": 7.02
+        },
+        {
+          "word": "no",
+          "start": 7.02,
+          "end": 7.12
+        },
+        {
+          "word": "waste",
+          "start": 7.12,
+          "end": 7.3
+        },
+        {
+          "word": "any",
+          "start": 7.3,
+          "end": 7.48
+        },
+        {
+          "word": "time",
+          "start": 7.48,
+          "end": 7.74
+        },
+        {
+          "word": "though",
+          "start": 7.74,
+          "end": 7.96
+        },
+        {
+          "word": "cuz",
+          "start": 7.96,
+          "end": 8.12
+        },
+        {
+          "word": "we",
+          "start": 8.12,
+          "end": 8.24
+        },
+        {
+          "word": "go",
+          "start": 8.24,
+          "end": 8.4
+        },
+        {
+          "word": "some",
+          "start": 8.4,
+          "end": 8.54
+        },
+        {
+          "word": "more",
+          "start": 8.54,
+          "end": 8.76
+        },
+        {
+          "word": "stores",
+          "start": 8.76,
+          "end": 9.02
+        },
+        {
+          "word": "to",
+          "start": 9.02,
+          "end": 9.22
+        },
+        {
+          "word": "rob",
+          "start": 9.22,
+          "end": 9.66
+        },
+        {
+          "word": "Oh",
+          "start": 9.66,
+          "end": 10.2
+        },
+        {
+          "word": "the",
+          "start": 10.2,
+          "end": 10.32
+        },
+        {
+          "word": "blood",
+          "start": 10.32,
+          "end": 10.48
+        },
+        {
+          "word": "is",
+          "start": 10.48,
+          "end": 10.68
+        },
+        {
+          "word": "still",
+          "start": 10.68,
+          "end": 10.9
+        },
+        {
+          "word": "here",
+          "start": 10.9,
+          "end": 11.3
+        },
+        {
+          "word": "so",
+          "start": 11.3,
+          "end": 11.52
+        },
+        {
+          "word": "I",
+          "start": 11.52,
+          "end": 11.54
+        },
+        {
+          "word": "don't",
+          "start": 11.54,
+          "end": 11.7
+        },
+        {
+          "word": "think",
+          "start": 11.7,
+          "end": 11.86
+        },
+        {
+          "word": "I",
+          "start": 11.86,
+          "end": 12.0
+        },
+        {
+          "word": "was",
+          "start": 12.0,
+          "end": 12.08
+        },
+        {
+          "word": "hallucinating.",
+          "start": 12.08,
+          "end": 12.64
+        },
+        {
+          "word": "I",
+          "start": 12.9,
+          "end": 12.92
+        },
+        {
+          "word": "think",
+          "start": 12.92,
+          "end": 13.06
+        },
+        {
+          "word": "that",
+          "start": 13.06,
+          "end": 13.24
+        },
+        {
+          "word": "was",
+          "start": 13.24,
+          "end": 13.4
+        },
+        {
+          "word": "real",
+          "start": 13.4,
+          "end": 13.94
+        },
+        {
+          "word": "Bro,",
+          "start": 13.94,
+          "end": 14.42
+        },
+        {
+          "word": "that's",
+          "start": 14.48,
+          "end": 14.74
+        },
+        {
+          "word": "actually",
+          "start": 14.74,
+          "end": 14.96
+        },
+        {
+          "word": "crazy",
+          "start": 14.96,
+          "end": 15.56
+        },
+        {
+          "word": "Don't",
+          "start": 18.02,
+          "end": 18.82
+        },
+        {
+          "word": "make",
+          "start": 18.82,
+          "end": 19.06
+        },
+        {
+          "word": "the",
+          "start": 19.06,
+          "end": 19.26
+        },
+        {
+          "word": "jump",
+          "start": 19.26,
+          "end": 19.46
+        },
+        {
+          "word": "make",
+          "start": 19.46,
+          "end": 19.66
+        },
+        {
+          "word": "the",
+          "start": 19.66,
+          "end": 19.78
+        },
+        {
+          "word": "jump",
+          "start": 19.78,
+          "end": 19.96
+        },
+        {
+          "word": "make",
+          "start": 19.96,
+          "end": 20.1
+        },
+        {
+          "word": "the",
+          "start": 20.1,
+          "end": 20.28
+        },
+        {
+          "word": "jump",
+          "start": 20.28,
+          "end": 20.8
+        },
+        {
+          "word": "Wow,",
+          "start": 26.14,
+          "end": 26.54
+        },
+        {
+          "word": "there",
+          "start": 26.68,
+          "end": 26.78
+        },
+        {
+          "word": "it",
+          "start": 26.78,
+          "end": 26.88
+        },
+        {
+          "word": "goes",
+          "start": 26.88,
+          "end": 26.98
+        },
+        {
+          "word": "our",
+          "start": 26.98,
+          "end": 27.18
+        },
+        {
+          "word": "vehicle",
+          "start": 27.18,
+          "end": 27.5
+        }
+      ],
+      "harvested_at": "2026-12-03T18:56:47.247482+00:00"
+    },
+    {
       "vault_path": "clip_vault/KFZA3dJfyko_12s.mp4",
       "video_id": "KFZA3dJfyko",
       "channel_name": "Champs Network",
@@ -732,9 +1117,13 @@
         [
           1006.0,
           1034.0
+        ],
+        [
+          2365.0,
+          2393.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T13:45:54.041941+00:00"
+      "last_deleted_at": "2026-12-03T18:54:33.546035+00:00"
     },
     "Is0geNyXdRc": {
       "title": "we need to talk about animals in GTA 6",
@@ -1788,10 +2177,6 @@
         [
           9131.0,
           9159.0
-        ],
-        [
-          9131.0,
-          9159.0
         ]
       ],
       "last_deleted_at": "2026-12-03T16:30:58.407939+00:00"
@@ -1888,10 +2273,6 @@
         [
           285.0,
           313.0
-        ],
-        [
-          415.0,
-          443.0
         ],
         [
           415.0,
@@ -2096,9 +2477,13 @@
         [
           4575.0,
           4603.0
+        ],
+        [
+          8936.0,
+          8964.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T01:25:04.959902+00:00"
+      "last_deleted_at": "2026-12-03T18:53:30.381781+00:00"
     },
     "UdDyiIBMNMo": {
       "title": "GTA 6 Gameplay Walkthrough Part 6 FULL GAME [4K PS5 PRO] - No Commentary",
@@ -2172,9 +2557,13 @@
         [
           10817.0,
           10845.0
+        ],
+        [
+          8806.0,
+          8834.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T13:47:10.536511+00:00"
+      "last_deleted_at": "2026-12-03T18:53:02.020221+00:00"
     },
     "42f6LTXqss0": {
       "title": "GTA 6 Gameplay Walkthrough Part 1 FULL GAME [4K ULTRA HD PS5 PRO] No Commentary",
@@ -2844,9 +3233,13 @@
         [
           7045.0,
           7073.0
+        ],
+        [
+          941.0,
+          969.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T04:09:35.306721+00:00"
+      "last_deleted_at": "2026-12-03T18:59:04.416399+00:00"
     },
     "mUbDtOaagqw": {
       "title": "Caseoh VODS - GTA 6 Part1",
@@ -3048,9 +3441,13 @@
         [
           675.0,
           703.0
+        ],
+        [
+          1195.0,
+          1223.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T17:48:44.118594+00:00"
+      "last_deleted_at": "2026-12-03T18:51:46.498193+00:00"
     },
     "iR2NLwDw6JE": {
       "title": "Robbing A MANSION in GTA 6! (Rare Cars)",
@@ -3496,10 +3893,6 @@
         [
           208.0,
           236.0
-        ],
-        [
-          415.0,
-          443.0
         ],
         [
           415.0,
@@ -5701,9 +6094,13 @@
         [
           1000.0,
           1028.0
+        ],
+        [
+          415.0,
+          443.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T16:08:59.101353+00:00"
+      "last_deleted_at": "2026-12-03T18:47:29.286082+00:00"
     },
     "XUPaBn0zVyA": {
       "title": "GTA 6 Walkthrough Gameplay Part 10 - SLAM DUNK (GRAND THEFT AUTO 6)",
@@ -5813,9 +6210,13 @@
         [
           216.0,
           244.0
+        ],
+        [
+          283.0,
+          311.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T23:38:58.237256+00:00"
+      "last_deleted_at": "2026-12-03T18:49:54.081938+00:00"
     },
     "aprkG8boNk4": {
       "title": "GTA 6 - OPEN WORLD FREE ROAM POLICE CHASE PS5 PRO 4K GAMEPLAY! (NO COMMENTARY)",
@@ -6401,9 +6802,13 @@
         [
           4640.0,
           4668.0
+        ],
+        [
+          4445.0,
+          4473.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T13:44:33.692713+00:00"
+      "last_deleted_at": "2026-12-03T18:49:14.225087+00:00"
     },
     "s383rL0WgV0": {
       "title": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
@@ -6429,9 +6834,13 @@
         [
           480.0,
           508.0
+        ],
+        [
+          1195.0,
+          1223.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T11:12:41.189707+00:00"
+      "last_deleted_at": "2026-12-03T18:50:32.569444+00:00"
     },
     "adiQtS-5wOk": {
       "title": "GTA 6 - Tenebrae Lux Walkthrough (Full Game)",
@@ -7389,9 +7798,13 @@
         [
           2956.0,
           2984.0
+        ],
+        [
+          3860.0,
+          3888.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T16:07:31.584689+00:00"
+      "last_deleted_at": "2026-12-03T19:00:14.110573+00:00"
     },
     "v2PFxOIBBSU": {
       "title": "GTA 6 Free Roam Gameplay (Gang Hideouts, Police Car Chase, City Sighting) - No Commentary",
@@ -7737,9 +8150,13 @@
         [
           6655.0,
           6683.0
+        ],
+        [
+          4122.0,
+          4150.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T11:12:12.025848+00:00"
+      "last_deleted_at": "2026-12-03T18:58:33.586994+00:00"
     },
     "KFZA3dJfyko": {
       "title": "GTA 6 – FINAL MISSION + TRUE BEST ENDING Cutscene! [4K HDR]",
@@ -7927,9 +8344,13 @@
         [
           1130.0,
           1158.1
+        ],
+        [
+          3405.0,
+          3433.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T16:03:02.740079+00:00"
+      "last_deleted_at": "2026-12-03T18:55:47.660197+00:00"
     },
     "PxOJunzxwkc": {
       "title": "INSANE GTA 6 HURRICANE GAMEPLAY | How to Trigger the HUGE HURRICANE | GTA 6 PS5 Pro Gameplay",
@@ -8187,9 +8608,12 @@
         [
           675.0,
           703.0
+        ],
+        [
+          870.0,
+          898.0
         ]
-      ],
-      "last_deleted_at": "2026-12-02T17:57:23.634320+00:00"
+      ]
     },
     "mATQ5maJ234": {
       "title": "GTA 6 Walkthrough Gameplay Part 3 - LUCIA CAMINOS (GRAND THEFT AUTO 6)",
@@ -8447,9 +8871,13 @@
         [
           17.0,
           45.0
+        ],
+        [
+          746.0,
+          774.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T08:11:33.638679+00:00"
+      "last_deleted_at": "2026-12-03T18:51:09.744982+00:00"
     },
     "umDq3LY7sFA": {
       "title": "GTA 6 #2",
@@ -9059,9 +9487,13 @@
         [
           17313.0,
           17341.0
+        ],
+        [
+          19452.0,
+          19480.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T23:37:24.996080+00:00"
+      "last_deleted_at": "2026-12-03T18:46:52.760113+00:00"
     },
     "_WFaBiC8JkI": {
       "title": "LUCIA DESERVES BETTER | GTA VI",
@@ -9107,9 +9539,13 @@
         [
           350.0,
           378.0
+        ],
+        [
+          285.0,
+          313.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T08:17:20.641147+00:00"
+      "last_deleted_at": "2026-12-03T18:52:18.261486+00:00"
     },
     "OqcRLG8m6Q8": {
       "title": "🔴 GTA 6 FULL PLAYTHROUGH | DAY 12🔴",
@@ -9614,6 +10050,30 @@
         ]
       ],
       "last_deleted_at": "2026-12-03T16:21:25.405671+00:00"
+    },
+    "RPLcQi0-rJc": {
+      "title": "GTA 6 - 6-Star Police Chases For 30 Minutes Straight",
+      "channel_name": "Truffle",
+      "duration": 1820.0,
+      "checked_ranges": [
+        [
+          1581.0,
+          1609.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-03T18:55:10.619556+00:00"
+    },
+    "2b5EDamGMUU": {
+      "title": "GTA 6 – The BIGGEST $7,000,000 BANK ROBBERY! (Cartel Heist Mission)",
+      "channel_name": "Champs Network",
+      "duration": 1988.0,
+      "checked_ranges": [
+        [
+          350.0,
+          378.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-03T18:59:36.057881+00:00"
     }
   },
   "exhausted_ids": [
@@ -9630,10 +10090,10 @@
     "winning_patterns": [],
     "avoid_patterns": [],
     "daily_hook_trends": [
-      "[GAME] WTF & Funny Moments! #EP — episodic shock+humor series with escalating episode numbers",
-      "[GAME] just broke the entire internet.. — hyperbolic impact claim + trailing ellipsis curiosity gap",
-      "[GAME] FAILS - #EP ([GAME] Funny Moments) — fail compilation branding + episode number + parenthetical SEO boost",
-      "[GAME] MEMES To Watch Before [BIG RELEASE]! — curated urgency hook leveraging pre-launch FOMO"
+      "GTA 6 - [ADJECTIVE] [N]-Star [EVENT] & [EVENT] at [LOCATION]!",
+      "GTA 6 WTF and [Funny Moments/Fails]! #[N]",
+      "GTA 6 [FAILS/WTW] - #[N] (GTA 6 [Funny Moments/Fails])",
+      "[ADJECTIVE] [N]-Star [EVENT] & [EVENT] at [LOCATION]!"
     ],
     "feature_requests": [
       "[v1.1] Python/FFmpeg auto-tuner that analyzes motion_mean/peak per clip and dynamically adjusts zoom_scale, color_vibrancy, and contrast_boost to match viral benchmarks, then renders with",
@@ -9684,8 +10144,8 @@
       "weight_humor_twist": 0.3,
       "creative_directive": "updated 1-sentence editing/hook rule"
     },
-    "pending_target_slot": "",
-    "last_hook_scout_date": "2026-12-03",
+    "pending_target_slot": "2026-12-04T12:35:00Z",
+    "last_hook_scout_date": "2026-12-04",
     "last_style_evolved_at": "2026-12-02T16:15:35.401338+00:00",
     "last_tuned_week": "",
     "longs_published_this_week": []
