@@ -432,6 +432,46 @@
       "harvested_at": "2026-12-03T01:55:01.870101+00:00"
     },
     {
+      "vault_path": "clip_vault/AmcY5pQBMp0_18s.mp4",
+      "video_id": "AmcY5pQBMp0",
+      "channel_name": "BlackPanthaa",
+      "source_title": "GTA 6 Gameplay Walkthrough - Part 6!! 🔴",
+      "source_total_dur": 12840.0,
+      "source_start_sec": 9131.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 13.0,
+      "viral_score": 7.52,
+      "transcript_en": "This is dead! Fuck me!",
+      "word_events": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "is",
+          "start": 0.42,
+          "end": 0.68
+        },
+        {
+          "word": "dead!",
+          "start": 0.68,
+          "end": 0.96
+        },
+        {
+          "word": "Fuck",
+          "start": 1.64,
+          "end": 2.2
+        },
+        {
+          "word": "me!",
+          "start": 2.2,
+          "end": 2.76
+        }
+      ],
+      "harvested_at": "2026-12-03T13:13:41.899720+00:00"
+    },
+    {
       "vault_path": "clip_vault/qpTWAD4FYF4_18s.mp4",
       "video_id": "qpTWAD4FYF4",
       "channel_name": "GAMERALISIMUS",
@@ -444,6 +484,20 @@
       "transcript_en": "",
       "word_events": [],
       "harvested_at": "2026-12-02T21:48:40.797322+00:00"
+    },
+    {
+      "vault_path": "clip_vault/KFZA3dJfyko_12s.mp4",
+      "video_id": "KFZA3dJfyko",
+      "channel_name": "Champs Network",
+      "source_title": "GTA 6 – FINAL MISSION + TRUE BEST ENDING Cutscene! [4K HDR]",
+      "source_total_dur": 5197.0,
+      "source_start_sec": 3145.0,
+      "duration_sec": 28.07,
+      "local_peak_sec": 11.0,
+      "viral_score": 6.85,
+      "transcript_en": "",
+      "word_events": [],
+      "harvested_at": "2026-12-03T13:12:27.008094+00:00"
     }
   ],
   "scheduled_slots": [
@@ -1252,9 +1306,13 @@
         [
           3984.0,
           4012.0
+        ],
+        [
+          3535.0,
+          3563.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T01:31:22.917780+00:00"
+      "last_deleted_at": "2026-12-03T13:19:45.629834+00:00"
     },
     "RKHyVcR0aZc": {
       "title": "The PERFECT Heist in GTA 6 (No Cops, No Alarms)",
@@ -1416,9 +1474,13 @@
         [
           5875.0,
           5903.0
+        ],
+        [
+          2822.0,
+          2850.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T21:58:31.455705+00:00"
+      "last_deleted_at": "2026-12-03T13:09:46.990177+00:00"
     },
     "RcPFb7yaJwQ": {
       "title": "GTA 6 | PS5 Pro Gameplay (4K)",
@@ -1928,9 +1990,12 @@
         [
           7636.0,
           7664.0
+        ],
+        [
+          9131.0,
+          9159.0
         ]
-      ],
-      "last_deleted_at": "2026-12-01T19:49:43.832738+00:00"
+      ]
     },
     "7_28iRdz06g": {
       "title": "GTA 6 OFFICIAL FULL GAME GAMEPLAY WALKTHROUGH FREE ROAM STORY Part 1 - Intro (PS5 Pro)",
@@ -3730,9 +3795,13 @@
         [
           15170.0,
           15198.0
+        ],
+        [
+          16017.0,
+          16045.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T04:06:00.970286+00:00"
+      "last_deleted_at": "2026-12-03T13:16:22.047112+00:00"
     },
     "u3uluMK_iuM": {
       "title": "GTA 6 - Cartel Bank Heist Mission (4K ULTRA HD)",
@@ -5123,9 +5192,13 @@
         [
           220.0,
           248.0
+        ],
+        [
+          25.0,
+          53.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T21:55:26.931818+00:00"
+      "last_deleted_at": "2026-12-03T13:10:49.544331+00:00"
     },
     "NuuGDSumo8Y": {
       "title": "GTA 6 Gameplay - Driving Into Vice City in 4K 30FPS (No Commentary)",
@@ -5297,9 +5370,13 @@
         [
           1780.0,
           1808.0
+        ],
+        [
+          1319.0,
+          1347.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T06:03:23.197611+00:00"
+      "last_deleted_at": "2026-12-03T13:16:57.076107+00:00"
     },
     "0RC2gChCwqQ": {
       "title": "GTA 6 - Part 17 - Lucia's Shopping Spree",
@@ -6219,9 +6296,13 @@
         [
           807.0,
           835.0
+        ],
+        [
+          1193.0,
+          1221.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T06:10:59.289539+00:00"
+      "last_deleted_at": "2026-12-03T13:15:34.173291+00:00"
     },
     "poLZT2F5g-Q": {
       "title": "GTA 6 - Lucia’s Port Gellhorn Robbery Spree & Five Star Police Chase",
@@ -6567,9 +6648,13 @@
         [
           403.0,
           431.0
+        ],
+        [
+          90.0,
+          118.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T06:02:01.406333+00:00"
+      "last_deleted_at": "2026-12-03T13:21:55.524096+00:00"
     },
     "TMsbmXhCNAY": {
       "title": "GTA-6 LIVE STREAM | Grand Theft Auto VI | Hindi Gameplay 4K - 10",
@@ -6595,9 +6680,13 @@
         [
           1195.0,
           1223.0
+        ],
+        [
+          14130.0,
+          14158.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T06:05:04.557827+00:00"
+      "last_deleted_at": "2026-12-03T13:20:19.465068+00:00"
     },
     "qfhZFUIL3uU": {
       "title": "GTA 6 Walkthrough Gameplay Part 7 - TOURIST TRAP (GRAND THEFT AUTO 6)",
@@ -7287,9 +7376,13 @@
         [
           1071.0,
           1099.0
+        ],
+        [
+          2288.0,
+          2316.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T01:32:40.013968+00:00"
+      "last_deleted_at": "2026-12-03T13:18:13.253314+00:00"
     },
     "dgJJBuit2Vc": {
       "title": "GTA 6 Gameplay — 50 Minutes of Free Roam, Police Chases & Chaos (No Commentary)",
@@ -7731,9 +7824,13 @@
         [
           10870.0,
           10898.0
+        ],
+        [
+          7376.0,
+          7404.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T11:10:58.911927+00:00"
+      "last_deleted_at": "2026-12-03T13:14:30.945525+00:00"
     },
     "E7LAYaAFKFY": {
       "title": "🔴 GTA 6 FULL PLAYTHROUGH | DAY 10🔴",
@@ -7803,9 +7900,12 @@
         [
           2483.0,
           2511.0
+        ],
+        [
+          3145.0,
+          3173.1
         ]
-      ],
-      "last_deleted_at": "2026-12-02T11:07:46.704840+00:00"
+      ]
     },
     "2VPriNp_snY": {
       "title": "GTA 6 PLAYTHROUGH (PART 11)",
@@ -8491,9 +8591,13 @@
         [
           5160.0,
           5188.0
+        ],
+        [
+          4055.0,
+          4083.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T11:08:34.722316+00:00"
+      "last_deleted_at": "2026-12-03T13:19:12.998987+00:00"
     },
     "ql1ATPcNF1g": {
       "title": "GTA 6 I JOINED A CULT :D | Day 7",
@@ -8687,9 +8791,13 @@
         [
           356.0,
           384.0
+        ],
+        [
+          486.0,
+          514.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T11:07:19.839538+00:00"
+      "last_deleted_at": "2026-12-03T13:11:20.764842+00:00"
     },
     "vm0U2aJztl4": {
       "title": "GTA 6 Pipework – Full Mandy Mission Walkthrough",
@@ -8923,9 +9031,13 @@
         [
           480.0,
           508.0
+        ],
+        [
+          285.0,
+          313.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T13:55:14.351966+00:00"
+      "last_deleted_at": "2026-12-03T13:23:00.643106+00:00"
     },
     "jPuLCRLJy-0": {
       "title": "I Busted 50 Extreme Myths in GTA 6..",
@@ -8991,9 +9103,13 @@
         [
           1520.0,
           1548.0
+        ],
+        [
+          1136.0,
+          1164.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T21:48:45.479137+00:00"
+      "last_deleted_at": "2026-12-03T13:20:52.169385+00:00"
     },
     "l8lU4l0Yi28": {
       "title": "Grand Theft Auto VI | GTA-6 LIVE STREAM | Hindi Gameplay 4K - 12",
@@ -9027,9 +9143,13 @@
         [
           2430.0,
           2458.0
+        ],
+        [
+          14455.0,
+          14483.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T06:02:25.486439+00:00"
+      "last_deleted_at": "2026-12-03T13:13:13.008142+00:00"
     },
     "zj5INxeFMig": {
       "title": "FlightReacts Plays GTA 6 For 1st Time &...",
@@ -9043,9 +9163,13 @@
         [
           1071.0,
           1099.0
+        ],
+        [
+          9519.0,
+          9547.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T01:30:30.154958+00:00"
+      "last_deleted_at": "2026-12-03T13:23:33.166291+00:00"
     },
     "CtOzPk5o2QQ": {
       "title": "It's so good! GTA6 LIVESTREAM w/ DansGaming - PS5 Pro Gameplay - Part 12",
@@ -9155,9 +9279,13 @@
         [
           2300.0,
           2328.0
+        ],
+        [
+          1331.0,
+          1359.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T11:06:02.655819+00:00"
+      "last_deleted_at": "2026-12-03T13:11:58.069989+00:00"
     },
     "h84GUi3OSIY": {
       "title": "GTA 6 - Part 19 - Mini Golf Date with Lucia",
@@ -9625,7 +9753,8 @@
     "cadence_experiments": [],
     "qa_failures": [
       "2026-12-02 13:55 | Script QA defect: Misleading title: advertises GTA 6 moments but content is Vice City clips",
-      "2026-12-02 16:15 | Script QA defect: misleading title"
+      "2026-12-02 16:15 | Script QA defect: misleading title",
+      "2026-12-03 13:28 | Script QA defect: misleading title and grammar"
     ],
     "style_dna": {
       "version": "v1.3",
@@ -9659,7 +9788,7 @@
       "weight_humor_twist": 0.3,
       "creative_directive": "updated 1-sentence editing/hook rule"
     },
-    "pending_target_slot": "2026-12-03T12:35:00Z",
+    "pending_target_slot": "2026-12-03T14:38:00Z",
     "last_hook_scout_date": "2026-12-03",
     "last_style_evolved_at": "2026-12-02T16:15:35.401338+00:00",
     "last_tuned_week": "",
