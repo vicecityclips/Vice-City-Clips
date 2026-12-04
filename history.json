@@ -2926,9 +2926,13 @@
         [
           941.0,
           969.0
+        ],
+        [
+          3919.0,
+          3947.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T18:59:04.416399+00:00"
+      "last_deleted_at": "2026-12-04T21:45:51.711100+00:00"
     },
     "mUbDtOaagqw": {
       "title": "Caseoh VODS - GTA 6 Part1",
@@ -9182,9 +9186,13 @@
         [
           746.0,
           774.0
+        ],
+        [
+          1260.0,
+          1288.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T18:51:09.744982+00:00"
+      "last_deleted_at": "2026-12-04T21:53:10.583708+00:00"
     },
     "umDq3LY7sFA": {
       "title": "GTA 6 #2",
@@ -10626,9 +10634,13 @@
         [
           1581.0,
           1609.0
+        ],
+        [
+          1325.0,
+          1353.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T18:55:10.619556+00:00"
+      "last_deleted_at": "2026-12-04T21:45:09.696991+00:00"
     },
     "2b5EDamGMUU": {
       "title": "GTA 6 – The BIGGEST $7,000,000 BANK ROBBERY! (Cartel Heist Mission)",
@@ -10945,6 +10957,42 @@
         ]
       ],
       "last_deleted_at": "2026-12-04T20:47:27.953685+00:00"
+    },
+    "E8baBjaIOaE": {
+      "title": "Livestream VOD: GTA 6 | PS5 | 12/03/2026",
+      "channel_name": "k0de_0x16",
+      "duration": 10999.0,
+      "checked_ranges": [
+        [
+          2885.0,
+          2913.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T21:41:49.683162+00:00"
+    },
+    "eskVvvfkg2I": {
+      "title": "Livestream VOD: GTA 6 | PS5 | 12/04/2026",
+      "channel_name": "k0de_0x16",
+      "duration": 7963.0,
+      "checked_ranges": [
+        [
+          1640.0,
+          1668.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T21:43:18.994217+00:00"
+    },
+    "3jzveCMbFoI": {
+      "title": "DrDisrespect’s First Days in GTA 6 Were CHAOS",
+      "channel_name": "DrDisRespect",
+      "duration": 1295.0,
+      "checked_ranges": [
+        [
+          673.0,
+          701.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T21:49:44.521508+00:00"
     }
   },
   "exhausted_ids": [
