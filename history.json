@@ -283,20 +283,6 @@
       "harvested_at": "2026-12-04T07:00:30.923710+00:00"
     },
     {
-      "vault_path": "clip_vault/qpTWAD4FYF4_18s.mp4",
-      "video_id": "qpTWAD4FYF4",
-      "channel_name": "GAMERALISIMUS",
-      "source_title": "GTA 6 - All Cutscenes Full Movie & Ending Chapter 1 (Grand Theft Auto VI)",
-      "source_total_dur": 9665.0,
-      "source_start_sec": 9326.0,
-      "duration_sec": 28.0,
-      "local_peak_sec": 11.0,
-      "viral_score": 7.37,
-      "transcript_en": "",
-      "word_events": [],
-      "harvested_at": "2026-12-02T21:48:40.797322+00:00"
-    },
-    {
       "vault_path": "clip_vault/zK4fxbvMOxI_12s.mp4",
       "video_id": "zK4fxbvMOxI",
       "channel_name": "MKIceAndFire",
@@ -3417,9 +3403,13 @@
         [
           11912.0,
           11940.0
+        ],
+        [
+          13614.0,
+          13642.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T07:18:33.568661+00:00"
+      "last_deleted_at": "2026-12-04T09:59:27.208338+00:00"
     },
     "TFmtM1kRWp4": {
       "title": "🔴GTA 6 IS FINALLY HERE | LIVE GTA VI INDIA",
@@ -3545,9 +3535,13 @@
         [
           598.0,
           626.0
+        ],
+        [
+          4317.0,
+          4345.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T07:22:01.629191+00:00"
+      "last_deleted_at": "2026-12-04T10:04:45.271738+00:00"
     },
     "LFBHk2zfIIE": {
       "title": "Coming Home ✧ Grand Theft Auto VI First Playthrough ✧ Part 3",
@@ -5414,9 +5408,13 @@
         [
           610.0,
           638.0
+        ],
+        [
+          807.0,
+          835.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T04:25:22.882771+00:00"
+      "last_deleted_at": "2026-12-04T10:03:47.106471+00:00"
     },
     "etycvxXlTSc": {
       "title": "IT'S HEIST TIME | Grand Theft Auto 6 - Part 4",
@@ -5446,9 +5444,13 @@
         [
           13807.0,
           13835.0
+        ],
+        [
+          12442.0,
+          12470.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T07:19:01.442117+00:00"
+      "last_deleted_at": "2026-12-04T09:58:05.522858+00:00"
     },
     "gd971Izqz4c": {
       "title": "🔥💥GTA 6 LIVE !!  MISSION COMPLETE 4K GAMEPLAY TAMIL!!",
@@ -6102,9 +6104,13 @@
         [
           3275.0,
           3303.0
+        ],
+        [
+          480.0,
+          508.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T21:51:11.850493+00:00"
+      "last_deleted_at": "2026-12-04T09:57:12.597395+00:00"
     },
     "unQFNN9Eo9I": {
       "title": "GTA 6 True Ending - Jason, Lucia & Tomas Happy Family (Grand Theft Auto 6)",
@@ -6451,8 +6457,13 @@
         [
           9326.0,
           9354.0
+        ],
+        [
+          9326.0,
+          9354.0
         ]
-      ]
+      ],
+      "last_deleted_at": "2026-12-04T09:56:13.614181+00:00"
     },
     "6n8FQKK2iTE": {
       "title": "GTA 6 - Part 3 - Picking Up Lucia From Prison",
@@ -6686,9 +6697,13 @@
         [
           486.0,
           514.0
+        ],
+        [
+          82.0,
+          110.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T16:05:30.354959+00:00"
+      "last_deleted_at": "2026-12-04T10:00:21.467084+00:00"
     },
     "Q3pioetHQsY": {
       "title": "I Flew Overseas To Play GTA 6!",
@@ -6862,9 +6877,13 @@
         [
           876.0,
           904.0
+        ],
+        [
+          478.0,
+          506.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T23:46:26.680712+00:00"
+      "last_deleted_at": "2026-12-04T10:05:49.750853+00:00"
     },
     "cEDUO1zjB5c": {
       "title": "GTA 6 NPC Interactions Are UNREAL",
@@ -7090,9 +7109,13 @@
         [
           935.0,
           963.0
+        ],
+        [
+          679.0,
+          707.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T07:17:09.500505+00:00"
+      "last_deleted_at": "2026-12-04T10:00:47.991655+00:00"
     },
     "jyfHzP7PjmQ": {
       "title": "Grand Theft Auto 6 (GTA 6) – Open World Free Roam Gameplay | Hijacking , Police Fight etc  (PS5 4K)",
@@ -8065,9 +8088,13 @@
         [
           285.0,
           313.0
+        ],
+        [
+          350.0,
+          378.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T07:22:30.329160+00:00"
+      "last_deleted_at": "2026-12-04T09:56:44.916694+00:00"
     },
     "VitS3_-HmBQ": {
       "title": "GTA 6 - Chapter 1 - All Optional Missions (Missable) [PS5 4K]",
@@ -8233,9 +8260,13 @@
         [
           746.0,
           774.0
+        ],
+        [
+          610.0,
+          638.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T01:50:55.391829+00:00"
+      "last_deleted_at": "2026-12-04T10:07:37.917564+00:00"
     },
     "77C8Q8vXKLo": {
       "title": "GTA 6 Police Chases Are AMAZING! (5 Star Rampage & Escape; Hot Together Achievement)",
@@ -8429,9 +8460,13 @@
         [
           2885.0,
           2913.0
+        ],
+        [
+          1780.0,
+          1808.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T16:07:04.585122+00:00"
+      "last_deleted_at": "2026-12-04T09:59:53.086560+00:00"
     },
     "m4IOrViTsAs": {
       "title": "Ned Luke Plays GTA 6 Episode 1",
@@ -9011,9 +9046,13 @@
         [
           10287.0,
           10315.0
+        ],
+        [
+          3015.0,
+          3043.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T11:13:09.070487+00:00"
+      "last_deleted_at": "2026-12-04T09:57:42.316622+00:00"
     },
     "ghu6zXG2pBM": {
       "title": "PLAYING GTA 6 EARLY! GAMPLAY WALKTHROUGH PART 1.",
@@ -9318,9 +9357,13 @@
         [
           16145.0,
           16173.0
+        ],
+        [
+          13730.0,
+          13758.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T19:46:43.475896+00:00"
+      "last_deleted_at": "2026-12-04T10:03:17.518025+00:00"
     },
     "noA1Lq9Aak8": {
       "title": "THE TIME HAS FINALLY COME!!! | Grand Theft Auto VI VOD (pt.1)",
@@ -9561,9 +9604,13 @@
         [
           1266.0,
           1294.0
+        ],
+        [
+          1780.0,
+          1808.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T11:16:10.263537+00:00"
+      "last_deleted_at": "2026-12-04T10:02:48.046643+00:00"
     },
     "UPGuqfbNuRQ": {
       "title": "The FULL Story of Jason & Lucia | GTA 6 Story Explained",
@@ -10141,9 +10188,13 @@
         [
           415.0,
           443.0
+        ],
+        [
+          535.0,
+          563.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T21:58:50.685173+00:00"
+      "last_deleted_at": "2026-12-04T09:58:58.455273+00:00"
     },
     "pknmtgdrltI": {
       "title": "Search the impound for the Phoenix (Unwanted Attention) - GTA6",
@@ -10877,9 +10928,13 @@
         [
           3671.0,
           3699.0
+        ],
+        [
+          8729.0,
+          8757.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T08:21:34.709097+00:00"
+      "last_deleted_at": "2026-12-04T10:06:40.467775+00:00"
     },
     "3XBkQ6iA_84": {
       "title": "GTA 6 Feels Like Something's Off...",
@@ -10953,9 +11008,13 @@
         [
           1520.0,
           1548.0
+        ],
+        [
+          2235.0,
+          2263.1
         ]
       ],
-      "last_deleted_at": "2026-12-02T21:52:48.679148+00:00"
+      "last_deleted_at": "2026-12-04T10:05:12.670731+00:00"
     },
     "cTaDJWhCX2s": {
       "title": "🔴DR DISRESPECT - GTA 6 - THE ENDING",
@@ -11159,6 +11218,18 @@
         ]
       ],
       "last_deleted_at": "2026-12-04T06:57:17.810147+00:00"
+    },
+    "x5tBMkJJyL4": {
+      "title": "I Tried Every GTA 6 Cheat",
+      "channel_name": "LazarBeam",
+      "duration": 698.0,
+      "checked_ranges": [
+        [
+          610.0,
+          638.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T09:58:34.388716+00:00"
     }
   },
   "exhausted_ids": [
