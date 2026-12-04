@@ -43,6 +43,440 @@
   ],
   "vault_queue": [
     {
+      "vault_path": "clip_vault/qHoSGF92Kvs_12s.mp4",
+      "video_id": "qHoSGF92Kvs",
+      "channel_name": "Boss Fight Database",
+      "source_title": "GTA 6 - Last Mission: The End of the Road Walkthrough Gameplay (4K PS5 PRO)",
+      "source_total_dur": 1467.0,
+      "source_start_sec": 285.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 8.25,
+      "transcript_en": "",
+      "word_events": [],
+      "harvested_at": "2026-12-04T23:53:48.004183+00:00"
+    },
+    {
+      "vault_path": "clip_vault/m3-BjVDaTq4_14s.mp4",
+      "video_id": "m3-BjVDaTq4",
+      "channel_name": "Kai Cenat Gaming",
+      "source_title": "The BIGGEST Heist In GTA 6...",
+      "source_total_dur": 1274.0,
+      "source_start_sec": 482.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.16,
+      "transcript_en": "I don't know what does love Jason or is he to shut them off? But let's see what happens got turned around where you at we didn't get turned around What do you mean by that? Jason I'm long gone. What do you mean? Got turned around me. Does that mean he got away? Oh, he got caught you. Where's him now? I've got caught. Row you better than I have got caught Jason I promise you better than I do",
+      "word_events": [
+        {
+          "word": "I",
+          "start": 2.22,
+          "end": 2.62
+        },
+        {
+          "word": "don't",
+          "start": 2.62,
+          "end": 3.02
+        },
+        {
+          "word": "know",
+          "start": 3.02,
+          "end": 3.3
+        },
+        {
+          "word": "what",
+          "start": 3.3,
+          "end": 3.42
+        },
+        {
+          "word": "does",
+          "start": 3.42,
+          "end": 3.62
+        },
+        {
+          "word": "love",
+          "start": 3.62,
+          "end": 3.82
+        },
+        {
+          "word": "Jason",
+          "start": 3.82,
+          "end": 4.24
+        },
+        {
+          "word": "or",
+          "start": 4.24,
+          "end": 4.46
+        },
+        {
+          "word": "is",
+          "start": 4.46,
+          "end": 4.58
+        },
+        {
+          "word": "he",
+          "start": 4.58,
+          "end": 4.66
+        },
+        {
+          "word": "to",
+          "start": 4.66,
+          "end": 4.78
+        },
+        {
+          "word": "shut",
+          "start": 4.78,
+          "end": 4.94
+        },
+        {
+          "word": "them",
+          "start": 4.94,
+          "end": 5.12
+        },
+        {
+          "word": "off?",
+          "start": 5.12,
+          "end": 5.66
+        },
+        {
+          "word": "But",
+          "start": 5.88,
+          "end": 6.28
+        },
+        {
+          "word": "let's",
+          "start": 6.28,
+          "end": 6.48
+        },
+        {
+          "word": "see",
+          "start": 6.48,
+          "end": 6.52
+        },
+        {
+          "word": "what",
+          "start": 6.52,
+          "end": 6.68
+        },
+        {
+          "word": "happens",
+          "start": 6.68,
+          "end": 7.24
+        },
+        {
+          "word": "got",
+          "start": 7.24,
+          "end": 8.02
+        },
+        {
+          "word": "turned",
+          "start": 8.02,
+          "end": 8.28
+        },
+        {
+          "word": "around",
+          "start": 8.28,
+          "end": 8.7
+        },
+        {
+          "word": "where",
+          "start": 8.7,
+          "end": 8.88
+        },
+        {
+          "word": "you",
+          "start": 8.88,
+          "end": 9.04
+        },
+        {
+          "word": "at",
+          "start": 9.04,
+          "end": 9.84
+        },
+        {
+          "word": "we",
+          "start": 9.84,
+          "end": 10.04
+        },
+        {
+          "word": "didn't",
+          "start": 10.04,
+          "end": 10.24
+        },
+        {
+          "word": "get",
+          "start": 10.24,
+          "end": 10.5
+        },
+        {
+          "word": "turned",
+          "start": 10.5,
+          "end": 10.78
+        },
+        {
+          "word": "around",
+          "start": 10.78,
+          "end": 11.14
+        },
+        {
+          "word": "What",
+          "start": 11.14,
+          "end": 11.42
+        },
+        {
+          "word": "do",
+          "start": 11.42,
+          "end": 11.42
+        },
+        {
+          "word": "you",
+          "start": 11.42,
+          "end": 11.42
+        },
+        {
+          "word": "mean",
+          "start": 11.42,
+          "end": 11.68
+        },
+        {
+          "word": "by",
+          "start": 11.68,
+          "end": 11.74
+        },
+        {
+          "word": "that?",
+          "start": 11.74,
+          "end": 13.14
+        },
+        {
+          "word": "Jason",
+          "start": 13.32,
+          "end": 13.44
+        },
+        {
+          "word": "I'm",
+          "start": 13.44,
+          "end": 13.68
+        },
+        {
+          "word": "long",
+          "start": 13.68,
+          "end": 13.9
+        },
+        {
+          "word": "gone.",
+          "start": 13.9,
+          "end": 14.18
+        },
+        {
+          "word": "What",
+          "start": 14.22,
+          "end": 14.34
+        },
+        {
+          "word": "do",
+          "start": 14.34,
+          "end": 14.48
+        },
+        {
+          "word": "you",
+          "start": 14.48,
+          "end": 14.48
+        },
+        {
+          "word": "mean?",
+          "start": 14.48,
+          "end": 15.02
+        },
+        {
+          "word": "Got",
+          "start": 20.12,
+          "end": 20.24
+        },
+        {
+          "word": "turned",
+          "start": 20.24,
+          "end": 20.52
+        },
+        {
+          "word": "around",
+          "start": 20.52,
+          "end": 20.8
+        },
+        {
+          "word": "me.",
+          "start": 20.8,
+          "end": 21.0
+        },
+        {
+          "word": "Does",
+          "start": 21.1,
+          "end": 21.12
+        },
+        {
+          "word": "that",
+          "start": 21.12,
+          "end": 21.28
+        },
+        {
+          "word": "mean",
+          "start": 21.28,
+          "end": 21.4
+        },
+        {
+          "word": "he",
+          "start": 21.4,
+          "end": 21.56
+        },
+        {
+          "word": "got",
+          "start": 21.56,
+          "end": 21.72
+        },
+        {
+          "word": "away?",
+          "start": 21.72,
+          "end": 22.14
+        },
+        {
+          "word": "Oh,",
+          "start": 22.66,
+          "end": 22.66
+        },
+        {
+          "word": "he",
+          "start": 22.66,
+          "end": 22.72
+        },
+        {
+          "word": "got",
+          "start": 22.72,
+          "end": 22.94
+        },
+        {
+          "word": "caught",
+          "start": 22.94,
+          "end": 23.58
+        },
+        {
+          "word": "you.",
+          "start": 23.58,
+          "end": 23.96
+        },
+        {
+          "word": "Where's",
+          "start": 24.16,
+          "end": 24.28
+        },
+        {
+          "word": "him",
+          "start": 24.28,
+          "end": 24.44
+        },
+        {
+          "word": "now?",
+          "start": 24.44,
+          "end": 24.58
+        },
+        {
+          "word": "I've",
+          "start": 24.8,
+          "end": 24.88
+        },
+        {
+          "word": "got",
+          "start": 24.88,
+          "end": 24.92
+        },
+        {
+          "word": "caught.",
+          "start": 24.92,
+          "end": 25.12
+        },
+        {
+          "word": "Row",
+          "start": 25.32,
+          "end": 25.32
+        },
+        {
+          "word": "you",
+          "start": 25.32,
+          "end": 25.44
+        },
+        {
+          "word": "better",
+          "start": 25.44,
+          "end": 25.62
+        },
+        {
+          "word": "than",
+          "start": 25.62,
+          "end": 25.76
+        },
+        {
+          "word": "I",
+          "start": 25.76,
+          "end": 25.84
+        },
+        {
+          "word": "have",
+          "start": 25.84,
+          "end": 25.96
+        },
+        {
+          "word": "got",
+          "start": 25.96,
+          "end": 26.2
+        },
+        {
+          "word": "caught",
+          "start": 26.2,
+          "end": 26.32
+        },
+        {
+          "word": "Jason",
+          "start": 26.32,
+          "end": 26.66
+        },
+        {
+          "word": "I",
+          "start": 26.66,
+          "end": 27.38
+        },
+        {
+          "word": "promise",
+          "start": 27.38,
+          "end": 27.66
+        },
+        {
+          "word": "you",
+          "start": 27.66,
+          "end": 27.84
+        },
+        {
+          "word": "better",
+          "start": 27.84,
+          "end": 27.96
+        },
+        {
+          "word": "than",
+          "start": 27.96,
+          "end": 27.96
+        },
+        {
+          "word": "I",
+          "start": 27.96,
+          "end": 27.96
+        },
+        {
+          "word": "do",
+          "start": 27.96,
+          "end": 27.96
+        }
+      ],
+      "harvested_at": "2026-12-04T23:49:40.147934+00:00"
+    },
+    {
       "vault_path": "clip_vault/KFZA3dJfyko_12s.mp4",
       "video_id": "KFZA3dJfyko",
       "channel_name": "Champs Network",
@@ -5596,9 +6030,12 @@
         [
           350.0,
           378.0
+        ],
+        [
+          285.0,
+          313.0
         ]
-      ],
-      "last_deleted_at": "2026-12-03T22:35:29.444020+00:00"
+      ]
     },
     "d9hMmy0t0pg": {
       "title": "GTA 6 Official Extended Look Trailer (2026) Grand Theft Auto 6",
@@ -5993,9 +6430,13 @@
         [
           2820.0,
           2848.0
+        ],
+        [
+          1721.0,
+          1749.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:40:57.299976+00:00"
+      "last_deleted_at": "2026-12-04T23:57:25.890889+00:00"
     },
     "SIaZYOzoXsk": {
       "title": "VOD 🔴 Grand Theft Auto VI (Part 1)",
@@ -6209,9 +6650,13 @@
         [
           805.0,
           833.1
+        ],
+        [
+          285.0,
+          313.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:41:32.409700+00:00"
+      "last_deleted_at": "2026-12-04T23:56:14.932174+00:00"
     },
     "E6wiV0eyU7w": {
       "title": "Playing GTA 6 with 60+ FPS and DLSS 5 - This is Crazy!!",
@@ -6509,9 +6954,13 @@
         [
           92.0,
           120.0
+        ],
+        [
+          23.0,
+          51.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:40:21.966004+00:00"
+      "last_deleted_at": "2026-12-04T23:44:55.580861+00:00"
     },
     "VtQxuP95vhE": {
       "title": "GTA 6 THUG LIFE #1 - ATTEMPTING A 6 STAR ROBBERY! (Grand Theft Auto VI Gameplay)",
@@ -10038,9 +10487,13 @@
         [
           2227.0,
           2255.0
+        ],
+        [
+          2891.0,
+          2919.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:38:38.787850+00:00"
+      "last_deleted_at": "2026-12-04T23:55:41.077474+00:00"
     },
     "H3DQNv21hmk": {
       "title": "GTA 6 Has Exposed a BIG Problem With AAA Games",
@@ -10786,9 +11239,13 @@
         [
           1646.0,
           1674.0
+        ],
+        [
+          1004.0,
+          1032.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:32:01.547054+00:00"
+      "last_deleted_at": "2026-12-04T23:58:02.149544+00:00"
     },
     "kaOSOeLQEnk": {
       "title": "GTA 6 Gameplay – Police Chase [4K]",
@@ -11497,6 +11954,29 @@
         ]
       ],
       "last_deleted_at": "2026-12-04T22:46:37.963084+00:00"
+    },
+    "_dSpdj34Fj4": {
+      "title": "I Became IRREDEEMABLE in GTA 6.. (What Happens?)",
+      "channel_name": "mau",
+      "duration": 970.0,
+      "checked_ranges": [
+        [
+          480.0,
+          508.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T23:45:30.088483+00:00"
+    },
+    "m3-BjVDaTq4": {
+      "title": "The BIGGEST Heist In GTA 6...",
+      "channel_name": "Kai Cenat Gaming",
+      "duration": 1274.0,
+      "checked_ranges": [
+        [
+          482.0,
+          510.0
+        ]
+      ]
     }
   },
   "exhausted_ids": [
