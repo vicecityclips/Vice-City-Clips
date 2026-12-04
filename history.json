@@ -43,6 +43,246 @@
   ],
   "vault_queue": [
     {
+      "vault_path": "clip_vault/Is0geNyXdRc_18s.mp4",
+      "video_id": "Is0geNyXdRc",
+      "channel_name": "Maya",
+      "source_title": "we need to talk about animals in GTA 6",
+      "source_total_dur": 1263.98,
+      "source_start_sec": 941.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 13.0,
+      "viral_score": 7.45,
+      "transcript_en": "I mean, what a you literally saw it happen with your own eyes. No pictures! He said no pictures! Why is there just like a deer here? Oh god, another devastating clip. Here. I never thought it was not what I expected. Oh, we're going.",
+      "word_events": [
+        {
+          "word": "I",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "word": "mean,",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "word": "what",
+          "start": 0.42,
+          "end": 0.44
+        },
+        {
+          "word": "a",
+          "start": 0.44,
+          "end": 0.66
+        },
+        {
+          "word": "you",
+          "start": 0.66,
+          "end": 0.78
+        },
+        {
+          "word": "literally",
+          "start": 0.78,
+          "end": 1.08
+        },
+        {
+          "word": "saw",
+          "start": 1.08,
+          "end": 1.34
+        },
+        {
+          "word": "it",
+          "start": 1.34,
+          "end": 1.56
+        },
+        {
+          "word": "happen",
+          "start": 1.56,
+          "end": 1.8
+        },
+        {
+          "word": "with",
+          "start": 1.8,
+          "end": 2.12
+        },
+        {
+          "word": "your",
+          "start": 2.12,
+          "end": 2.28
+        },
+        {
+          "word": "own",
+          "start": 2.28,
+          "end": 2.48
+        },
+        {
+          "word": "eyes.",
+          "start": 2.48,
+          "end": 3.0
+        },
+        {
+          "word": "No",
+          "start": 11.64,
+          "end": 12.04
+        },
+        {
+          "word": "pictures!",
+          "start": 12.04,
+          "end": 12.44
+        },
+        {
+          "word": "He",
+          "start": 12.76,
+          "end": 12.96
+        },
+        {
+          "word": "said",
+          "start": 12.96,
+          "end": 13.12
+        },
+        {
+          "word": "no",
+          "start": 13.12,
+          "end": 13.4
+        },
+        {
+          "word": "pictures!",
+          "start": 13.4,
+          "end": 13.86
+        },
+        {
+          "word": "Why",
+          "start": 14.6,
+          "end": 14.98
+        },
+        {
+          "word": "is",
+          "start": 14.98,
+          "end": 15.14
+        },
+        {
+          "word": "there",
+          "start": 15.14,
+          "end": 15.26
+        },
+        {
+          "word": "just",
+          "start": 15.26,
+          "end": 15.46
+        },
+        {
+          "word": "like",
+          "start": 15.46,
+          "end": 15.62
+        },
+        {
+          "word": "a",
+          "start": 15.62,
+          "end": 15.72
+        },
+        {
+          "word": "deer",
+          "start": 15.72,
+          "end": 15.88
+        },
+        {
+          "word": "here?",
+          "start": 15.88,
+          "end": 16.84
+        },
+        {
+          "word": "Oh",
+          "start": 17.56,
+          "end": 17.56
+        },
+        {
+          "word": "god,",
+          "start": 17.56,
+          "end": 17.8
+        },
+        {
+          "word": "another",
+          "start": 18.0,
+          "end": 18.18
+        },
+        {
+          "word": "devastating",
+          "start": 18.18,
+          "end": 18.64
+        },
+        {
+          "word": "clip.",
+          "start": 18.64,
+          "end": 19.7
+        },
+        {
+          "word": "Here.",
+          "start": 20.7,
+          "end": 20.8
+        },
+        {
+          "word": "I",
+          "start": 23.42,
+          "end": 23.82
+        },
+        {
+          "word": "never",
+          "start": 23.82,
+          "end": 23.92
+        },
+        {
+          "word": "thought",
+          "start": 23.92,
+          "end": 24.38
+        },
+        {
+          "word": "it",
+          "start": 24.38,
+          "end": 24.58
+        },
+        {
+          "word": "was",
+          "start": 24.58,
+          "end": 24.62
+        },
+        {
+          "word": "not",
+          "start": 24.62,
+          "end": 24.76
+        },
+        {
+          "word": "what",
+          "start": 24.76,
+          "end": 24.9
+        },
+        {
+          "word": "I",
+          "start": 24.9,
+          "end": 24.98
+        },
+        {
+          "word": "expected.",
+          "start": 24.98,
+          "end": 25.34
+        },
+        {
+          "word": "Oh,",
+          "start": 26.88,
+          "end": 26.96
+        },
+        {
+          "word": "we're",
+          "start": 27.0,
+          "end": 27.1
+        },
+        {
+          "word": "going.",
+          "start": 27.1,
+          "end": 27.26
+        }
+      ],
+      "harvested_at": "2026-12-04T07:00:30.923710+00:00"
+    },
+    {
       "vault_path": "clip_vault/qpTWAD4FYF4_18s.mp4",
       "video_id": "qpTWAD4FYF4",
       "channel_name": "GAMERALISIMUS",
@@ -798,6 +1038,101 @@
         }
       ],
       "harvested_at": "2026-12-04T04:16:36.904581+00:00"
+    },
+    {
+      "vault_path": "clip_vault/3WujZr0hiw8_18s.mp4",
+      "video_id": "3WujZr0hiw8",
+      "channel_name": "ProScrood",
+      "source_title": "Can A Fighter Jet SINK the Cruise Ship in GTA 6?",
+      "source_total_dur": 818.0,
+      "source_start_sec": 746.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 17.0,
+      "viral_score": 6.73,
+      "transcript_en": "Got him. Oh my god, it's an endless barrage. Only shit. Oh fuck we got hit.",
+      "word_events": [
+        {
+          "word": "Got",
+          "start": 4.21,
+          "end": 4.77
+        },
+        {
+          "word": "him.",
+          "start": 4.77,
+          "end": 5.73
+        },
+        {
+          "word": "Oh",
+          "start": 16.04,
+          "end": 16.08
+        },
+        {
+          "word": "my",
+          "start": 16.08,
+          "end": 16.22
+        },
+        {
+          "word": "god,",
+          "start": 16.22,
+          "end": 16.42
+        },
+        {
+          "word": "it's",
+          "start": 16.52,
+          "end": 16.78
+        },
+        {
+          "word": "an",
+          "start": 16.78,
+          "end": 16.8
+        },
+        {
+          "word": "endless",
+          "start": 16.8,
+          "end": 17.04
+        },
+        {
+          "word": "barrage.",
+          "start": 17.04,
+          "end": 17.58
+        },
+        {
+          "word": "Only",
+          "start": 17.86,
+          "end": 18.18
+        },
+        {
+          "word": "shit.",
+          "start": 18.18,
+          "end": 18.78
+        },
+        {
+          "word": "Oh",
+          "start": 21.11,
+          "end": 21.31
+        },
+        {
+          "word": "fuck",
+          "start": 21.31,
+          "end": 21.49
+        },
+        {
+          "word": "we",
+          "start": 21.49,
+          "end": 21.61
+        },
+        {
+          "word": "got",
+          "start": 21.61,
+          "end": 21.75
+        },
+        {
+          "word": "hit.",
+          "start": 21.75,
+          "end": 22.09
+        }
+      ],
+      "harvested_at": "2026-12-04T07:03:14.821566+00:00"
     }
   ],
   "scheduled_slots": [
@@ -1307,9 +1642,12 @@
         [
           876.0,
           904.0
+        ],
+        [
+          941.0,
+          969.0
         ]
-      ],
-      "last_deleted_at": "2026-12-02T08:14:29.189870+00:00"
+      ]
     },
     "zkra3oaa950": {
       "title": "GTA 6 Walkthrough Gameplay Part 4 - DOWN TO EARTH (GRAND THEFT AUTO 6)",
@@ -2819,9 +3157,13 @@
         [
           8865.0,
           8893.0
+        ],
+        [
+          1526.0,
+          1554.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T17:56:57.404329+00:00"
+      "last_deleted_at": "2026-12-04T06:55:17.401646+00:00"
     },
     "ByAS0Ak3-qA": {
       "title": "Grand Theft Auto VI Gameplay Walkthrough Part 1 [GTA 6] - No Commentary",
@@ -4019,9 +4361,13 @@
         [
           5879.0,
           5907.0
+        ],
+        [
+          13216.0,
+          13244.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T04:32:44.450788+00:00"
+      "last_deleted_at": "2026-12-04T06:53:37.315665+00:00"
     },
     "Tk6aFuAQIP8": {
       "title": "GTA 6 Story Mode is Unhinged",
@@ -5008,9 +5354,13 @@
         [
           15042.0,
           15070.0
+        ],
+        [
+          7441.0,
+          7469.0
         ]
       ],
-      "last_deleted_at": "2026-12-01T17:49:04.025241+00:00"
+      "last_deleted_at": "2026-12-04T06:53:55.793190+00:00"
     },
     "Sv1_DptbiYE": {
       "title": "GTA 6 Mission #9 - Island Dreams (Chapter 1) [Full Walkthrough - PS5 4K]",
@@ -5328,9 +5678,13 @@
         [
           92.0,
           120.0
+        ],
+        [
+          1183.0,
+          1211.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T17:58:15.006617+00:00"
+      "last_deleted_at": "2026-12-04T06:58:13.727907+00:00"
     },
     "OzTrwPr2Ovs": {
       "title": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
@@ -5488,9 +5842,13 @@
         [
           2424.0,
           2452.0
+        ],
+        [
+          5032.0,
+          5060.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T19:48:51.932277+00:00"
+      "last_deleted_at": "2026-12-04T07:03:50.666646+00:00"
     },
     "knbkAi6gTi8": {
       "title": "GTA 6 - Mission #47 - Bricked Up | 4K Ultra HD",
@@ -6088,9 +6446,13 @@
         [
           1520.0,
           1548.0
+        ],
+        [
+          5940.0,
+          5968.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T17:57:47.505416+00:00"
+      "last_deleted_at": "2026-12-04T07:02:21.813901+00:00"
     },
     "ey0qks0aQ-c": {
       "title": "GTA 6 - Ocean Beach Shootout + Five Star Escape",
@@ -6792,9 +7154,13 @@
         [
           161.0,
           189.0
+        ],
+        [
+          1585.0,
+          1613.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T04:33:41.777372+00:00"
+      "last_deleted_at": "2026-12-04T06:52:35.336107+00:00"
     },
     "avLzYsk83TY": {
       "title": "I Stole a SRT TRACKHAWK and UPGRADED it GTA 6!",
@@ -7739,9 +8105,13 @@
         [
           25.0,
           53.0
+        ],
+        [
+          1000.0,
+          1028.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T04:28:38.239621+00:00"
+      "last_deleted_at": "2026-12-04T06:56:19.016837+00:00"
     },
     "MaKJ-7c0ISo": {
       "title": "I Robbed TWO BIG BANKS in GTA 6 free roam (6 STARS)",
@@ -7931,9 +8301,13 @@
         [
           86.0,
           114.0
+        ],
+        [
+          25.0,
+          53.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T04:28:07.107241+00:00"
+      "last_deleted_at": "2026-12-04T07:02:52.043442+00:00"
     },
     "2XsCQhNqs0w": {
       "title": "GTA 6 is OUT OF CONTROL..",
@@ -8391,9 +8765,12 @@
         [
           78.0,
           106.0
+        ],
+        [
+          746.0,
+          774.0
         ]
-      ],
-      "last_deleted_at": "2026-12-03T04:30:55.540448+00:00"
+      ]
     },
     "HBs5bWSq66Y": {
       "title": "Evading the Police at 3 Stars in GTA 6 Gameplay! (Grand Theft Auto 6 No Commentary 4K)",
@@ -8415,9 +8792,13 @@
         [
           486.0,
           514.0
+        ],
+        [
+          151.0,
+          179.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T08:18:17.880163+00:00"
+      "last_deleted_at": "2026-12-04T07:01:24.571247+00:00"
     },
     "pEXMP0apxDc": {
       "title": "GTA 6 - 6-Star Airport Cop Shootout",
@@ -8753,9 +9134,13 @@
         [
           421.0,
           449.0
+        ],
+        [
+          923.0,
+          951.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T23:51:12.365023+00:00"
+      "last_deleted_at": "2026-12-04T06:54:50.632274+00:00"
     },
     "rBBlSuJwA0g": {
       "title": "How I ESCAPED The 6 STAR WANTED LEVEL in GTA 6",
@@ -9356,9 +9741,13 @@
         [
           10750.0,
           10778.0
+        ],
+        [
+          6448.0,
+          6476.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T13:44:10.722352+00:00"
+      "last_deleted_at": "2026-12-04T06:53:10.759032+00:00"
     },
     "Kdgol9v3wzw": {
       "title": "Grand Theft Auto VI | We've Arrived In Chapter 2 | #4",
@@ -9968,9 +10357,13 @@
         [
           15298.0,
           15326.0
+        ],
+        [
+          22775.0,
+          22803.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T01:26:11.487340+00:00"
+      "last_deleted_at": "2026-12-04T06:57:46.075313+00:00"
     },
     "t4mBIs2oNcc": {
       "title": "GTA 6 - Secret Alien UFO Quest Full Walkthrough",
@@ -10368,9 +10761,13 @@
         [
           2418.0,
           2446.0
+        ],
+        [
+          2300.0,
+          2328.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T01:45:11.671783+00:00"
+      "last_deleted_at": "2026-12-04T07:00:11.163195+00:00"
     },
     "0CJNXDtCgIg": {
       "title": "GTA 6 Gameplay Walkthrough ENDING (PS5 Pro 4K)",
@@ -10408,9 +10805,13 @@
         [
           740.0,
           768.0
+        ],
+        [
+          545.0,
+          573.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T11:11:55.032880+00:00"
+      "last_deleted_at": "2026-12-04T06:58:39.322916+00:00"
     },
     "dU9s1XHVkso": {
       "title": "It's so good! GTA6 LIVESTREAM w/ DansGaming - PS5 Pro Gameplay - Part 14",
@@ -10650,6 +11051,30 @@
         ]
       ],
       "last_deleted_at": "2026-12-04T04:20:07.830047+00:00"
+    },
+    "CmQcurJT0Zs": {
+      "title": "GTA VI GTA 6 LAUNCH DAY 1 FULL GAMEPLAY LIVE STREAM VOD GOGORISE VICE CITY NEW GTA 6 GAMEPLAY ishows",
+      "channel_name": "GoGosVods",
+      "duration": 25144.0,
+      "checked_ranges": [
+        [
+          24721.0,
+          24749.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T06:54:22.664834+00:00"
+    },
+    "TlybMkPCJSo": {
+      "title": "GTA 6 PLAYTHROUGH (PART 14)",
+      "channel_name": "MarleyThirteen",
+      "duration": 11883.0,
+      "checked_ranges": [
+        [
+          2680.0,
+          2708.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T06:57:17.810147+00:00"
     }
   },
   "exhausted_ids": [
