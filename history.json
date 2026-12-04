@@ -57,126 +57,6 @@
       "harvested_at": "2026-12-03T13:12:27.008094+00:00"
     },
     {
-      "vault_path": "clip_vault/fcB_AKZZ-4k_14s.mp4",
-      "video_id": "fcB_AKZZ-4k",
-      "channel_name": "Lehzan",
-      "source_title": "GTA 6 - Exploring the Open World with DLSS 5 (Ultra Realistic 4K Gameplay)",
-      "source_total_dur": 966.0,
-      "source_start_sec": 482.0,
-      "duration_sec": 28.0,
-      "local_peak_sec": 11.0,
-      "viral_score": 6.85,
-      "transcript_en": "Hey, fucking bitch. Oh, hell. Ah, hey. It's on. Fucking swing. Shit. I think we're all done here. Oh, my gosh.",
-      "word_events": [
-        {
-          "word": "Hey,",
-          "start": 2.8,
-          "end": 3.38
-        },
-        {
-          "word": "fucking",
-          "start": 3.4,
-          "end": 3.98
-        },
-        {
-          "word": "bitch.",
-          "start": 3.98,
-          "end": 4.74
-        },
-        {
-          "word": "Oh,",
-          "start": 5.04,
-          "end": 5.14
-        },
-        {
-          "word": "hell.",
-          "start": 5.14,
-          "end": 5.48
-        },
-        {
-          "word": "Ah,",
-          "start": 6.88,
-          "end": 6.88
-        },
-        {
-          "word": "hey.",
-          "start": 6.88,
-          "end": 7.46
-        },
-        {
-          "word": "It's",
-          "start": 7.9,
-          "end": 7.9
-        },
-        {
-          "word": "on.",
-          "start": 7.9,
-          "end": 8.14
-        },
-        {
-          "word": "Fucking",
-          "start": 8.44,
-          "end": 8.8
-        },
-        {
-          "word": "swing.",
-          "start": 8.8,
-          "end": 9.36
-        },
-        {
-          "word": "Shit.",
-          "start": 15.65,
-          "end": 15.93
-        },
-        {
-          "word": "I",
-          "start": 23.72,
-          "end": 23.9
-        },
-        {
-          "word": "think",
-          "start": 23.9,
-          "end": 23.98
-        },
-        {
-          "word": "we're",
-          "start": 23.98,
-          "end": 24.1
-        },
-        {
-          "word": "all",
-          "start": 24.1,
-          "end": 24.3
-        },
-        {
-          "word": "done",
-          "start": 24.3,
-          "end": 24.54
-        },
-        {
-          "word": "here.",
-          "start": 24.54,
-          "end": 25.12
-        },
-        {
-          "word": "Oh,",
-          "start": 25.46,
-          "end": 26.12
-        },
-        {
-          "word": "my",
-          "start": 26.12,
-          "end": 26.32
-        },
-        {
-          "word": "gosh.",
-          "start": 26.32,
-          "end": 26.62
-        }
-      ],
-      "harvested_at": "2026-12-04T04:16:36.904581+00:00"
-    },
-    {
       "vault_path": "clip_vault/3WujZr0hiw8_18s.mp4",
       "video_id": "3WujZr0hiw8",
       "channel_name": "ProScrood",
@@ -287,7 +167,8 @@
     "2026-12-02T19:13:00Z",
     "2026-12-03T17:43:00Z",
     "2026-12-04T12:35:00Z",
-    "2026-12-04T15:16:00Z"
+    "2026-12-04T15:16:00Z",
+    "2026-12-04T17:18:00Z"
   ],
   "uploads": [
     {
@@ -454,6 +335,18 @@
       "publish_hour_ist": 20,
       "scheduled_for": "2026-12-04T15:16:00Z",
       "uploaded_at": "2026-12-04T14:20:16.252467+00:00"
+    },
+    {
+      "title": "3 GTA 6 Vice City Moments You Won't Believe 🤯",
+      "url": "https://youtube.com/shorts/AT03VxE7rYY",
+      "type": "short",
+      "clip_count": 3,
+      "duration_sec": 54.8,
+      "hook_style": "countdown",
+      "style_version": "v1.3",
+      "publish_hour_ist": 22,
+      "scheduled_for": "2026-12-04T17:18:00Z",
+      "uploaded_at": "2026-12-04T16:06:43.535467+00:00"
     }
   ],
   "revisit_pool": {
@@ -1349,9 +1242,13 @@
         [
           2822.0,
           2850.0
+        ],
+        [
+          13805.0,
+          13833.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T13:09:46.990177+00:00"
+      "last_deleted_at": "2026-12-04T15:53:25.571118+00:00"
     },
     "RcPFb7yaJwQ": {
       "title": "GTA 6 | PS5 Pro Gameplay (4K)",
@@ -1833,10 +1730,6 @@
         [
           3275.0,
           3303.0
-        ],
-        [
-          4971.0,
-          4999.0
         ],
         [
           4971.0,
@@ -4027,10 +3920,6 @@
         [
           18808.0,
           18836.0
-        ],
-        [
-          18808.0,
-          18836.0
         ]
       ],
       "last_deleted_at": "2026-12-04T14:20:16.252114+00:00"
@@ -5418,9 +5307,13 @@
         [
           545.0,
           573.1
+        ],
+        [
+          208.0,
+          236.0
         ]
       ],
-      "last_deleted_at": "2026-12-02T06:06:48.997797+00:00"
+      "last_deleted_at": "2026-12-04T15:58:59.385036+00:00"
     },
     "Ea0UAcUXkGc": {
       "title": "I Tried Hijacking The Cruise Ship In GTA 6",
@@ -6535,9 +6428,13 @@
         [
           1193.0,
           1221.0
+        ],
+        [
+          350.0,
+          378.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T13:15:34.173291+00:00"
+      "last_deleted_at": "2026-12-04T15:54:31.645513+00:00"
     },
     "poLZT2F5g-Q": {
       "title": "GTA 6 - Lucia’s Port Gellhorn Robbery Spree & Five Star Police Chase",
@@ -6931,9 +6828,13 @@
         [
           90.0,
           118.0
+        ],
+        [
+          161.0,
+          189.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T13:21:55.524096+00:00"
+      "last_deleted_at": "2026-12-04T15:58:24.816696+00:00"
     },
     "TMsbmXhCNAY": {
       "title": "GTA-6 LIVE STREAM | Grand Theft Auto VI | Hindi Gameplay 4K - 10",
@@ -7079,9 +6980,17 @@
         [
           5221.0,
           5249.0
+        ],
+        [
+          1455.0,
+          1483.0
+        ],
+        [
+          1455.0,
+          1483.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T01:48:14.219600+00:00"
+      "last_deleted_at": "2026-12-04T16:06:43.535091+00:00"
     },
     "UU_nqU2bLH8": {
       "title": "Grand Theft Auto 6 - Part 2 - Ex-Girlfriend Mandy",
@@ -7171,9 +7080,17 @@
         [
           1264.0,
           1292.0
+        ],
+        [
+          2231.0,
+          2259.0
+        ],
+        [
+          2231.0,
+          2259.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T07:16:09.958498+00:00"
+      "last_deleted_at": "2026-12-04T16:06:43.534805+00:00"
     },
     "fUwxQ7Rf9SI": {
       "title": "Grand Theft Auto VI - 1 HOUR OF GTA 6 GAMEPLAY (4K)",
@@ -7751,9 +7668,13 @@
         [
           2288.0,
           2316.0
+        ],
+        [
+          2956.0,
+          2984.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T13:18:13.253314+00:00"
+      "last_deleted_at": "2026-12-04T15:51:48.538856+00:00"
     },
     "dgJJBuit2Vc": {
       "title": "GTA 6 Gameplay — 50 Minutes of Free Roam, Police Chases & Chaos (No Commentary)",
@@ -7867,9 +7788,13 @@
         [
           407.0,
           435.0
+        ],
+        [
+          31.0,
+          59.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T10:33:19.235335+00:00"
+      "last_deleted_at": "2026-12-04T15:57:27.165189+00:00"
     },
     "2AifkPOJoV4": {
       "title": "Can You SINK The Cruise Ship In GTA 6?",
@@ -8473,10 +8398,6 @@
         [
           90.0,
           118.0
-        ],
-        [
-          610.0,
-          638.1
         ],
         [
           610.0,
@@ -9325,9 +9246,13 @@
         [
           155.0,
           183.0
+        ],
+        [
+          606.0,
+          634.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T10:34:51.265640+00:00"
+      "last_deleted_at": "2026-12-04T15:56:13.911130+00:00"
     },
     "bA6ft8ob3Gk": {
       "title": "I Robbed EVERY VAULT in GTA 6 and Nobody Noticed",
@@ -9401,9 +9326,13 @@
         [
           86.0,
           114.0
+        ],
+        [
+          220.0,
+          248.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T10:39:35.025304+00:00"
+      "last_deleted_at": "2026-12-04T16:00:46.192036+00:00"
     },
     "ehpgB9HYWyA": {
       "title": "GTA 6 Game Play LIVE 🔴 Welcome to Vicecity || Chapter 3 || Day 8 || GTA VI on PS5 !",
@@ -9809,9 +9738,13 @@
         [
           9519.0,
           9547.0
+        ],
+        [
+          7685.0,
+          7713.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T13:23:33.166291+00:00"
+      "last_deleted_at": "2026-12-04T16:02:03.705491+00:00"
     },
     "CtOzPk5o2QQ": {
       "title": "It's so good! GTA6 LIVESTREAM w/ DansGaming - PS5 Pro Gameplay - Part 12",
@@ -10581,8 +10514,13 @@
         [
           482.0,
           510.0
+        ],
+        [
+          482.0,
+          510.0
         ]
-      ]
+      ],
+      "last_deleted_at": "2026-12-04T16:06:43.535446+00:00"
     },
     "AIy-MPNJHrQ": {
       "title": "GTA 6 (FREE ROAM) - Bank Heist, Jewellery Store Robberies, Police Chases (PS5)",
@@ -10703,6 +10641,54 @@
         ]
       ],
       "last_deleted_at": "2026-12-04T14:12:17.096299+00:00"
+    },
+    "c5DR-ygslmo": {
+      "title": "GTA VI",
+      "channel_name": "Flamingo",
+      "duration": 3829.0,
+      "checked_ranges": [
+        [
+          1459.0,
+          1487.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T15:53:57.101003+00:00"
+    },
+    "QJZqelg829w": {
+      "title": "Grand Theft Auto VI Playthrough, Part 26",
+      "channel_name": "MBracken98",
+      "duration": 15466.0,
+      "checked_ranges": [
+        [
+          4181.0,
+          4209.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T15:56:32.553114+00:00"
+    },
+    "5-XKcLQNNEc": {
+      "title": "Grand Theft Auto VI Playthrough, Part 25",
+      "channel_name": "MBracken98",
+      "duration": 4883.0,
+      "checked_ranges": [
+        [
+          2493.0,
+          2521.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T15:57:54.403996+00:00"
+    },
+    "2g8ztydgSAg": {
+      "title": "GTA 6 Walkthrough Gameplay Part 17 - BROTHER TO BROTHER (GRAND THEFT AUTO 6)",
+      "channel_name": "theRadBrad",
+      "duration": 4288.0,
+      "checked_ranges": [
+        [
+          4191.0,
+          4219.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T16:01:05.111557+00:00"
     }
   },
   "exhausted_ids": [
