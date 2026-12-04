@@ -3618,9 +3618,13 @@
         [
           415.0,
           443.0
+        ],
+        [
+          480.0,
+          508.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T16:30:58.407054+00:00"
+      "last_deleted_at": "2026-12-04T19:00:31.597894+00:00"
     },
     "Tg90IZCrd9g": {
       "title": "xQc Reuniting With Lucia | GTA 6 Playthrough #3",
@@ -5984,9 +5988,13 @@
         [
           415.0,
           443.0
+        ],
+        [
+          220.0,
+          248.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T18:47:29.286082+00:00"
+      "last_deleted_at": "2026-12-04T18:49:19.989322+00:00"
     },
     "XUPaBn0zVyA": {
       "title": "GTA 6 Walkthrough Gameplay Part 10 - SLAM DUNK (GRAND THEFT AUTO 6)",
@@ -7816,9 +7824,13 @@
         [
           25.0,
           53.0
+        ],
+        [
+          220.0,
+          248.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T16:23:31.459214+00:00"
+      "last_deleted_at": "2026-12-04T18:59:59.850740+00:00"
     },
     "kdaWgNJwekw": {
       "title": "GTA 6 Free Roam Chaos: Testing Cops, NPCs & Destruction (4K)",
@@ -9058,9 +9070,13 @@
         [
           10218.0,
           10246.0
+        ],
+        [
+          11534.0,
+          11562.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T16:28:12.647817+00:00"
+      "last_deleted_at": "2026-12-04T18:54:18.298599+00:00"
     },
     "gka7JXCXKF4": {
       "title": "🔴 LIVE - GTA 6 IN 60 FPS IS ACTUALLY PERFECT",
@@ -9094,9 +9110,13 @@
         [
           2176.0,
           2204.0
+        ],
+        [
+          2755.0,
+          2783.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T16:20:22.441397+00:00"
+      "last_deleted_at": "2026-12-04T18:53:40.259835+00:00"
     },
     "lh3QeJ2kKww": {
       "title": "Robbing The BEST Stores in GTA 6 FREE ROAM! (Max Money)",
@@ -9846,9 +9866,13 @@
         [
           19452.0,
           19480.0
+        ],
+        [
+          14518.0,
+          14546.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T18:46:52.760113+00:00"
+      "last_deleted_at": "2026-12-04T18:58:16.025546+00:00"
     },
     "_WFaBiC8JkI": {
       "title": "LUCIA DESERVES BETTER | GTA VI",
@@ -10110,9 +10134,13 @@
         [
           799.0,
           827.0
+        ],
+        [
+          925.0,
+          953.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T16:26:45.432313+00:00"
+      "last_deleted_at": "2026-12-04T18:55:08.103645+00:00"
     },
     "TlQNohBQBnU": {
       "title": "MY FIRST MISSION WITH LUCIA | GTA 6 GAMEPLAY #5",
@@ -10801,6 +10829,30 @@
         ]
       ],
       "last_deleted_at": "2026-12-04T18:00:01.379320+00:00"
+    },
+    "htsm6ES9cVg": {
+      "title": "The Vanoss Crew Plays GTA 6! (Full Livestream VOD) [Day 2 - Part 2]",
+      "channel_name": "Vanoss Crew",
+      "duration": 15592.0,
+      "checked_ranges": [
+        [
+          3606.0,
+          3634.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T18:52:03.362022+00:00"
+    },
+    "1SngCZDQF34": {
+      "title": "Stealing RARE CARS in GTA 6...",
+      "channel_name": "Loochy",
+      "duration": 15726.0,
+      "checked_ranges": [
+        [
+          4303.0,
+          4331.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T18:56:05.392514+00:00"
     }
   },
   "exhausted_ids": [
@@ -10817,10 +10869,10 @@
     "winning_patterns": [],
     "avoid_patterns": [],
     "daily_hook_trends": [
-      "GTA 6 - [ADJECTIVE] [N]-Star [EVENT] & [EVENT] at [LOCATION]!",
-      "GTA 6 WTF and [Funny Moments/Fails]! #[N]",
-      "GTA 6 [FAILS/WTW] - #[N] (GTA 6 [Funny Moments/Fails])",
-      "[ADJECTIVE] [N]-Star [EVENT] & [EVENT] at [LOCATION]!"
+      "WTF & Funny Moments #X — numbered series promise with chaos-first framing",
+      "FAILS - #X — failure-focused hook that sets instant comedic stakes",
+      "TOP 250 ... — massive compilation count that promises endless payoff",
+      "Open on the biggest fail/WTF clip in the first second, then rapid-cut into numbered moments"
     ],
     "feature_requests": [
       "[v1.1] Python/FFmpeg auto-tuner that analyzes motion_mean/peak per clip and dynamically adjusts zoom_scale, color_vibrancy, and contrast_boost to match viral benchmarks, then renders with",
@@ -10873,7 +10925,7 @@
       "creative_directive": "updated 1-sentence editing/hook rule"
     },
     "pending_target_slot": "2026-12-05T11:45:00Z",
-    "last_hook_scout_date": "2026-12-04",
+    "last_hook_scout_date": "2026-12-05",
     "last_style_evolved_at": "2026-12-02T16:15:35.401338+00:00",
     "last_tuned_week": "",
     "longs_published_this_week": []
