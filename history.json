@@ -57,6 +57,451 @@
       "harvested_at": "2026-12-03T13:12:27.008094+00:00"
     },
     {
+      "vault_path": "clip_vault/bphsL82cPA8_12s.mp4",
+      "video_id": "bphsL82cPA8",
+      "channel_name": "WestJett",
+      "source_title": "GTA 6 Is Already A Disaster",
+      "source_total_dur": 552.0,
+      "source_start_sec": 415.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 6.83,
+      "transcript_en": "training men on the skills necessary to be a better boyfriend, LMAO. You can see the streamer getting actively more socially intelligent in real -time. Like, what if she doesn't like this color? Like, what color is her favorite? Do we even know? Again, these are questions that I'm pretty sure nobody going into GTA 6 expected that they would be asking themselves. It's like you're playing Sims, Rockstar confirms GTA 6 features mechanisms that encourage empathy for the first time in franchise history. Ha! Good!",
+      "word_events": [
+        {
+          "word": "training",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "word": "men",
+          "start": 0.28,
+          "end": 0.54
+        },
+        {
+          "word": "on",
+          "start": 0.54,
+          "end": 0.76
+        },
+        {
+          "word": "the",
+          "start": 0.76,
+          "end": 0.84
+        },
+        {
+          "word": "skills",
+          "start": 0.84,
+          "end": 1.08
+        },
+        {
+          "word": "necessary",
+          "start": 1.08,
+          "end": 1.62
+        },
+        {
+          "word": "to",
+          "start": 1.62,
+          "end": 1.8
+        },
+        {
+          "word": "be",
+          "start": 1.8,
+          "end": 2.0
+        },
+        {
+          "word": "a",
+          "start": 2.0,
+          "end": 2.08
+        },
+        {
+          "word": "better",
+          "start": 2.08,
+          "end": 2.3
+        },
+        {
+          "word": "boyfriend,",
+          "start": 2.3,
+          "end": 2.68
+        },
+        {
+          "word": "LMAO.",
+          "start": 2.84,
+          "end": 3.38
+        },
+        {
+          "word": "You",
+          "start": 3.56,
+          "end": 3.58
+        },
+        {
+          "word": "can",
+          "start": 3.58,
+          "end": 3.76
+        },
+        {
+          "word": "see",
+          "start": 3.76,
+          "end": 3.9
+        },
+        {
+          "word": "the",
+          "start": 3.9,
+          "end": 4.14
+        },
+        {
+          "word": "streamer",
+          "start": 4.14,
+          "end": 4.36
+        },
+        {
+          "word": "getting",
+          "start": 4.36,
+          "end": 4.6
+        },
+        {
+          "word": "actively",
+          "start": 4.6,
+          "end": 4.94
+        },
+        {
+          "word": "more",
+          "start": 4.94,
+          "end": 5.36
+        },
+        {
+          "word": "socially",
+          "start": 5.36,
+          "end": 5.74
+        },
+        {
+          "word": "intelligent",
+          "start": 5.74,
+          "end": 6.22
+        },
+        {
+          "word": "in",
+          "start": 6.22,
+          "end": 6.52
+        },
+        {
+          "word": "real",
+          "start": 6.52,
+          "end": 6.76
+        },
+        {
+          "word": "-time.",
+          "start": 6.76,
+          "end": 7.22
+        },
+        {
+          "word": "Like,",
+          "start": 7.72,
+          "end": 7.72
+        },
+        {
+          "word": "what",
+          "start": 7.86,
+          "end": 8.04
+        },
+        {
+          "word": "if",
+          "start": 8.04,
+          "end": 8.56
+        },
+        {
+          "word": "she",
+          "start": 8.56,
+          "end": 8.98
+        },
+        {
+          "word": "doesn't",
+          "start": 8.98,
+          "end": 9.24
+        },
+        {
+          "word": "like",
+          "start": 9.24,
+          "end": 9.48
+        },
+        {
+          "word": "this",
+          "start": 9.48,
+          "end": 9.7
+        },
+        {
+          "word": "color?",
+          "start": 9.7,
+          "end": 9.9
+        },
+        {
+          "word": "Like,",
+          "start": 10.12,
+          "end": 10.24
+        },
+        {
+          "word": "what",
+          "start": 10.24,
+          "end": 10.38
+        },
+        {
+          "word": "color",
+          "start": 10.38,
+          "end": 10.6
+        },
+        {
+          "word": "is",
+          "start": 10.6,
+          "end": 10.84
+        },
+        {
+          "word": "her",
+          "start": 10.84,
+          "end": 10.98
+        },
+        {
+          "word": "favorite?",
+          "start": 10.98,
+          "end": 11.24
+        },
+        {
+          "word": "Do",
+          "start": 11.42,
+          "end": 11.42
+        },
+        {
+          "word": "we",
+          "start": 11.42,
+          "end": 11.5
+        },
+        {
+          "word": "even",
+          "start": 11.5,
+          "end": 11.74
+        },
+        {
+          "word": "know?",
+          "start": 11.74,
+          "end": 12.06
+        },
+        {
+          "word": "Again,",
+          "start": 12.22,
+          "end": 12.5
+        },
+        {
+          "word": "these",
+          "start": 12.64,
+          "end": 12.9
+        },
+        {
+          "word": "are",
+          "start": 12.9,
+          "end": 13.1
+        },
+        {
+          "word": "questions",
+          "start": 13.1,
+          "end": 13.54
+        },
+        {
+          "word": "that",
+          "start": 13.54,
+          "end": 13.76
+        },
+        {
+          "word": "I'm",
+          "start": 13.76,
+          "end": 13.86
+        },
+        {
+          "word": "pretty",
+          "start": 13.86,
+          "end": 14.08
+        },
+        {
+          "word": "sure",
+          "start": 14.08,
+          "end": 14.34
+        },
+        {
+          "word": "nobody",
+          "start": 14.34,
+          "end": 14.7
+        },
+        {
+          "word": "going",
+          "start": 14.7,
+          "end": 14.98
+        },
+        {
+          "word": "into",
+          "start": 14.98,
+          "end": 15.24
+        },
+        {
+          "word": "GTA",
+          "start": 15.24,
+          "end": 15.56
+        },
+        {
+          "word": "6",
+          "start": 15.56,
+          "end": 16.04
+        },
+        {
+          "word": "expected",
+          "start": 16.04,
+          "end": 16.64
+        },
+        {
+          "word": "that",
+          "start": 16.64,
+          "end": 16.88
+        },
+        {
+          "word": "they",
+          "start": 16.88,
+          "end": 16.96
+        },
+        {
+          "word": "would",
+          "start": 16.96,
+          "end": 17.14
+        },
+        {
+          "word": "be",
+          "start": 17.14,
+          "end": 17.32
+        },
+        {
+          "word": "asking",
+          "start": 17.32,
+          "end": 17.56
+        },
+        {
+          "word": "themselves.",
+          "start": 17.56,
+          "end": 17.98
+        },
+        {
+          "word": "It's",
+          "start": 18.24,
+          "end": 18.42
+        },
+        {
+          "word": "like",
+          "start": 18.42,
+          "end": 18.52
+        },
+        {
+          "word": "you're",
+          "start": 18.52,
+          "end": 18.98
+        },
+        {
+          "word": "playing",
+          "start": 18.98,
+          "end": 19.04
+        },
+        {
+          "word": "Sims,",
+          "start": 19.04,
+          "end": 19.66
+        },
+        {
+          "word": "Rockstar",
+          "start": 20.12,
+          "end": 20.56
+        },
+        {
+          "word": "confirms",
+          "start": 20.56,
+          "end": 21.02
+        },
+        {
+          "word": "GTA",
+          "start": 21.02,
+          "end": 21.52
+        },
+        {
+          "word": "6",
+          "start": 21.52,
+          "end": 21.86
+        },
+        {
+          "word": "features",
+          "start": 21.86,
+          "end": 22.22
+        },
+        {
+          "word": "mechanisms",
+          "start": 22.22,
+          "end": 22.78
+        },
+        {
+          "word": "that",
+          "start": 22.78,
+          "end": 23.22
+        },
+        {
+          "word": "encourage",
+          "start": 23.22,
+          "end": 23.62
+        },
+        {
+          "word": "empathy",
+          "start": 23.62,
+          "end": 24.2
+        },
+        {
+          "word": "for",
+          "start": 24.2,
+          "end": 24.56
+        },
+        {
+          "word": "the",
+          "start": 24.56,
+          "end": 24.68
+        },
+        {
+          "word": "first",
+          "start": 24.68,
+          "end": 24.96
+        },
+        {
+          "word": "time",
+          "start": 24.96,
+          "end": 25.24
+        },
+        {
+          "word": "in",
+          "start": 25.24,
+          "end": 25.38
+        },
+        {
+          "word": "franchise",
+          "start": 25.38,
+          "end": 25.7
+        },
+        {
+          "word": "history.",
+          "start": 25.7,
+          "end": 26.4
+        },
+        {
+          "word": "Ha!",
+          "start": 26.72,
+          "end": 26.9
+        },
+        {
+          "word": "Good!",
+          "start": 27.44,
+          "end": 27.9
+        }
+      ],
+      "harvested_at": "2026-12-04T22:47:57.520949+00:00"
+    },
+    {
       "vault_path": "clip_vault/3WujZr0hiw8_18s.mp4",
       "video_id": "3WujZr0hiw8",
       "channel_name": "ProScrood",
@@ -2206,9 +2651,13 @@
         [
           8806.0,
           8834.0
+        ],
+        [
+          12180.0,
+          12208.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T18:53:02.020221+00:00"
+      "last_deleted_at": "2026-12-04T22:49:07.722088+00:00"
     },
     "42f6LTXqss0": {
       "title": "GTA 6 Gameplay Walkthrough Part 1 FULL GAME [4K ULTRA HD PS5 PRO] No Commentary",
@@ -2802,9 +3251,13 @@
         [
           1195.0,
           1223.0
+        ],
+        [
+          5355.0,
+          5383.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:42:43.638608+00:00"
+      "last_deleted_at": "2026-12-04T22:45:40.382734+00:00"
     },
     "l-oEKLu4Y3w": {
       "title": "BACK AT IT AGAIN IN THE VICE CITY!!!! | NO PROMOTIONS",
@@ -3318,9 +3771,13 @@
         [
           614.0,
           642.0
+        ],
+        [
+          3848.0,
+          3876.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:39:48.136371+00:00"
+      "last_deleted_at": "2026-12-04T22:47:03.910706+00:00"
     },
     "vLBOsP_WLU8": {
       "title": "GTA 6 Walkthrough Gameplay Part 8 - VICKI (GRAND THEFT AUTO 6)",
@@ -5387,9 +5844,13 @@
         [
           96.0,
           124.0
+        ],
+        [
+          405.0,
+          433.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:43:51.628382+00:00"
+      "last_deleted_at": "2026-12-04T22:51:27.321151+00:00"
     },
     "Hcg067atjCU": {
       "title": "I Raced IShowSpeed To $1,000,000 In GTA 6",
@@ -7200,9 +7661,13 @@
         [
           3736.0,
           3764.0
+        ],
+        [
+          3332.0,
+          3360.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:42:10.872920+00:00"
+      "last_deleted_at": "2026-12-04T22:53:45.064041+00:00"
     },
     "uZGnqBLC60Y": {
       "title": "IT'S FINALLY HERE | Grand Theft Auto 6 - Part 1",
@@ -7284,9 +7749,13 @@
         [
           6336.0,
           6364.0
+        ],
+        [
+          2040.0,
+          2068.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:39:12.834735+00:00"
+      "last_deleted_at": "2026-12-04T22:52:28.474478+00:00"
     },
     "vZ4S0SHtXJ0": {
       "title": "GTA 6 Walkthrough Gameplay Part 11 - BREAKFAST RUN (GRAND THEFT AUTO 6)",
@@ -7428,9 +7897,13 @@
         [
           746.0,
           774.0
+        ],
+        [
+          610.0,
+          638.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:36:16.736594+00:00"
+      "last_deleted_at": "2026-12-04T22:50:27.681850+00:00"
     },
     "g2yQpCCw5sw": {
       "title": "GTA 6 Gameplay #2: The Chaos Begins! | GTA 6",
@@ -8048,9 +8521,13 @@
         [
           610.0,
           638.0
+        ],
+        [
+          1384.0,
+          1412.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:30:17.621557+00:00"
+      "last_deleted_at": "2026-12-04T22:48:36.875627+00:00"
     },
     "niLOT2BORKE": {
       "title": "GTA 6 | Thrillbillies | Full Mission (PS5 Pro Gameplay 4K)",
@@ -8076,9 +8553,13 @@
         [
           480.0,
           508.0
+        ],
+        [
+          220.0,
+          248.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:34:22.911587+00:00"
+      "last_deleted_at": "2026-12-04T22:46:17.532081+00:00"
     },
     "AbMP2JHRinA": {
       "title": "GTA 6 OPEN WORLD GAMEPLAY..",
@@ -9530,9 +10011,12 @@
         [
           92.0,
           120.0
+        ],
+        [
+          415.0,
+          443.0
         ]
-      ],
-      "last_deleted_at": "2026-12-03T22:37:28.529300+00:00"
+      ]
     },
     "m_XaOIu6qq0": {
       "title": "Grand Theft Auto VI - Gameplay Walkthrough Part 6 - This Is Vice City! (GTA6)",
@@ -9698,9 +10182,13 @@
         [
           31.0,
           59.0
+        ],
+        [
+          155.0,
+          183.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:34:55.689443+00:00"
+      "last_deleted_at": "2026-12-04T22:47:32.742022+00:00"
     },
     "srsDbwTAI1Y": {
       "title": "GTA 6 - Chapter 3 Full Playthrough",
@@ -9758,9 +10246,13 @@
         [
           486.0,
           514.0
+        ],
+        [
+          90.0,
+          118.1
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:36:52.205939+00:00"
+      "last_deleted_at": "2026-12-04T22:54:44.157449+00:00"
     },
     "5EKpyIzreng": {
       "title": "GTA 6 - Mission #20 - Discharge Time (PS5 Pro 4K)",
@@ -10993,6 +11485,18 @@
         ]
       ],
       "last_deleted_at": "2026-12-04T21:49:44.521508+00:00"
+    },
+    "yon-HQaLBdM": {
+      "title": "Uploading this for archival purposes | Grand Theft Auto VI #2",
+      "channel_name": "About Oliver",
+      "duration": 21457.0,
+      "checked_ranges": [
+        [
+          18800.0,
+          18828.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-04T22:46:37.963084+00:00"
     }
   },
   "exhausted_ids": [
