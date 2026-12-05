@@ -1271,6 +1271,77 @@
           5779.0
         ]
       ]
+    },
+    "c5DR-ygslmo": {
+      "title": "GTA VI",
+      "channel_name": "Flamingo",
+      "duration": 3829.0,
+      "checked_ranges": [
+        [
+          3344.0,
+          3372.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T09:43:20.493110+00:00"
+    },
+    "koB1MamF8kQ": {
+      "title": "Can You Actually Beat a 6 STAR Wanted Level in GTA 6?",
+      "channel_name": "LegoUnlocked",
+      "duration": 2107.0,
+      "checked_ranges": [
+        [
+          1260.0,
+          1288.0
+        ]
+      ]
+    },
+    "tIccTgnjTIc": {
+      "title": "STARTING GTA 6! (Grand Theft Auto VI Part #1)",
+      "channel_name": "MM7Games",
+      "duration": 4367.0,
+      "checked_ranges": [
+        [
+          3736.0,
+          3764.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T09:44:12.095666+00:00"
+    },
+    "y33VBVQq-vY": {
+      "title": "I Robbed 22 BANKS in GTA 6 and Nobody Noticed",
+      "channel_name": "Lucky Chamu",
+      "duration": 5180.0,
+      "checked_ranges": [
+        [
+          4835.0,
+          4863.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T09:44:37.406285+00:00"
+    },
+    "IrcNkgDu4_k": {
+      "title": "Grand Theft Auto VI #3 (STARTING CHAPTER 3) | Joe Bartolozzi",
+      "channel_name": "Joe Bart VODs",
+      "duration": 19311.0,
+      "checked_ranges": [
+        [
+          7116.0,
+          7144.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T09:45:02.629527+00:00"
+    },
+    "iPPPIkvP2sA": {
+      "title": "The First 1 Hour of GTA 6 Gameplay",
+      "channel_name": "TGG",
+      "duration": 4400.0,
+      "checked_ranges": [
+        [
+          1256.0,
+          1284.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T09:46:02.246350+00:00"
     }
   },
   "exhausted_ids": [],
@@ -1660,7 +1731,7 @@
       "creative_directive": "Start immediately mid-action in the first 1.5 seconds. Keep commentary razor-sharp, natural, and focused on the absurd payoff."
     },
     "previous_style_dna": null,
-    "pending_target_slot": "2026-12-05T08:05:00Z",
+    "pending_target_slot": "2026-12-05T13:45:00Z",
     "last_hook_scout_date": "2026-12-05",
     "last_style_evolved_at": "2026-12-05T01:44:14.549076+00:00",
     "last_tuned_week": "",
