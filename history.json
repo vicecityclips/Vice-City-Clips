@@ -12350,16 +12350,16 @@
       "champion_version": "v1.0",
       "champion_median_reach": 0.0,
       "climax_zoom_scale": 1.18,
-      "color_vibrancy": 1.28,
+      "color_vibrancy": 1.12,
       "contrast_boost": 1.09,
-      "caption_words_per_chunk": 2,
+      "caption_words_per_chunk": 4,
       "caption_margin_v": 340,
       "duck_game_volume": 0.34,
       "climax_vo_breathing_sec": 1.8,
       "weight_audio_chaos": 0.35,
       "weight_visual_action": 0.35,
       "weight_humor_twist": 0.3,
-      "creative_directive": "updated 1-sentence editing/hook rule"
+      "creative_directive": • "Start immediately on the craziest explosion or reaction in the first 0.5 seconds with zero generic countdown intros."
     },
     "previous_style_dna": {
       "version": "v1.2",
