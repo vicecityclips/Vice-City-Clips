@@ -3633,7 +3633,7 @@ def run_hourly_harvest_phase(history_data):
                 continue
 
             tx_en, w_events = transcribe_and_translate_clip(item["vault_path"])
-                if tx_en == "__PROFANITY_BLOCKED__":
+            if tx_en == "__PROFANITY_BLOCKED__":
                 if os.path.exists(item["vault_path"]):
                     os.remove(item["vault_path"])
                 continue
