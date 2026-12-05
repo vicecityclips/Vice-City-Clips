@@ -1906,6 +1906,53 @@
           2586.0
         ]
       ]
+    },
+    "169ZzvPxvvM": {
+      "title": "MY FIRST DAY IN VICE CITY | GTA 6 GAMEPLAY #1",
+      "channel_name": "Techno Gamerz",
+      "duration": 7413.0,
+      "checked_ranges": [
+        [
+          4900.0,
+          4928.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T18:36:14.892017+00:00"
+    },
+    "6gRwslJhd2U": {
+      "title": "CHAPTER 1 FINALE... ✧ Grand Theft Auto VI First Playthrough ✧ Part 8",
+      "channel_name": "eralia",
+      "duration": 11009.0,
+      "checked_ranges": [
+        [
+          7047.0,
+          7075.0
+        ]
+      ]
+    },
+    "V8gA8RwMvEs": {
+      "title": "GTA 6 Gameplay Walkthrough Part 5 FULL GAME [4K PS5 PRO] - No Commentary",
+      "channel_name": "MKIceAndFire",
+      "duration": 7905.0,
+      "checked_ranges": [
+        [
+          7760.0,
+          7788.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T18:38:10.169384+00:00"
+    },
+    "ymCHX_Dcc-U": {
+      "title": "I Survived 100 Hours In GTA 6",
+      "channel_name": "MrBeast Gaming",
+      "duration": 1821.0,
+      "checked_ranges": [
+        [
+          1065.0,
+          1093.1
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T18:39:19.305101+00:00"
     }
   },
   "exhausted_ids": [],
@@ -2264,10 +2311,10 @@
     "winning_patterns": [],
     "avoid_patterns": [],
     "daily_hook_trends": [
-      "CRAZY [intensity] [action] at [place]!",
-      "[Game] WTF & Funny Moments! # [episode]",
-      "TOP [count] [type] Moments in [Game]",
-      "[Game] FAILS - # [number] ([type] Moments)"
+      "Begin with an adrenaline‑pumping adjective (CRAZY, EPIC, MAD, etc.) plus a high‑stakes scene and a hyper‑specific locati",
+      "Lead with the meme trigger “WTF” followed by “and Funny Moments!” and a hashtag rank: “WTF and Funny Moments! #2”",
+      "Open with a failure tagline and a ranking number: “GTA 6 FAILS – #6 (GTA 6 Funny Moments)”",
+      "Frame as a listicle claiming a top spot: “TOP 250 WTF & Funny Moments In GTA 6”"
     ],
     "feature_requests": [],
     "winning_hook_styles": [
@@ -2295,10 +2342,10 @@
       "creative_directive": "Start immediately mid-action in the first 1.5 seconds. Keep commentary razor-sharp, natural, and focused on the absurd payoff."
     },
     "previous_style_dna": null,
-    "pending_target_slot": "2026-12-05T17:53:00Z",
-    "last_hook_scout_date": "2026-12-05",
+    "pending_target_slot": "2026-12-06T08:15:00Z",
+    "last_hook_scout_date": "2026-12-06",
     "last_style_evolved_at": "2026-12-05T01:44:14.549076+00:00",
-    "last_tuned_week": "",
+    "last_tuned_week": "2026-W49",
     "longs_published_this_week": []
   }
 }
