@@ -1953,6 +1953,41 @@
         ]
       ],
       "last_deleted_at": "2026-12-05T18:39:19.305101+00:00"
+    },
+    "xAPXHCLGNZA": {
+      "title": "GTA 6 - How Long Can a R32 GT-R Survive in a 6 Star Wanted Level Chase?",
+      "channel_name": "IsuckAtDriving",
+      "duration": 931.0,
+      "checked_ranges": [
+        [
+          545.0,
+          573.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T19:45:19.479949+00:00"
+    },
+    "TTWIdZPD1Rk": {
+      "title": "Grand Theft Auto VI | GTA-6 LIVE STREAM | Hindi Gameplay 4K - 15",
+      "channel_name": "BattleKing",
+      "duration": 18389.0,
+      "checked_ranges": [
+        [
+          9188.0,
+          9216.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T19:45:41.571452+00:00"
+    },
+    "9UIQS0Cimdg": {
+      "title": "The New 6-Star Police in GTA 6 Are Actually Terrifying..",
+      "channel_name": "Phunix",
+      "duration": 1741.0,
+      "checked_ranges": [
+        [
+          23.0,
+          51.0
+        ]
+      ]
     }
   },
   "exhausted_ids": [],
@@ -2296,6 +2331,266 @@
         }
       ],
       "harvested_at": "2026-12-05T05:54:42.278783+00:00"
+    },
+    {
+      "vault_path": "clip_vault/9UIQS0Cimdg_10s.mp4",
+      "video_id": "9UIQS0Cimdg",
+      "channel_name": "Phunix",
+      "source_title": "The New 6-Star Police in GTA 6 Are Actually Terrifying..",
+      "source_total_dur": 1741.0,
+      "source_start_sec": 23.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.16,
+      "transcript_en": "He's armed as well. He's there. What is that sound? There's a cat in the car with me. I thought so. I'm trying to break it into the army base. Get off of me. You're a rabbit animal. Oh That's ridiculous. That's glass. Oh, it's scratched me up. Yeah.",
+      "word_events": [
+        {
+          "word": "He's",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "word": "armed",
+          "start": 0.4,
+          "end": 0.54
+        },
+        {
+          "word": "as",
+          "start": 0.54,
+          "end": 0.74
+        },
+        {
+          "word": "well.",
+          "start": 0.74,
+          "end": 1.36
+        },
+        {
+          "word": "He's",
+          "start": 4.38,
+          "end": 4.74
+        },
+        {
+          "word": "there.",
+          "start": 4.74,
+          "end": 4.88
+        },
+        {
+          "word": "What",
+          "start": 5.52,
+          "end": 5.64
+        },
+        {
+          "word": "is",
+          "start": 5.64,
+          "end": 5.82
+        },
+        {
+          "word": "that",
+          "start": 5.82,
+          "end": 5.88
+        },
+        {
+          "word": "sound?",
+          "start": 5.88,
+          "end": 6.2
+        },
+        {
+          "word": "There's",
+          "start": 7.02,
+          "end": 7.26
+        },
+        {
+          "word": "a",
+          "start": 7.26,
+          "end": 7.46
+        },
+        {
+          "word": "cat",
+          "start": 7.46,
+          "end": 7.6
+        },
+        {
+          "word": "in",
+          "start": 7.6,
+          "end": 7.76
+        },
+        {
+          "word": "the",
+          "start": 7.76,
+          "end": 7.86
+        },
+        {
+          "word": "car",
+          "start": 7.86,
+          "end": 8.0
+        },
+        {
+          "word": "with",
+          "start": 8.0,
+          "end": 8.18
+        },
+        {
+          "word": "me.",
+          "start": 8.18,
+          "end": 8.38
+        },
+        {
+          "word": "I",
+          "start": 8.46,
+          "end": 8.46
+        },
+        {
+          "word": "thought",
+          "start": 8.46,
+          "end": 8.68
+        },
+        {
+          "word": "so.",
+          "start": 8.68,
+          "end": 8.86
+        },
+        {
+          "word": "I'm",
+          "start": 9.9,
+          "end": 10.22
+        },
+        {
+          "word": "trying",
+          "start": 10.22,
+          "end": 10.38
+        },
+        {
+          "word": "to",
+          "start": 10.38,
+          "end": 10.48
+        },
+        {
+          "word": "break",
+          "start": 10.48,
+          "end": 10.66
+        },
+        {
+          "word": "it",
+          "start": 10.66,
+          "end": 10.82
+        },
+        {
+          "word": "into",
+          "start": 10.82,
+          "end": 10.96
+        },
+        {
+          "word": "the",
+          "start": 10.96,
+          "end": 11.12
+        },
+        {
+          "word": "army",
+          "start": 11.12,
+          "end": 11.28
+        },
+        {
+          "word": "base.",
+          "start": 11.28,
+          "end": 11.68
+        },
+        {
+          "word": "Get",
+          "start": 11.88,
+          "end": 12.02
+        },
+        {
+          "word": "off",
+          "start": 12.02,
+          "end": 12.16
+        },
+        {
+          "word": "of",
+          "start": 12.16,
+          "end": 12.26
+        },
+        {
+          "word": "me.",
+          "start": 12.26,
+          "end": 12.76
+        },
+        {
+          "word": "You're",
+          "start": 13.52,
+          "end": 13.88
+        },
+        {
+          "word": "a",
+          "start": 13.88,
+          "end": 14.0
+        },
+        {
+          "word": "rabbit",
+          "start": 14.0,
+          "end": 14.12
+        },
+        {
+          "word": "animal.",
+          "start": 14.12,
+          "end": 14.5
+        },
+        {
+          "word": "Oh",
+          "start": 15.62,
+          "end": 15.62
+        },
+        {
+          "word": "That's",
+          "start": 16.84,
+          "end": 17.2
+        },
+        {
+          "word": "ridiculous.",
+          "start": 17.2,
+          "end": 17.56
+        },
+        {
+          "word": "That's",
+          "start": 17.92,
+          "end": 18.04
+        },
+        {
+          "word": "glass.",
+          "start": 18.04,
+          "end": 18.6
+        },
+        {
+          "word": "Oh,",
+          "start": 19.1,
+          "end": 19.44
+        },
+        {
+          "word": "it's",
+          "start": 19.46,
+          "end": 19.56
+        },
+        {
+          "word": "scratched",
+          "start": 19.56,
+          "end": 19.76
+        },
+        {
+          "word": "me",
+          "start": 19.76,
+          "end": 19.98
+        },
+        {
+          "word": "up.",
+          "start": 19.98,
+          "end": 20.12
+        },
+        {
+          "word": "Yeah.",
+          "start": 20.28,
+          "end": 20.42
+        }
+      ],
+      "harvested_at": "2026-12-05T19:46:08.866331+00:00"
     }
   ],
   "scheduled_slots": [],
