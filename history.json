@@ -57,6 +57,276 @@
       "harvested_at": "2026-12-04T23:53:48.004183+00:00"
     },
     {
+      "vault_path": "clip_vault/2AifkPOJoV4_12s.mp4",
+      "video_id": "2AifkPOJoV4",
+      "channel_name": "ProScrood",
+      "source_title": "Can You SINK The Cruise Ship In GTA 6?",
+      "source_total_dur": 1047.0,
+      "source_start_sec": 415.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.26,
+      "transcript_en": "The side of the cruise ship right jump out. Come on. No. Oh fuck. Oh Wow, okay. It takes a lot longer than the jump out Why is this thing drifting like crazy right the fuck now? Get in get in Come on take off take off take off take off",
+      "word_events": [
+        {
+          "word": "The",
+          "start": 6.77,
+          "end": 7.37
+        },
+        {
+          "word": "side",
+          "start": 7.37,
+          "end": 7.49
+        },
+        {
+          "word": "of",
+          "start": 7.49,
+          "end": 7.61
+        },
+        {
+          "word": "the",
+          "start": 7.61,
+          "end": 7.61
+        },
+        {
+          "word": "cruise",
+          "start": 7.61,
+          "end": 7.75
+        },
+        {
+          "word": "ship",
+          "start": 7.75,
+          "end": 7.95
+        },
+        {
+          "word": "right",
+          "start": 7.95,
+          "end": 8.15
+        },
+        {
+          "word": "jump",
+          "start": 8.15,
+          "end": 8.35
+        },
+        {
+          "word": "out.",
+          "start": 8.35,
+          "end": 9.35
+        },
+        {
+          "word": "Come",
+          "start": 9.35,
+          "end": 9.53
+        },
+        {
+          "word": "on.",
+          "start": 9.53,
+          "end": 9.99
+        },
+        {
+          "word": "No.",
+          "start": 10.53,
+          "end": 10.55
+        },
+        {
+          "word": "Oh",
+          "start": 12.83,
+          "end": 13.23
+        },
+        {
+          "word": "fuck.",
+          "start": 13.23,
+          "end": 14.07
+        },
+        {
+          "word": "Oh",
+          "start": 15.09,
+          "end": 15.45
+        },
+        {
+          "word": "Wow,",
+          "start": 15.45,
+          "end": 15.65
+        },
+        {
+          "word": "okay.",
+          "start": 15.75,
+          "end": 15.89
+        },
+        {
+          "word": "It",
+          "start": 15.93,
+          "end": 15.93
+        },
+        {
+          "word": "takes",
+          "start": 15.93,
+          "end": 16.09
+        },
+        {
+          "word": "a",
+          "start": 16.09,
+          "end": 16.31
+        },
+        {
+          "word": "lot",
+          "start": 16.31,
+          "end": 16.41
+        },
+        {
+          "word": "longer",
+          "start": 16.41,
+          "end": 16.59
+        },
+        {
+          "word": "than",
+          "start": 16.59,
+          "end": 16.77
+        },
+        {
+          "word": "the",
+          "start": 16.77,
+          "end": 16.83
+        },
+        {
+          "word": "jump",
+          "start": 16.83,
+          "end": 16.97
+        },
+        {
+          "word": "out",
+          "start": 16.97,
+          "end": 17.49
+        },
+        {
+          "word": "Why",
+          "start": 19.03,
+          "end": 19.43
+        },
+        {
+          "word": "is",
+          "start": 19.43,
+          "end": 19.65
+        },
+        {
+          "word": "this",
+          "start": 19.65,
+          "end": 19.77
+        },
+        {
+          "word": "thing",
+          "start": 19.77,
+          "end": 19.93
+        },
+        {
+          "word": "drifting",
+          "start": 19.93,
+          "end": 20.19
+        },
+        {
+          "word": "like",
+          "start": 20.19,
+          "end": 20.53
+        },
+        {
+          "word": "crazy",
+          "start": 20.53,
+          "end": 20.83
+        },
+        {
+          "word": "right",
+          "start": 20.83,
+          "end": 21.09
+        },
+        {
+          "word": "the",
+          "start": 21.09,
+          "end": 21.25
+        },
+        {
+          "word": "fuck",
+          "start": 21.25,
+          "end": 21.43
+        },
+        {
+          "word": "now?",
+          "start": 21.43,
+          "end": 21.63
+        },
+        {
+          "word": "Get",
+          "start": 23.27,
+          "end": 23.67
+        },
+        {
+          "word": "in",
+          "start": 23.67,
+          "end": 24.05
+        },
+        {
+          "word": "get",
+          "start": 24.05,
+          "end": 24.19
+        },
+        {
+          "word": "in",
+          "start": 24.19,
+          "end": 24.93
+        },
+        {
+          "word": "Come",
+          "start": 25.77,
+          "end": 26.17
+        },
+        {
+          "word": "on",
+          "start": 26.17,
+          "end": 26.39
+        },
+        {
+          "word": "take",
+          "start": 26.39,
+          "end": 26.51
+        },
+        {
+          "word": "off",
+          "start": 26.51,
+          "end": 26.73
+        },
+        {
+          "word": "take",
+          "start": 26.73,
+          "end": 26.89
+        },
+        {
+          "word": "off",
+          "start": 26.89,
+          "end": 27.11
+        },
+        {
+          "word": "take",
+          "start": 27.11,
+          "end": 27.25
+        },
+        {
+          "word": "off",
+          "start": 27.25,
+          "end": 27.27
+        },
+        {
+          "word": "take",
+          "start": 27.27,
+          "end": 27.27
+        },
+        {
+          "word": "off",
+          "start": 27.27,
+          "end": 27.57
+        }
+      ],
+      "harvested_at": "2026-12-05T00:53:31.510667+00:00"
+    },
+    {
       "vault_path": "clip_vault/m3-BjVDaTq4_14s.mp4",
       "video_id": "m3-BjVDaTq4",
       "channel_name": "Kai Cenat Gaming",
@@ -1421,9 +1691,13 @@
         [
           1315.0,
           1343.0
+        ],
+        [
+          2812.0,
+          2840.0
         ]
       ],
-      "last_deleted_at": "2026-12-04T00:45:17.466256+00:00"
+      "last_deleted_at": "2026-12-05T00:58:12.824933+00:00"
     },
     "Zh6VrJuW_i8": {
       "title": "GTA 6 - Prologue [Full Walkthrough - PS5 4K]",
@@ -1885,9 +2159,13 @@
         [
           1252.0,
           1280.0
+        ],
+        [
+          4835.0,
+          4863.1
         ]
       ],
-      "last_deleted_at": "2026-12-04T00:47:26.400320+00:00"
+      "last_deleted_at": "2026-12-05T01:02:18.158391+00:00"
     },
     "HGTNP_tOfIQ": {
       "title": "Grand Theft Auto 6 (GTA 6) Full Gameplay Walkthrough Part 1 | FULL GAME 4K No Commentary",
@@ -2841,9 +3119,13 @@
         [
           8081.0,
           8109.0
+        ],
+        [
+          9710.0,
+          9738.0
         ]
       ],
-      "last_deleted_at": "2026-12-04T00:41:47.588734+00:00"
+      "last_deleted_at": "2026-12-05T00:57:21.216250+00:00"
     },
     "45FqURpMNCs": {
       "title": "GTA 6 - CHAPTER 2! Playing GTA 6 for the First Time",
@@ -3133,9 +3415,13 @@
         [
           1581.0,
           1609.0
+        ],
+        [
+          5875.0,
+          5903.0
         ]
       ],
-      "last_deleted_at": "2026-12-04T00:43:38.858195+00:00"
+      "last_deleted_at": "2026-12-05T00:52:10.140566+00:00"
     },
     "P1JHukLmHFQ": {
       "title": "GTA 6 with Licensed Music | 100% Platinum Walkthrough Part 1 | PS5 Pro 4K HDR | No Commentary",
@@ -5590,9 +5876,13 @@
         [
           16403.0,
           16431.0
+        ],
+        [
+          616.0,
+          644.0
         ]
       ],
-      "last_deleted_at": "2026-12-04T00:38:43.013541+00:00"
+      "last_deleted_at": "2026-12-05T00:54:57.559370+00:00"
     },
     "1RHEBdqqzEQ": {
       "title": "1 HOUR of GTA 6 Free Roam CHAOS GAMEPLAY!",
@@ -8290,9 +8580,13 @@
         [
           5213.0,
           5241.0
+        ],
+        [
+          11205.0,
+          11233.0
         ]
       ],
-      "last_deleted_at": "2026-12-04T00:49:19.172219+00:00"
+      "last_deleted_at": "2026-12-05T00:59:32.973571+00:00"
     },
     "dTXD4m4qomY": {
       "title": "GTA 6 Chapter 1 COMPLETE WALKTHROUGH (All Missions & Missables)",
@@ -8846,9 +9140,12 @@
         [
           338.0,
           366.0
+        ],
+        [
+          415.0,
+          443.0
         ]
-      ],
-      "last_deleted_at": "2026-12-04T00:42:24.718796+00:00"
+      ]
     },
     "rMvQ6Qb_FbM": {
       "title": "GRAND THEFT AUTO 6 GAMEPLAY – THE WAIT IS FINALLY OVER! – FIRST TIME PLAYING GTA VI",
@@ -9090,9 +9387,13 @@
         [
           285.0,
           313.0
+        ],
+        [
+          480.0,
+          508.0
         ]
       ],
-      "last_deleted_at": "2026-12-04T00:40:39.043753+00:00"
+      "last_deleted_at": "2026-12-05T00:51:44.673400+00:00"
     },
     "IsTqCZQIyGQ": {
       "title": "GTA 6 - Mission #16 - Day Release [Nightclub]",
@@ -9201,9 +9502,13 @@
         [
           220.0,
           248.0
+        ],
+        [
+          480.0,
+          508.0
         ]
       ],
-      "last_deleted_at": "2026-12-03T22:33:43.129651+00:00"
+      "last_deleted_at": "2026-12-05T00:59:10.151018+00:00"
     },
     "Jq7cdhOOO0E": {
       "title": "THE WAIT IS FINALLY OVER... | GTA 6 #1",
@@ -9756,9 +10061,13 @@
         [
           279.0,
           307.0
+        ],
+        [
+          214.0,
+          242.0
         ]
       ],
-      "last_deleted_at": "2026-12-04T00:39:12.154465+00:00"
+      "last_deleted_at": "2026-12-05T00:59:57.869072+00:00"
     },
     "47chgam7F7A": {
       "title": "Stealing RARE CARS in GTA 6! (Free Roam)",
@@ -9864,9 +10173,13 @@
         [
           2491.0,
           2519.0
+        ],
+        [
+          2166.0,
+          2194.0
         ]
       ],
-      "last_deleted_at": "2026-12-04T00:44:15.257219+00:00"
+      "last_deleted_at": "2026-12-05T01:01:51.682486+00:00"
     },
     "OkbcDIqppKE": {
       "title": "GTA 6: What Actually Happens At IRREDEEMABLE? Permanent Criminal Profile Explained",
@@ -11035,9 +11348,13 @@
         [
           805.0,
           833.1
+        ],
+        [
+          415.0,
+          443.0
         ]
       ],
-      "last_deleted_at": "2026-12-04T00:48:17.300647+00:00"
+      "last_deleted_at": "2026-12-05T01:00:23.640255+00:00"
     },
     "DrnO2AHik1E": {
       "title": "GTA 6 - All 16 Endings Explained (FINAL AND LAST) Jason & Lucia Cutscenes",
@@ -11977,6 +12294,18 @@
           510.0
         ]
       ]
+    },
+    "scdScbXPJrI": {
+      "title": "GTA 6 - Time To Rob A Cartel | Immersive Playthrough Part 17",
+      "channel_name": "Brian Menard",
+      "duration": 18459.0,
+      "checked_ranges": [
+        [
+          421.0,
+          449.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-05T00:55:23.196994+00:00"
     }
   },
   "exhausted_ids": [
