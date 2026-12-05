@@ -502,12 +502,8 @@ def get_or_plan_next_ist_slot(history_data):
             pass
 
     target_day = now_ist if today_uploaded < shorts_per_day else (now_ist + timedelta(days=1))
-    explore_pool = list(range(9, 23))
-
-    if top_hours and random.random() < 0.80:
-        chosen_hr = random.choice(top_hours)
-    else:
-        chosen_hr = random.choice(explore_pool)
+    explore_pool = [13, 19]
+    chosen_hr = random.choice(explore_pool)
 
     chosen_min = random.choice([5, 15, 25, 35, 45, 55])
     slot_dt = target_day.replace(hour=chosen_hr, minute=chosen_min, second=0, microsecond=0)
@@ -600,8 +596,8 @@ BLOCKED_CLIPPER_TERMS = (
     "funny moments", "top 10", "top 5", "highlights", "clip", "clips", "clipper",
     "vault", "montage", "fails", "twitch moments", "streamers react",
     "gaming central", "gamology", "ign", "gamespot",
+    "cutscene", "ending", "walkthrough", "no commentary", "full game",
 )
-
 
 def is_compilation_or_clipper(channel_name, video_title):
     ch_low = str(channel_name or "").strip().lower()
@@ -1346,6 +1342,12 @@ def transcribe_and_translate_clip(clip_path):
                 txt = str(seg.text or "").strip()
                 if txt:
                     full_words.append(txt)
+
+        joined_tx = " ".join(full_words).strip()
+        if any(bad in joined_tx.lower() for bad in ("fuck", "shit", "bitch", "asshole", "dick")):
+            print(f"[Profanity Filter] Rejected {os.path.basename(clip_path)}", flush=True)
+            return "__PROFANITY_BLOCKED__", []
+
         return " ".join(full_words).strip(), word_events
     except Exception as e:
         print(f"[Whisper Warning] {os.path.basename(clip_path)}: {e}", flush=True)
@@ -1632,7 +1634,7 @@ def build_top5_plan_from_vault(history_data):
         chosen = list(reversed(distinct_best))
 
     count = len(chosen)
-    target_total = 36.0 if count == 1 else 55.5
+    target_total = 22.0 if count == 1 else 26.0
     per_clip_budget = target_total / count
 
     segments = []
@@ -3631,6 +3633,11 @@ def run_hourly_harvest_phase(history_data):
                 continue
 
             tx_en, w_events = transcribe_and_translate_clip(item["vault_path"])
+                if tx_en == "__PROFANITY_BLOCKED__":
+                if os.path.exists(item["vault_path"]):
+                    os.remove(item["vault_path"])
+                continue
+
             w_score = compute_clip_viral_score(item["vault_path"], tx_en, history_data=history_data)
             min_score = float(CHANNEL_CONFIG.get("min_human_clip_score", 6.8))
             if w_score < min_score:
