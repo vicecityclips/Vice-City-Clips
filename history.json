@@ -2075,9 +2075,13 @@
         [
           805.0,
           833.0
+        ],
+        [
+          90.0,
+          118.0
         ]
       ],
-      "last_deleted_at": "2026-12-05T12:51:19.237432+00:00"
+      "last_deleted_at": "2026-12-06T16:35:18.452391+00:00"
     },
     "-D_wt4GXmNw": {
       "title": "GTA 6 Gameplay Walkthrough Part 3 FULL GAME [4K PS5 PRO] - No Commentary",
@@ -2143,9 +2147,13 @@
         [
           1130.0,
           1158.0
+        ],
+        [
+          1006.0,
+          1034.0
         ]
       ],
-      "last_deleted_at": "2026-12-05T12:55:13.997651+00:00"
+      "last_deleted_at": "2026-12-06T16:33:24.858825+00:00"
     },
     "eEERhKQZWmY": {
       "title": "The Beginning of GTA 6.. (Ep. 1)",
@@ -2986,6 +2994,30 @@
           183.0
         ]
       ]
+    },
+    "IvABmf-VB_o": {
+      "title": "GTA 6 Walkthrough Gameplay Part 19 - RAUL BAUTISTA (GRAND THEFT AUTO 6)",
+      "channel_name": "theRadBrad",
+      "duration": 4134.0,
+      "checked_ranges": [
+        [
+          616.0,
+          644.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-06T16:35:54.268113+00:00"
+    },
+    "9gAhxSCAbOE": {
+      "title": "I Stole a HYDRA in GTA 6… Then the ENTIRE ARMY Came After Me! | GTA 6 PS5 Pro Gameplay",
+      "channel_name": "GameV",
+      "duration": 512.0,
+      "checked_ranges": [
+        [
+          285.0,
+          313.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-06T16:37:08.988131+00:00"
     }
   },
   "exhausted_ids": [],
