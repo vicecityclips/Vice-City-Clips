@@ -2684,9 +2684,13 @@
         [
           1000.0,
           1028.1
+        ],
+        [
+          1055.0,
+          1083.0
         ]
       ],
-      "last_deleted_at": "2026-12-05T22:33:40.070587+00:00"
+      "last_deleted_at": "2026-12-06T23:32:26.227030+00:00"
     },
     "KUDVhy5KFIQ": {
       "title": "I Stole a JUMBO JET in GTA 6… Then Fighter Jets Came After Me! | GTA 6 PS5 Pro Gameplay",
@@ -3284,6 +3288,29 @@
         [
           1390.0,
           1418.0
+        ]
+      ]
+    },
+    "eb-C-LnwccI": {
+      "title": "It's so good! GTA6 LIVESTREAM w/ DansGaming - PS5 Pro Gameplay - Part 18",
+      "channel_name": "DansGaming",
+      "duration": 20204.0,
+      "checked_ranges": [
+        [
+          6322.0,
+          6350.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-06T23:31:00.920955+00:00"
+    },
+    "-0S8VyN0ZI8": {
+      "title": "1 Hour Of GTA 6 Free Roam CHAOS (No Spoilers)",
+      "channel_name": "Jay Talbot",
+      "duration": 3432.0,
+      "checked_ranges": [
+        [
+          149.0,
+          177.0
         ]
       ]
     }
