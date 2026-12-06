@@ -2533,9 +2533,13 @@
         [
           5030.0,
           5058.0
+        ],
+        [
+          2105.0,
+          2133.0
         ]
       ],
-      "last_deleted_at": "2026-12-05T18:38:10.169384+00:00"
+      "last_deleted_at": "2026-12-06T20:40:08.829679+00:00"
     },
     "ymCHX_Dcc-U": {
       "title": "I Survived 100 Hours In GTA 6",
@@ -2561,9 +2565,13 @@
         [
           545.0,
           573.0
+        ],
+        [
+          220.0,
+          248.0
         ]
       ],
-      "last_deleted_at": "2026-12-05T19:45:19.479949+00:00"
+      "last_deleted_at": "2026-12-06T20:42:11.314792+00:00"
     },
     "TTWIdZPD1Rk": {
       "title": "Grand Theft Auto VI | GTA-6 LIVE STREAM | Hindi Gameplay 4K - 15",
@@ -2573,9 +2581,13 @@
         [
           9188.0,
           9216.0
+        ],
+        [
+          811.0,
+          839.0
         ]
       ],
-      "last_deleted_at": "2026-12-05T19:45:41.571452+00:00"
+      "last_deleted_at": "2026-12-06T20:41:36.410439+00:00"
     },
     "9UIQS0Cimdg": {
       "title": "The New 6-Star Police in GTA 6 Are Actually Terrifying..",
@@ -3188,6 +3200,41 @@
         ]
       ],
       "last_deleted_at": "2026-12-06T18:37:21.439046+00:00"
+    },
+    "O5Gc6z5F9KY": {
+      "title": "GTA 6 - 1 Hour Of Free Roam Gameplay | PS5 Pro (No Story Spoilers)",
+      "channel_name": "TGM",
+      "duration": 3812.0,
+      "checked_ranges": [
+        [
+          2371.0,
+          2399.0
+        ]
+      ]
+    },
+    "tCXOIZUlICE": {
+      "title": "GTA 6 - FREE ROAM EXPLORING POOR & RICH AREAS PS5 PRO 4K GAMEPLAY! (NO COMMENTARY)",
+      "channel_name": "NoAnnoyingCommentary",
+      "duration": 3172.0,
+      "checked_ranges": [
+        [
+          1910.0,
+          1938.1
+        ]
+      ],
+      "last_deleted_at": "2026-12-06T20:39:32.613531+00:00"
+    },
+    "Rz4LBkjlOpo": {
+      "title": "Criminal Sanctuary - GTA VI Episode 5",
+      "channel_name": "ArthurTV Plays",
+      "duration": 9879.0,
+      "checked_ranges": [
+        [
+          7240.0,
+          7268.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-06T20:41:00.668377+00:00"
     }
   },
   "exhausted_ids": [],
