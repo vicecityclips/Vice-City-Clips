@@ -1948,9 +1948,12 @@
         [
           610.0,
           638.0
+        ],
+        [
+          11140.0,
+          11168.0
         ]
-      ],
-      "last_deleted_at": "2026-12-05T12:46:56.418895+00:00"
+      ]
     },
     "IcmQT-rZoIw": {
       "title": "GTA 6 Mission #4 - Lab Fees (Chapter 1) [Full Walkthrough - PS5 4K]",
@@ -2068,6 +2071,10 @@
         [
           285.0,
           313.0
+        ],
+        [
+          805.0,
+          833.0
         ]
       ],
       "last_deleted_at": "2026-12-05T12:51:19.237432+00:00"
@@ -2100,9 +2107,13 @@
         [
           20370.0,
           20398.0
+        ],
+        [
+          8865.0,
+          8893.0
         ]
       ],
-      "last_deleted_at": "2026-12-05T12:53:04.341393+00:00"
+      "last_deleted_at": "2026-12-06T14:38:07.897175+00:00"
     },
     "LIjCBINTZKQ": {
       "title": "GTA 6 - Full Game Walkthrough Part 2 (PS5 Pro) 4K",
@@ -2128,6 +2139,10 @@
         [
           350.0,
           378.0
+        ],
+        [
+          1130.0,
+          1158.0
         ]
       ],
       "last_deleted_at": "2026-12-05T12:55:13.997651+00:00"
@@ -2140,9 +2155,13 @@
         [
           8601.0,
           8629.0
+        ],
+        [
+          3216.0,
+          3244.0
         ]
       ],
-      "last_deleted_at": "2026-12-05T13:59:30.260249+00:00"
+      "last_deleted_at": "2026-12-06T14:36:54.513487+00:00"
     },
     "hbNw_ivA9EE": {
       "title": "GTA 6 - Mission #18 - Tourist Trap (PS5 Pro 4K)",
@@ -2944,10 +2963,47 @@
         ]
       ],
       "last_deleted_at": "2026-12-06T14:06:59.357945+00:00"
+    },
+    "PH6WdBYOzSI": {
+      "title": "🔴 GTA 6 Has Me Hooked! (LIVE Gameplay)",
+      "channel_name": "Hazard",
+      "duration": 19225.0,
+      "checked_ranges": [
+        [
+          5416.0,
+          5444.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-06T14:39:22.201403+00:00"
+    },
+    "lcERVrvA3ro": {
+      "title": "GRAND THEFT AUTO 6 | GTA 6 STORY MODE PLAYTHROUGH GAMEPLAY | PART 6",
+      "channel_name": "BIENATZ",
+      "duration": 530.0,
+      "checked_ranges": [
+        [
+          155.0,
+          183.0
+        ]
+      ]
     }
   },
   "exhausted_ids": [],
   "vault_queue": [
+    {
+      "vault_path": "clip_vault/zK4fxbvMOxI_12s.mp4",
+      "video_id": "zK4fxbvMOxI",
+      "channel_name": "MKIceAndFire",
+      "source_title": "GTA 6 ENDING Gameplay Walkthrough Part 9 FULL GAME [4K PS5 PRO] - No Commentary",
+      "source_total_dur": 12802.0,
+      "source_start_sec": 11140.0,
+      "duration_sec": 28.0,
+      "local_peak_sec": 11.0,
+      "viral_score": 7.5,
+      "transcript_en": "",
+      "word_events": [],
+      "harvested_at": "2026-12-06T14:40:07.498738+00:00"
+    },
     {
       "vault_path": "clip_vault/KUDVhy5KFIQ_12s.mp4",
       "video_id": "KUDVhy5KFIQ",
