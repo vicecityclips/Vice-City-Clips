@@ -925,9 +925,13 @@
         [
           155.0,
           183.0
+        ],
+        [
+          289.0,
+          317.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T06:54:43.430884+00:00"
+      "last_deleted_at": "2026-12-07T16:53:03.484375+00:00"
     },
     "aRAt_o76PH4": {
       "title": "My First Time Playing GTA 6...",
@@ -1341,10 +1345,6 @@
         [
           545.0,
           573.0
-        ],
-        [
-          545.0,
-          573.0
         ]
       ],
       "last_deleted_at": "2026-12-07T16:06:26.122730+00:00"
@@ -1424,9 +1424,13 @@
         [
           285.0,
           313.0
+        ],
+        [
+          15548.0,
+          15576.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T06:49:20.583954+00:00"
+      "last_deleted_at": "2026-12-07T16:55:36.777626+00:00"
     },
     "7LdXoBl6tvk": {
       "title": "I Tried the BEST Cheat Codes in GTA 6",
@@ -2180,6 +2184,10 @@
         [
           16267.0,
           16295.0
+        ],
+        [
+          4703.0,
+          4731.0
         ]
       ],
       "last_deleted_at": "2026-12-06T11:41:49.520542+00:00"
@@ -2352,10 +2360,6 @@
         [
           3787.0,
           3815.0
-        ],
-        [
-          3671.0,
-          3699.0
         ],
         [
           3671.0,
@@ -2597,9 +2601,13 @@
         [
           90.0,
           118.0
+        ],
+        [
+          870.0,
+          898.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T16:35:18.452391+00:00"
+      "last_deleted_at": "2026-12-07T16:51:18.314407+00:00"
     },
     "-D_wt4GXmNw": {
       "title": "GTA 6 Gameplay Walkthrough Part 3 FULL GAME [4K PS5 PRO] - No Commentary",
@@ -2641,6 +2649,10 @@
         [
           15223.0,
           15251.0
+        ],
+        [
+          13157.0,
+          13185.0
         ]
       ],
       "last_deleted_at": "2026-12-06T14:38:07.897175+00:00"
@@ -2681,6 +2693,10 @@
         [
           1006.0,
           1034.0
+        ],
+        [
+          870.0,
+          898.0
         ]
       ],
       "last_deleted_at": "2026-12-06T16:33:24.858825+00:00"
@@ -3782,9 +3798,13 @@
         [
           616.0,
           644.0
+        ],
+        [
+          15.0,
+          43.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T16:35:54.268113+00:00"
+      "last_deleted_at": "2026-12-07T16:56:45.275734+00:00"
     },
     "9gAhxSCAbOE": {
       "title": "I Stole a HYDRA in GTA 6… Then the ENTIRE ARMY Came After Me! | GTA 6 PS5 Pro Gameplay",
@@ -3794,9 +3814,13 @@
         [
           285.0,
           313.0
+        ],
+        [
+          220.0,
+          248.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T16:37:08.988131+00:00"
+      "last_deleted_at": "2026-12-07T16:50:19.077334+00:00"
     },
     "jRCZbxdl0Y8": {
       "title": "GTA 6 Free Roam - Police Chases, Chaos & Hidden Secrets",
@@ -4349,6 +4373,53 @@
         ]
       ],
       "last_deleted_at": "2026-12-07T15:56:16.917183+00:00"
+    },
+    "QQ449R8Dj70": {
+      "title": "Grand Theft Auto VI | GTA-6 LIVE STREAM | Hindi Gameplay 4K - 16",
+      "channel_name": "BattleKing",
+      "duration": 16335.0,
+      "checked_ranges": [
+        [
+          8479.0,
+          8507.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-07T16:48:39.516399+00:00"
+    },
+    "ZUrQWSUM-nU": {
+      "title": "FINALLY $987,000,000 BANK ROBBERY | GTA 6 GAMEPLAY #19",
+      "channel_name": "Dattrax Gaming",
+      "duration": 3874.0,
+      "checked_ranges": [
+        [
+          1656.0,
+          1684.0
+        ]
+      ]
+    },
+    "raWGp2OqayM": {
+      "title": "GTA 6 Lucia - Police Chase, Brutal Robberies, Npc Fights, Free Roam GTA VI Gameplay",
+      "channel_name": "ProGamingStudio ツ",
+      "duration": 1030.0,
+      "checked_ranges": [
+        [
+          935.0,
+          963.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-07T16:52:27.724239+00:00"
+    },
+    "n_NsU0yRSzQ": {
+      "title": "GTA 6 LIVE - FINDING EASTER EGGS + NEW CAR COLLECTION",
+      "channel_name": "Snax Gaming",
+      "duration": 19835.0,
+      "checked_ranges": [
+        [
+          15495.0,
+          15523.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-07T16:54:54.180084+00:00"
     }
   },
   "exhausted_ids": [],
@@ -4454,7 +4525,7 @@
       "creative_directive": "Start immediately mid-action in the first 1.5 seconds. Keep commentary razor-sharp, natural, and focused on the absurd payoff."
     },
     "previous_style_dna": null,
-    "pending_target_slot": "",
+    "pending_target_slot": "2026-12-08T13:55:00Z",
     "last_hook_scout_date": "2026-12-07",
     "last_style_evolved_at": "2026-12-05T01:44:14.549076+00:00",
     "last_tuned_week": "2026-W49",
