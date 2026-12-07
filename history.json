@@ -2188,9 +2188,13 @@
         [
           4703.0,
           4731.0
+        ],
+        [
+          12381.0,
+          12409.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T11:41:49.520542+00:00"
+      "last_deleted_at": "2026-12-07T17:58:53.550321+00:00"
     },
     "iPPPIkvP2sA": {
       "title": "The First 1 Hour of GTA 6 Gameplay",
@@ -2653,9 +2657,13 @@
         [
           13157.0,
           13185.0
+        ],
+        [
+          9521.0,
+          9549.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T14:38:07.897175+00:00"
+      "last_deleted_at": "2026-12-07T17:59:23.475131+00:00"
     },
     "LIjCBINTZKQ": {
       "title": "GTA 6 - Full Game Walkthrough Part 2 (PS5 Pro) 4K",
@@ -2697,6 +2705,10 @@
         [
           870.0,
           898.0
+        ],
+        [
+          291.0,
+          319.0
         ]
       ],
       "last_deleted_at": "2026-12-06T16:33:24.858825+00:00"
@@ -2766,9 +2778,13 @@
         [
           480.0,
           508.0
+        ],
+        [
+          799.0,
+          827.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T17:36:43.962969+00:00"
+      "last_deleted_at": "2026-12-07T17:57:47.147292+00:00"
     },
     "EZG7UezyJms": {
       "title": "GTA 6 Story mode  gameplay Walk through Part 23... MPRGameplay",
@@ -3830,9 +3846,13 @@
         [
           870.0,
           898.0
+        ],
+        [
+          805.0,
+          833.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T17:34:34.599272+00:00"
+      "last_deleted_at": "2026-12-07T17:55:24.576417+00:00"
     },
     "RPLcQi0-rJc": {
       "title": "GTA 6 - 6-Star Police Chases For 30 Minutes Straight",
@@ -3842,9 +3862,13 @@
         [
           155.0,
           183.0
+        ],
+        [
+          805.0,
+          833.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T17:35:44.172721+00:00"
+      "last_deleted_at": "2026-12-07T17:56:46.838438+00:00"
     },
     "Eb9oZKTnMyU": {
       "title": "It's Finally Here - GTA VI Walkthrough #1",
@@ -3854,9 +3878,13 @@
         [
           537.0,
           565.0
+        ],
+        [
+          1455.0,
+          1483.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T17:36:16.465968+00:00"
+      "last_deleted_at": "2026-12-07T18:00:11.773736+00:00"
     },
     "eAvBNERCIXw": {
       "title": "Yeah… We Definitely Do NOT Agree On How To Play GTA 6  - GRAND THEFT AUTO VI GAMEPLAY",
@@ -4420,6 +4448,17 @@
         ]
       ],
       "last_deleted_at": "2026-12-07T16:54:54.180084+00:00"
+    },
+    "tPkZBZ8yKb0": {
+      "title": "Robbing DANGEROUS GANGS in GTA 6...",
+      "channel_name": "Loochy",
+      "duration": 16458.0,
+      "checked_ranges": [
+        [
+          1132.0,
+          1160.0
+        ]
+      ]
     }
   },
   "exhausted_ids": [],
