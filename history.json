@@ -3167,9 +3167,13 @@
         [
           2105.0,
           2133.0
+        ],
+        [
+          6714.0,
+          6742.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T20:40:08.829679+00:00"
+      "last_deleted_at": "2026-12-07T21:52:14.489926+00:00"
     },
     "ymCHX_Dcc-U": {
       "title": "I Survived 100 Hours In GTA 6",
@@ -3203,9 +3207,13 @@
         [
           220.0,
           248.0
+        ],
+        [
+          480.0,
+          508.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T20:42:11.314792+00:00"
+      "last_deleted_at": "2026-12-07T21:50:52.024871+00:00"
     },
     "TTWIdZPD1Rk": {
       "title": "Grand Theft Auto VI | GTA-6 LIVE STREAM | Hindi Gameplay 4K - 15",
@@ -3219,9 +3227,13 @@
         [
           811.0,
           839.0
+        ],
+        [
+          17965.0,
+          17993.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T20:41:36.410439+00:00"
+      "last_deleted_at": "2026-12-07T21:50:12.623840+00:00"
     },
     "9UIQS0Cimdg": {
       "title": "The New 6-Star Police in GTA 6 Are Actually Terrifying..",
@@ -3251,6 +3263,10 @@
         [
           1839.0,
           1867.0
+        ],
+        [
+          7437.0,
+          7465.0
         ]
       ],
       "last_deleted_at": "2026-12-06T21:35:37.758332+00:00"
@@ -3267,9 +3283,13 @@
         [
           5030.0,
           5058.0
+        ],
+        [
+          2627.0,
+          2655.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T21:36:42.979343+00:00"
+      "last_deleted_at": "2026-12-07T21:54:53.406658+00:00"
     },
     "7fwUVX9qWv4": {
       "title": "WELCOME TO VICE CITY!! | GTA 6 | Part 1",
@@ -3283,9 +3303,13 @@
         [
           5491.0,
           5519.0
+        ],
+        [
+          5928.0,
+          5956.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T21:37:39.637021+00:00"
+      "last_deleted_at": "2026-12-07T21:54:21.528499+00:00"
     },
     "LNuVDM-bApA": {
       "title": "Meet GTA 6’s BEST Player! (6 STAR ESCAPE)",
@@ -4027,9 +4051,13 @@
         [
           1910.0,
           1938.1
+        ],
+        [
+          1331.0,
+          1359.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T20:39:32.613531+00:00"
+      "last_deleted_at": "2026-12-07T21:53:46.196343+00:00"
     },
     "Rz4LBkjlOpo": {
       "title": "Criminal Sanctuary - GTA VI Episode 5",
@@ -4039,9 +4067,13 @@
         [
           7240.0,
           7268.0
+        ],
+        [
+          5148.0,
+          5176.0
         ]
       ],
-      "last_deleted_at": "2026-12-06T20:41:00.668377+00:00"
+      "last_deleted_at": "2026-12-07T21:47:41.270351+00:00"
     },
     "EGsslxPVToA": {
       "title": "GTA 6 - CRAZY POLICE CHASES & FREE ROAM PS5 PRO 4K GAMEPLAY! (NO COMMENTARY)",
@@ -4570,6 +4602,41 @@
         ]
       ],
       "last_deleted_at": "2026-12-07T20:23:45.590928+00:00"
+    },
+    "9gy8SNPfJg0": {
+      "title": "CHAPTER 1 FINALE! | First Playthrough of Grand Theft Auto VI (Part 7)",
+      "channel_name": "StaceyRPG Gaming",
+      "duration": 6131.0,
+      "checked_ranges": [
+        [
+          5865.0,
+          5893.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-07T21:49:05.403965+00:00"
+    },
+    "19VVkl5t1U8": {
+      "title": "Grand Theft Auto VI - Playthrough Part 27 - No Were to Hide Now",
+      "channel_name": "PaulsGamingArea",
+      "duration": 8801.0,
+      "checked_ranges": [
+        [
+          7242.0,
+          7270.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-07T21:52:39.261490+00:00"
+    },
+    "J2s00SFCINo": {
+      "title": "GRAND THEFT AUTO 6 GAMEPLAY – LUCIA JUST DEMOLISHED A HOUSE?! – FIRST TIME PLAYING GTA VI – PART 10",
+      "channel_name": "The Media Knights 2.0 and The Media Knights",
+      "duration": 8238.0,
+      "checked_ranges": [
+        [
+          5213.0,
+          5241.0
+        ]
+      ]
     }
   },
   "exhausted_ids": [],
