@@ -16,9 +16,13 @@
         [
           3198.0,
           3226.0
+        ],
+        [
+          1516.0,
+          1544.0
         ]
       ],
-      "last_deleted_at": "2026-12-07T02:13:23.284044+00:00"
+      "last_deleted_at": "2026-12-08T03:53:52.942680+00:00"
     },
     "uV0NuIjvbVE": {
       "title": "GTA 6 - PURE OPEN WORLD EXPLORATION & ROBBERIES PS5 PRO 4K GAMEPLAY! (NO COMMENTARY)",
@@ -342,9 +346,13 @@
         [
           415.0,
           443.0
+        ],
+        [
+          545.0,
+          573.1
         ]
       ],
-      "last_deleted_at": "2026-12-07T02:08:09.365373+00:00"
+      "last_deleted_at": "2026-12-08T03:52:01.707828+00:00"
     },
     "2g8ztydgSAg": {
       "title": "GTA 6 Walkthrough Gameplay Part 17 - BROTHER TO BROTHER (GRAND THEFT AUTO 6)",
@@ -4802,6 +4810,30 @@
         ]
       ],
       "last_deleted_at": "2026-12-08T02:17:02.709108+00:00"
+    },
+    "EQnY7RSR0gE": {
+      "title": "All According To Plan (not) - GTA 6 Playthrough - Part 4",
+      "channel_name": "Prymbra",
+      "duration": 8525.0,
+      "checked_ranges": [
+        [
+          6206.0,
+          6234.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-08T03:50:32.765428+00:00"
+    },
+    "DWoCjHn2kgk": {
+      "title": "GTA 6 Gameplay Walkthrough Part 3 - GO SEE CAL & HEY ARNOLD (PS5 PRO 4K)",
+      "channel_name": "GameRiot",
+      "duration": 2306.0,
+      "checked_ranges": [
+        [
+          994.0,
+          1022.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-08T03:52:30.122956+00:00"
     }
   },
   "exhausted_ids": [],
