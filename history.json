@@ -3273,9 +3273,13 @@
         [
           350.0,
           378.0
+        ],
+        [
+          2625.0,
+          2653.0
         ]
       ],
-      "last_deleted_at": "2026-12-07T18:52:59.689752+00:00"
+      "last_deleted_at": "2026-12-08T21:46:38.412424+00:00"
     },
     "L7YvdufQg2w": {
       "title": "GTA 6 Story mode  gameplay Walk through Part 20... MPRGameplay",
@@ -3548,9 +3552,13 @@
         [
           688.6,
           716.6
+        ],
+        [
+          533.0,
+          561.0
         ]
       ],
-      "last_deleted_at": "2026-12-07T18:54:38.224536+00:00"
+      "last_deleted_at": "2026-12-08T21:45:08.152009+00:00"
     },
     "HGTNP_tOfIQ": {
       "title": "Grand Theft Auto 6 (GTA 6) Full Gameplay Walkthrough Part 1 | FULL GAME 4K No Commentary",
@@ -4739,9 +4747,13 @@
         [
           614.0,
           642.0
+        ],
+        [
+          1331.0,
+          1359.0
         ]
       ],
-      "last_deleted_at": "2026-12-07T19:00:23.143689+00:00"
+      "last_deleted_at": "2026-12-08T21:42:39.891711+00:00"
     },
     "47chgam7F7A": {
       "title": "Stealing RARE CARS in GTA 6! (Free Roam)",
@@ -5428,6 +5440,10 @@
         [
           876.0,
           904.0
+        ],
+        [
+          275.0,
+          303.0
         ]
       ],
       "last_deleted_at": "2026-12-07T16:52:27.724239+00:00"
@@ -6088,6 +6104,53 @@
         ]
       ],
       "last_deleted_at": "2026-12-08T20:53:32.675408+00:00"
+    },
+    "xl1lDZLenDc": {
+      "title": "Meet the GTA 6 Player with PERFECT Stealth!",
+      "channel_name": "Swagg",
+      "duration": 1801.0,
+      "checked_ranges": [
+        [
+          155.0,
+          183.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-08T21:43:58.263641+00:00"
+    },
+    "wj4TlNUklEM": {
+      "title": "VOD 🔴 Grand Theft Auto VI (Part 10)",
+      "channel_name": "Catsen",
+      "duration": 17177.0,
+      "checked_ranges": [
+        [
+          6137.0,
+          6165.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-08T21:44:32.993854+00:00"
+    },
+    "pIr4VsLmqkc": {
+      "title": "GTA VI is Finally Here and it's Beautiful... | Episode #1",
+      "channel_name": "HasanAbi Gaming",
+      "duration": 10741.0,
+      "checked_ranges": [
+        [
+          9775.0,
+          9803.0
+        ]
+      ]
+    },
+    "hI4k9ewBEFA": {
+      "title": "ABSOLUTE CINEMA | Grand Theft Auto 6 - Part 3",
+      "channel_name": "jacksepticeye",
+      "duration": 11979.0,
+      "checked_ranges": [
+        [
+          10886.0,
+          10914.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-08T21:47:11.889788+00:00"
     }
   },
   "exhausted_ids": [
