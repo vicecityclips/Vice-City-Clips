@@ -1297,9 +1297,13 @@
         [
           12755.0,
           12783.0
+        ],
+        [
+          8280.0,
+          8308.0
         ]
       ],
-      "last_deleted_at": "2026-12-07T06:10:02.777421+00:00"
+      "last_deleted_at": "2026-12-08T08:19:59.433841+00:00"
     },
     "m2APlrqUlqY": {
       "title": "GTA 6 Mission #6 - Unwanted Attention (Chapter 1) [Full Walkthrough - PS5 4K]",
@@ -3719,9 +3723,13 @@
         [
           31.0,
           59.0
+        ],
+        [
+          291.0,
+          319.0
         ]
       ],
-      "last_deleted_at": "2026-12-07T06:06:24.040683+00:00"
+      "last_deleted_at": "2026-12-08T08:21:09.164347+00:00"
     },
     "7gj0iW1ujwE": {
       "title": "Grand Theft Auto 6 (GTA 6) Full Gameplay Walkthrough Part 5 | FULL GAME 4K No Commentary",
@@ -4434,6 +4442,10 @@
         [
           8528.0,
           8556.0
+        ],
+        [
+          2371.0,
+          2399.0
         ]
       ],
       "last_deleted_at": "2026-12-07T03:57:55.938416+00:00"
@@ -4466,9 +4478,13 @@
         [
           7100.0,
           7128.0
+        ],
+        [
+          1520.0,
+          1548.0
         ]
       ],
-      "last_deleted_at": "2026-12-07T05:01:00.125296+00:00"
+      "last_deleted_at": "2026-12-08T08:23:00.504929+00:00"
     },
     "Rkt_rTYPGz4": {
       "title": "Robbing MANSIONS in GTA 6",
@@ -5131,6 +5147,42 @@
         ]
       ],
       "last_deleted_at": "2026-12-08T05:51:30.480081+00:00"
+    },
+    "pzG5cQqlxPM": {
+      "title": "GTA 6 FULL STORY MODE ! 🔥 DAY 6 – Tamil Gameplay (2K 60FPS)",
+      "channel_name": "AJGamestation",
+      "duration": 4052.0,
+      "checked_ranges": [
+        [
+          356.0,
+          384.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-08T08:19:05.421524+00:00"
+    },
+    "2JcwrvEAxJA": {
+      "title": "“Suspect Has Committed Grand Theft Auto…” | GTA 6 Story Mode #3",
+      "channel_name": "ElevenZ Gaming",
+      "duration": 5856.0,
+      "checked_ranges": [
+        [
+          4516.0,
+          4544.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-08T08:21:46.761313+00:00"
+    },
+    "1Vg7akQdU2c": {
+      "title": "Day 1 In Vice City | GTA 6",
+      "channel_name": "TheBurntPeanut",
+      "duration": 2688.0,
+      "checked_ranges": [
+        [
+          96.0,
+          124.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-08T08:22:35.185369+00:00"
     }
   },
   "exhausted_ids": [],
