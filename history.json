@@ -3394,9 +3394,13 @@
         [
           90.0,
           118.0
+        ],
+        [
+          1065.0,
+          1093.0
         ]
       ],
-      "last_deleted_at": "2026-12-07T00:37:11.965203+00:00"
+      "last_deleted_at": "2026-12-08T00:45:51.933531+00:00"
     },
     "Jq7cdhOOO0E": {
       "title": "THE WAIT IS FINALLY OVER... | GTA 6 #1",
@@ -4165,9 +4169,13 @@
         [
           222.0,
           250.0
+        ],
+        [
+          277.0,
+          305.0
         ]
       ],
-      "last_deleted_at": "2026-12-07T00:34:59.225777+00:00"
+      "last_deleted_at": "2026-12-08T00:46:51.670125+00:00"
     },
     "CSly25kpETg": {
       "title": "I Used a TRUCK to STEAL ATMs in GTA 6... ULTIMATE Vice City CRASHOUT!!",
@@ -4685,6 +4693,52 @@
         ]
       ],
       "last_deleted_at": "2026-12-07T23:52:51.206712+00:00"
+    },
+    "s74R7LD41eA": {
+      "title": "GTA 6 - Lucia Breaks Up With Jason Scene (Lowest Relationship Level)",
+      "channel_name": "Dan Allen Gaming",
+      "duration": 323.0,
+      "checked_ranges": [
+        [
+          21.0,
+          49.0
+        ]
+      ]
+    },
+    "Sroy4lSkQ7w": {
+      "title": "Vanoss crew GTA6 FULL LIVESTREAM",
+      "channel_name": "Liko",
+      "duration": 16678.0,
+      "checked_ranges": [
+        [
+          10431.0,
+          10459.0
+        ]
+      ]
+    },
+    "_5KyvrNNJ4o": {
+      "title": "GTA 6 Gameplay Part 1 LIVESTREAM VOD",
+      "channel_name": "DefaultPlus+",
+      "duration": 15916.0,
+      "checked_ranges": [
+        [
+          8351.0,
+          8379.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-08T00:50:13.546545+00:00"
+    },
+    "ALuzezVU_JQ": {
+      "title": "GTA 6 Mission #35 - Checking Out (Chapter 2) [Full Walkthrough - PS5 4K]",
+      "channel_name": "GTA Series Videos",
+      "duration": 627.0,
+      "checked_ranges": [
+        [
+          155.0,
+          183.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-08T00:51:26.704732+00:00"
     }
   },
   "exhausted_ids": [],
