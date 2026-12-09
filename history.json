@@ -5516,9 +5516,13 @@
         [
           612.0,
           640.0
+        ],
+        [
+          539.0,
+          567.0
         ]
       ],
-      "last_deleted_at": "2026-12-07T16:52:27.724239+00:00"
+      "last_deleted_at": "2026-12-09T02:14:18.157675+00:00"
     },
     "n_NsU0yRSzQ": {
       "title": "GTA 6 LIVE - FINDING EASTER EGGS + NEW CAR COLLECTION",
@@ -5699,6 +5703,10 @@
         [
           8351.0,
           8379.0
+        ],
+        [
+          14916.0,
+          14944.0
         ]
       ],
       "last_deleted_at": "2026-12-08T00:50:13.546545+00:00"
@@ -5711,9 +5719,13 @@
         [
           155.0,
           183.0
+        ],
+        [
+          415.0,
+          443.0
         ]
       ],
-      "last_deleted_at": "2026-12-08T00:51:26.704732+00:00"
+      "last_deleted_at": "2026-12-09T02:16:00.310686+00:00"
     },
     "cTaDJWhCX2s": {
       "title": "🔴DR DISRESPECT - GTA 6 - THE ENDING",
@@ -6408,6 +6420,18 @@
           9340.0
         ]
       ]
+    },
+    "UNj7r-ewwzI": {
+      "title": "Grand Theft Auto 6 - Robberies, Brawls, Combat & Stealth - Open World Highlights",
+      "channel_name": "Swifty Unknown",
+      "duration": 1289.0,
+      "checked_ranges": [
+        [
+          545.0,
+          573.0
+        ]
+      ],
+      "last_deleted_at": "2026-12-09T02:17:08.083077+00:00"
     }
   },
   "exhausted_ids": [
@@ -6992,7 +7016,7 @@
     "previous_style_dna": null,
     "pending_target_slot": "2026-12-09T13:35:00Z",
     "last_hook_scout_date": "2026-12-09",
-    "last_style_evolved_at": "2026-12-05T01:44:14.549076+00:00",
+    "last_style_evolved_at": "2026-12-09T02:17:08.235847+00:00",
     "last_tuned_week": "2026-W49",
     "longs_published_this_week": []
   }
