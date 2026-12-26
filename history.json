@@ -3907,10 +3907,6 @@
         [
           2826.0,
           2854.1
-        ],
-        [
-          2826.0,
-          2854.1
         ]
       ],
       "last_deleted_at": "2026-12-26T14:41:38.217802+00:00"
@@ -5026,10 +5022,6 @@
         [
           480.0,
           508.0
-        ],
-        [
-          545.0,
-          573.1
         ],
         [
           545.0,
@@ -9869,10 +9861,6 @@
         [
           937.0,
           965.0
-        ],
-        [
-          937.0,
-          965.0
         ]
       ],
       "last_deleted_at": "2026-12-26T14:41:38.217094+00:00"
@@ -13904,10 +13892,6 @@
         [
           2950.0,
           2978.0
-        ],
-        [
-          2950.0,
-          2978.0
         ]
       ],
       "last_deleted_at": "2026-12-26T14:30:29.337929+00:00"
@@ -15929,10 +15913,10 @@
     "winning_patterns": [],
     "avoid_patterns": [],
     "daily_hook_trends": [
-      "Open with a shock reaction word (‘WTF’, ‘FAILS’, ‘GLITCH’) and tease a funny moment or outcome.",
-      "Lead with a rarity statistic (e.g., “1 in 1,000,000”) to create instant curiosity.",
-      "Pair an unusual or explicit detail (character quirk, nudity, glitch) with a claim of extreme duration (minutes, seconds)",
-      "Finish with a ranking or hashtag cue (‘TOP 250’, ‘#6’, ‘#7’) to signal list position or popularity."
+      "WTF and Funny Moments!",
+      "1 in 1,000,000 GTA 6 Moments!",
+      "GTA 6 FAILS - #N",
+      "TOP N in GTA 6"
     ],
     "feature_requests": [],
     "winning_hook_styles": [
@@ -15970,8 +15954,8 @@
       "creative_directive": "Start immediately mid-action in the first 1.5 seconds. Keep commentary razor-sharp, natural, and focused on the absurd payoff."
     },
     "previous_style_dna": null,
-    "pending_target_slot": "",
-    "last_hook_scout_date": "2026-12-26",
+    "pending_target_slot": "2026-12-27T14:25:00Z",
+    "last_hook_scout_date": "2026-12-27",
     "last_style_evolved_at": "2026-12-25T21:54:26.663529+00:00",
     "last_tuned_week": "2026-W49",
     "longs_published_this_week": []
